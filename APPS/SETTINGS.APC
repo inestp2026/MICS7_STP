@@ -8,9 +8,9 @@ numeric server_type=1;				// Select the server type to use
 									// 3->Dropbox
 
 // Server data and credentials for csweb 
-string server_url="https://csweb.unicef.org/mics/api"; // Put the URL of your server
-string server_user="mics7supervisortest";              // Put the username, if you are using UNICEF's server, ask the MICS team for it
-string server_password="supervisortest";               // Put the password
+string server_url="http://app.ine.st/csweb_cap"; // Put the URL of your server
+string server_user="admin";              // Put the username, if you are using UNICEF's server, ask the MICS team for it
+string server_password="Qweasd1234@";               // Put the password
 string server_root="MICS7/CAPITEST";                   // Put the folder in the server where information is stored
                                                        // If you are using UNICEF's server, the standard name is MICS7/countryname
 
@@ -19,7 +19,7 @@ string preferedlanguage="PT";    // Put the letters used in the Dictionary and c
 								 // This letters must be the same used for language in dictionary and CAPI questions
 
 
-numeric updateplatform = 1;  // This variable is used for central office system to select the kind of update used:
+numeric updateplatform = 2;  // This variable is used for central office system to select the kind of update used:
                              // 1-> Windows 
 							 // 2-> Android
 							 // On windows a zip file is created in the UPDATES folder in the server

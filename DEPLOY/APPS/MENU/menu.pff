@@ -1,0 +1,26 @@
+﻿[Run Information]
+Version=CSPro 7.7
+AppType=Entry
+Description=MICS7 menu application v.7.1.5
+
+[DataEntryInit]
+StartMode=Add
+Lock=CaseListing
+FullScreen=Yes
+
+[Files]
+Application=.\menu.ent
+InputData=|type=None
+
+[ExternalFiles]
+CLUSTERS=..\..\PUBLIC\CLUSTERS.csdb
+HOUSEHOLDS=..\..\PUBLIC\HOUSEHOLDS.csdb
+MICS7CH=..\SharedDicts\CH.csdb
+MICS7FS=..\SharedDicts\FS.csdb
+MICS7HH=..\SharedDicts\HH.csdb
+MICS7MN=..\SharedDicts\MN.csdb
+MICS7WM=..\SharedDicts\WM.csdb
+STAFF_DICT=..\..\PUBLIC\STAFF.csdb
+
+[UserFiles]
+psureport=

@@ -1,0 +1,245 @@
+{
+  "fileType": "Application Deployment Specification",
+  "version": "7.7",
+  "name": "MICS7",
+  "description": "",
+  "buildTime": "2026-11-14T13:07:06Z",
+  "files": [
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYCH.pen",
+      "signature": "6272D7E7DE973594CE9B3FC3DCC9E0EB"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYCH.pff",
+      "signature": "14DB214481E145EF23940E21DA8A786B"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYFS.pen",
+      "signature": "65DEB5769A66858E6FB1C8E59A492F0C"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYFS.pff",
+      "signature": "841B619A2F6E2729D5522CF239429CE5"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYHH.pen",
+      "signature": "67A137899263443684CFCBBE715332BB"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYHH.pff",
+      "signature": "F959CBB199EB194476E4BC32EF0B1EBE"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYMN.pen",
+      "signature": "0FAE35D34668EDBD261C420C05D071AF"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYMN.pff",
+      "signature": "1DCF39D22A0E91E52944C2A1E1F2C177"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYWM.pen",
+      "signature": "DA03EFAD1253E121A86E01F136454388"
+    },
+    {
+      "path": ".\\APPS\\ENTRY\\ENTRYWM.pff",
+      "signature": "A2245D6707FDE99773806E1D1B0D6DEA"
+    },
+    {
+      "path": ".\\APPS\\MENU\\choiceimage.html",
+      "signature": "8A1A3A4AF3EEEEF660EDEA47CCBC0353"
+    },
+    {
+      "path": ".\\APPS\\MENU\\menu.pen",
+      "signature": "38E0EF8D5F53560B98AD6140799B4CED"
+    },
+    {
+      "path": ".\\APPS\\MENU\\menu.pff",
+      "signature": "3790F2381ADB0B22DCC7220177F50239"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\adddwelling.png",
+      "signature": "6D947DB3F3D1C8F1AB6DB196A68F0EB3"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\assignHH.png",
+      "signature": "676FE5E6EF9CC7EFC551934F1A579CAE"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\baby.png",
+      "signature": "8D7C59D2350A89CC8BD804E94A611AA7"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\changepsu.png",
+      "signature": "7191EF94585844884B09783789D09936"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\deleteHH.png",
+      "signature": "94A46A2F1A52603A30FDE1432E8E0017"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\fix.png",
+      "signature": "6BCD99B870BBA58E906AB1526171AAF0"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\goback.png",
+      "signature": "1EE5B23E9A7137BE420758A4BF33650D"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\HH.png",
+      "signature": "F1E7D38697499F90A6BBCB2116B5FDBF"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\man.png",
+      "signature": "5BA6E8699ED057B550582DCC278A8F1F"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\report.png",
+      "signature": "9EEA3867DC7036BA3FECFDD70AC6199C"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\reportG.png",
+      "signature": "7E3386D80E937F8AADD0AFF96A35DC5D"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\review.png",
+      "signature": "73F44DB09C471364FE60E160CEABB3AF"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\sample.png",
+      "signature": "B707AE07222F29FCD7D129F8D6604E79"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\sampleG.png",
+      "signature": "720666501AD75556C090FF93D48C4E35"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\selectg.png",
+      "signature": "405319E5E894B69985A2B73F08368663"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\sync.png",
+      "signature": "8E96AB5555436A8DFB3D4B0F71955B09"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\syncint.png",
+      "signature": "392A9C0E5DC4A303BEF54803CB0BE82F"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\teen.png",
+      "signature": "9A0512148FC26E289987E0CFDE9D7B6B"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\unicef_mics_logo.png",
+      "signature": "54A922C967694627057E754E1DD4504A"
+    },
+    {
+      "path": ".\\APPS\\MENU\\Resources\\Images\\woman.png",
+      "signature": "5147F51C2325877D5344C75016A32B6C"
+    },
+    {
+      "path": ".\\MHREPORT\\Mental Health Referral Report.pen",
+      "signature": "783E5C9DF508B2FFE1E188E8221F1694"
+    },
+    {
+      "path": ".\\MHREPORT\\Mental Health Referral Report.pff",
+      "signature": "44D84C5C665E1EFC7AD74F5112C48A79"
+    },
+    {
+      "path": ".\\PUBLIC\\CLUSTERS.csdb",
+      "signature": "02A3FF5DCDD50284DAC8627A0121A2CD"
+    },
+    {
+      "path": ".\\PUBLIC\\households.csdb",
+      "signature": "AA956B9CBDBC3681860157F12B2301C1"
+    },
+    {
+      "path": ".\\PUBLIC\\STAFF.csdb",
+      "signature": "24C79FDC4F821E849C4DA6B97E99B694"
+    },
+    {
+      "path": ".\\reports\\allpsureport.html",
+      "signature": "D0B04E6E05E1A25DFE0EDE705BA22BB9"
+    },
+    {
+      "path": ".\\reports\\statusreport.html",
+      "signature": "610B5475807EB6C335257C4DCA5879D1"
+    }
+  ],
+  "dictionaries": [
+    {
+      "path": ".\\APPS\\MENU\\menu.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\CLUSTERS.DCF",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\Shareddicts\\Clusters.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\HOUSEHOLDS.DCF",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\MICS7CH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\Shareddicts\\MICS7CH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\MICS7FS.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\SharedDicts\\MICS7FS.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\Shareddicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\SharedDicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\MICS7MN.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\SharedDicts\\MICS7MN.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\MICS7WM.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\SharedDicts\\MICS7WM.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\APPS\\shareddicts\\Staff.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": ".\\MHREPORT\\null.dcf",
+      "uploadForSync": true
+    }
+  ],
+  "deployment": {
+    "type": "LocalFolder",
+    "cswebUrl": "http:\/\/app.ine.st\/csweb_cap\/api",
+    "ftpUrl": "ftp:\/\/",
+    "localFolderPath": ".\\DEPLOY"
+  }
+}

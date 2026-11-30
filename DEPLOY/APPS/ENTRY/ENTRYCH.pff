@@ -1,0 +1,15 @@
+﻿[Run Information]
+Version=CSPro 7.7
+AppType=Entry
+ShowInApplicationListing=Hidden
+
+[DataEntryInit]
+
+[Files]
+Application=.\ENTRYCH.ENT
+InputData=..\SharedDicts\CH.csdb
+Paradata=.\ENTRYCH.cslog
+
+[ExternalFiles]
+MICS7HH=..\SharedDicts\HH.csdb
+STAFF_DICT=..\..\..\MICS7capiV7.2.3\MICS7capiV7.2.3\PUBLIC\STAFF.csdb

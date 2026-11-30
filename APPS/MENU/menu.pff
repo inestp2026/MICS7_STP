@@ -20,7 +20,7 @@ MICS7FS=..\SharedDicts\FS.csdb
 MICS7HH=..\SharedDicts\HH.csdb
 MICS7MN=..\SharedDicts\MN.csdb
 MICS7WM=..\SharedDicts\WM.csdb
-STAFF_DICT=..\..\..\MICS7capiV7.2.3\MICS7capiV7.2.3\PUBLIC\STAFF.csdb
+STAFF_DICT=..\..\PUBLIC\STAFF.csdb
 
 [UserFiles]
 psureport=

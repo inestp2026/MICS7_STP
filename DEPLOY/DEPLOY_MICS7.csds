@@ -1,0 +1,204 @@
+{
+  "fileType": "Application Deployment Specification",
+  "version": "7.7",
+  "name": "MICS7",
+  "description": "",
+  "files": [
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYCH.ENT"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYCH.pff"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYFS.ENT"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYFS.pff"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYHH.ENT"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYHH.pff"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYMN.ENT"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYMN.pff"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYWM.ENT"
+    },
+    {
+      "path": "..\\APPS\\ENTRY\\ENTRYWM.pff"
+    },
+    {
+      "path": "..\\APPS\\MENU\\choiceimage.html"
+    },
+    {
+      "path": "..\\APPS\\MENU\\menu.ent"
+    },
+    {
+      "path": "..\\APPS\\MENU\\menu.pff"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\adddwelling.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\assignHH.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\baby.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\changepsu.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\deleteHH.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\fix.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\goback.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\HH.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\man.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\report.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\reportG.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\review.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\sample.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\sampleG.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\selectg.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\sync.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\syncint.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\teen.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\unicef_mics_logo.png"
+    },
+    {
+      "path": "..\\APPS\\MENU\\Resources\\Images\\woman.png"
+    },
+    {
+      "path": "..\\MHREPORT\\Mental Health Referral Report.ent"
+    },
+    {
+      "path": "..\\MHREPORT\\Mental Health Referral Report.pff"
+    },
+    {
+      "path": "..\\PUBLIC\\CLUSTERS.csdb"
+    },
+    {
+      "path": "..\\PUBLIC\\households.csdb"
+    },
+    {
+      "path": "..\\PUBLIC\\STAFF.csdb"
+    },
+    {
+      "path": "..\\reports\\allpsureport.html"
+    },
+    {
+      "path": "..\\reports\\statusreport.html"
+    }
+  ],
+  "dictionaries": [
+    {
+      "path": "..\\APPS\\MENU\\menu.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\CLUSTERS.DCF",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\Shareddicts\\Clusters.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\HOUSEHOLDS.DCF",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\MICS7CH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\Shareddicts\\MICS7CH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\MICS7FS.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\SharedDicts\\MICS7FS.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\Shareddicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\SharedDicts\\MICS7HH.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\MICS7MN.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\SharedDicts\\MICS7MN.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\MICS7WM.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\SharedDicts\\MICS7WM.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\APPS\\shareddicts\\Staff.dcf",
+      "uploadForSync": true
+    },
+    {
+      "path": "..\\MHREPORT\\null.dcf",
+      "uploadForSync": true
+    }
+  ],
+  "deployment": {
+    "type": "CSWeb",
+    "cswebUrl": "http:\/\/app.ine.st\/csweb_cap\/api",
+    "ftpUrl": "ftp:\/\/",
+    "localFolderPath": "..\\DEPLOY"
+  }
+}

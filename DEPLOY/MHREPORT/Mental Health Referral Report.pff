@@ -1,0 +1,10 @@
+﻿[Run Information]
+Version=CSPro 7.7
+AppType=Entry
+ShowInApplicationListing=Hidden
+
+[DataEntryInit]
+
+[Files]
+Application=.\Mental Health Referral Report.ent
+InputData=|type=None
