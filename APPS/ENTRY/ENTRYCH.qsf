@@ -1,4 +1,4 @@
----
+﻿---
 fileType: Question Text
 version: CSPro 7.7
 languages:
@@ -46,7 +46,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">UF9. </span><span class="Itxt">Verifique os questionários concluídos neste agregado: o(a) senhor(a) ou outro membro da sua equipa já entrevistou este inquirido para outro questionário?</span></p>
+            <p><span class="Inum">UF9. </span><span class="Itxt">Verifique os questionários preenchidos neste agregado: Você ou outro membro de sua equipa já entrevistou este entrevistado em outro questionário?</span></p>
   - name: MICS7CH.UF10
     conditions:
       - logic: UF9=1
@@ -73,12 +73,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UB0. </span><span class="Qtxt">Antes de começar a entrevista, pode por favor trazer a Certidão de Nascimento de <span class="REF">~~UF3N~~</span>, o <span class="QtxtC">Boletim Nacional de Vacinação Infantil</span>, e qualquer registo de vacinação de um prestador de saúde privado? Vamos precisar de consultar esses documentos.</span></p>
+            <p><span class="Qnum">UB0. </span><span class="Qtxt">Antes de começar a entrevista, poderia fornecer-me, por favor, a certidão de nascimento de <span class="REF">~~UF3N~~</span>, o cartão de vacinação ou qualquer cartão de vacinação emitido por um profissional de saúde privado? Precisamos consultar esses documentos.</span></p>
   - name: MICS7CH.UB0B
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UB0B. </span><span class="Qtxt">Qual é a sua relação com <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">UB0B. </span><span class="Qtxt">Qual é a sua relação de parentesco com <span class="REF">~~UF3N~~</span>?</span></p>
   - name: MICS7CH.UB1D
     conditions:
       - logic: chsex=1
@@ -172,23 +172,23 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BR1. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> tem certidão de nascimento?</span></p>
+            <p><span class="Qnum">BR1. </span><span class="Qtxt">O(a) <span class="REF">~~UF3N~~</span> tem Cédula pessoal?</span></p>
             <p><span class="Itxt">Se sim, pergunte: </span><span class="Qtxt">Posso vê-la?</span></p>
   - name: MICS7CH.BR2
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BR2. </span><span class="Qtxt">O nascimento de <span class="REF">~~UF3N~~</span> foi registado junto das <span class="QtxtC">autoridades civis</span>?</span></p>
+            <p><span class="Qnum">BR2. </span><span class="Qtxt">O nascimento de <span class="REF">~~UF3N~~</span> foi registado no registo civil ou na maternidade?</span></p>
   - name: MICS7CH.BR3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BR3. </span><span class="Qtxt">Sabe como registar o nascimento de <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">BR3. </span><span class="Qtxt">Sabe como fazer para registar o nascimento de <span class="REF">~~UF3N~~</span>?</span></p>
   - name: MICS7CH.EC1
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC1. </span><span class="Qtxt">Quantos livros infantis ou livros de imagens tem para <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">EC1. </span><span class="Qtxt">Quantos livros infantis ou livros de desenho tem para <span class="REF">~~UF3N~~</span>?</span></p>
   - name: MICS7CH.EC2A
     conditions:
       - logic: chsex=1
@@ -313,13 +313,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC6. </span><span class="Qtxt">Gostaria de lhe perguntar sobre certas coisas que <span class="REF">~~UF3N~~</span> consegue fazer atualmente. Tenha em conta que as crianças podem desenvolver-se e aprender a ritmos diferentes. Por exemplo, algumas começam a falar mais cedo do que outras, ou podem já dizer algumas palavras mas ainda não formar frases. Por isso, não há problema se a sua criança não conseguir fazer todas as coisas que lhe vou perguntar. Pode dizer-me se tiver dúvidas sobre a resposta a dar.</span></p>
+            <p><span class="Qnum">EC6. </span><span class="Qtxt">Gostaria de fazer algumas perguntas sobre o que <span class="REF">~~UF3N~~</span> já consegue fazer atualmente. Lembre-se de que as crianças se desenvolvem e aprendem em ritmos diferentes. Por exemplo, algumas começam a falar mais cedo do que outras, ou já conseguem dizer algumas palavras, mas ainda não formam frases. Portanto, não há problema se o seu filho não for capaz de fazer todas as coisas que vou perguntar. Pode me avisar se tiver dúvidas sobre a resposta à dar. <span class="REF">~~UF3N~~</span> consegue andar em superficies irregulares, como estradas esburacadas sem cair?</span></p>
             <p><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue andar numa superfície irregular, por exemplo um caminho acidentado ou íngreme, sem cair?</span></p>
   - name: MICS7CH.EC7
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC7. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue saltar com os dois pés a sair do chão?</span></p>
+            <p><span class="Qnum">EC7. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue saltar com os dois pés a deixar o chão?</span></p>
   - name: MICS7CH.EC8
     conditions:
       - logic: chsex=1
@@ -334,27 +334,27 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC9. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue apertar e desapertar botões sem ajuda?</span></p>
+            <p><span class="Qnum">EC9. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue apertar e desapertar os botões sem ajuda?</span></p>
   - name: MICS7CH.EC10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC10. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue dizer 10 ou mais palavras como “mamã” ou “bola”?</span></p>
+            <p><span class="Qnum">EC10. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue dizer 10 palavras ou mais, como « mamã» ou « bola »?</span></p>
   - name: MICS7CH.EC11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC11. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue falar usando frases de 3 ou mais palavras que façam sentido juntas, por exemplo “Quero água” ou “A casa é grande”?</span></p>
+            <p><span class="Qnum">EC11. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue falar usando frases com 3 ou mais palavras que fazem sentido, como « Quero água » ou « A casa é grande »?</span></p>
   - name: MICS7CH.EC12
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC12. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue falar usando frases de 5 ou mais palavras que façam sentido juntas, por exemplo “A casa é muito grande”?</span></p>
+            <p><span class="Qnum">EC12. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue falar usando frases com 5 ou mais palavras que se encaixam, por exemplo, « A casa é muito grande »?</span></p>
   - name: MICS7CH.EC13
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC13. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue usar corretamente alguma das palavras “eu”, “tu”, “ela” ou “ele”, por exemplo “Eu quero água” ou “Ele come arroz”?</span></p>
+            <p><span class="Qnum">EC13. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue usar corretamente as palavras «eu », « tu », « ela » ou « ele », por exemplo, «eu quero água » ou « ele come arroz »?</span></p>
   - name: MICS7CH.EC14
     conditions:
       - logic: chsex=1
@@ -386,7 +386,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC17. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue reconhecer todos os números de 1 a 5?</span></p>
+            <p><span class="Qnum">EC17. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> reconhece todos os números de 1 à 5?</span></p>
   - name: MICS7CH.EC18
     conditions:
       - logic: chsex=1
@@ -401,22 +401,22 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC19. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue contar 10 objetos, por exemplo 10 dedos ou 10 blocos, sem erros?</span></p>
+            <p><span class="Qnum">EC19. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue contar 10 objetos, por exemplo, 10 dedos ou 10 blocos, sem se enganar?</span></p>
   - name: MICS7CH.EC20
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC20. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> consegue fazer uma atividade, como <span class="QtxtC">colorir ou brincar com blocos de construção</span>, sem pedir ajuda repetidamente nem desistir demasiado depressa?</span></p>
+            <p><span class="Qnum">EC20. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> consegue realizar uma atividade, como pintar ou brincar com blocos de montar, sem pedir ajuda várias vezes ou desiste rapidamente?</span></p>
   - name: MICS7CH.EC21
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC21. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> pergunta por pessoas conhecidas, além dos pais, quando elas não estão presentes, por exemplo “Onde está a <span class="QtxtC">Avó</span>?”?</span></p>
+            <p><span class="Qnum">EC21. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> faz perguntas sobre pessoas conhecidas que não sejam os pais quando estes não estão presentes, por exemplo: « Onde está a avó?</span></p>
   - name: MICS7CH.EC22
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC22. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> oferece-se para ajudar alguém que pareça precisar de ajuda?</span></p>
+            <p><span class="Qnum">EC22. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> oferece ajuda a alguém que parece precisar?</span></p>
   - name: MICS7CH.EC23
     conditions:
       - questionText:
@@ -426,14 +426,14 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC24. </span><span class="Qtxt">As duas perguntas seguintes têm cinco opções de resposta diferentes. Vou lê-las depois de cada pergunta.</span></p>
+            <p><span class="Qnum">EC24. </span><span class="Qtxt">As duas perguntas seguintes têm cinco opções de resposta diferentes. Vou lê-las após cada pergunta. Com que frequência <span class="REF">~~UF3N~~</span> parece muito triste ou deprimido(a)? Diria: todos os dias, todas as semanas, todos os meses, algumas vezes por ano ou nunca?</span></p>
             <span class="Qtxt">Com que frequência <span class="REF">~~UF3N~~</span> parece estar muito triste ou deprimido(a)?</span><p></p>
             <span class="Qtxt">Diria: diariamente, semanalmente, mensalmente, algumas vezes por ano ou nunca?</span><p></p>
   - name: MICS7CH.EC25
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">EC25. </span><span class="Qtxt">Em comparação com crianças da mesma idade, com que intensidade <span class="REF">~~UF3N~~</span> dá pontapés, morde ou bate noutras crianças ou adultos?</span></p><p></p>
+            <p><span class="Qnum">EC25. </span><span class="Qtxt">Em comparação com crianças da mesma idade, com que frequência <span class="REF">~~UF3N~~</span> dá pontapés, morde ou bate noutras crianças ou adultos? Diria: de todo, menos, igual, mais ou muito mais?</span></p><p></p>
             <span class="Qtxt">Diria: nada, menos, o mesmo, mais ou muito mais?</span><p></p>
   - name: MICS7CH.UCD2A
     conditions:
@@ -453,8 +453,8 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCD2. </span><span class="Qtxt">Por favor diga-me se <u>o(a) senhor(a) ou qualquer outro adulto do seu agregado</u> usou este método com <span class="REF">~~UF3N~~</span> <u>no último mês</u>.</span></p>
-            <p><span class="Qnum">[B] </span><span class="Qtxt">Explicou porque é que o comportamento de <span class="REF">~~UF3N~~</span> estava errado?</span></p>
+            <p><span class="Qnum">UCD2. </span><span class="Qtxt">Agora gostaria de falar sobre outro assunto. Os adultos usam certos métodos para ensinar as crianças a se comportarem bem ou para resolver problemas de comportamento. Vou ler uma lista de métodos que são mais utilizados. Por favor, gostaria que me dissesse se o/a senhor/a ou algum outro membro do seu agregado utilizou um destes métodos com <span class="REF">~~UF3N~~</span> durante o mês passado..</span></p>
+            <p><span class="Qtxt">[B] Explicou ao <span class="REF">~~UF3N~~</span> porque seu comportamento não é aceitável?</span></p>
   - name: MICS7CH.UCD2C
     conditions:
       - logic: chsex=1
@@ -567,12 +567,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">UCD4. </span><span class="Itxt">Verifique UF4: Este inquirido já respondeu à pergunta seguinte (UCD5 ou FCD5) em relação a outra criança?</span></p>
+            <p><span class="Inum">UCD4. </span><span class="Itxt">Verificar UF4: Este inquirido já respondeu à seguinte pergunta (UCD5 ou FCD5) para outra criança?</span></p>
   - name: MICS7CH.UCD5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCD5. </span><span class="Qtxt">Acha que, para criar ou educar uma criança corretamente, é necessário castigá-la fisicamente?</span></p>
+            <p><span class="Qnum">UCD5. </span><span class="Qtxt">Acredita que, para educar uma criança devidamente, ela precisa ser castigada fisicamente?</span></p>
   - name: MICS7CH.UCF2
     conditions:
       - questionText:
@@ -588,7 +588,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCF4. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> usa algum equipamento ou recebe assistência para andar?</span></p>
+            <p><span class="Qnum">UCF4. </span><span class="Qtxt">O/A <span class="REF">~~UF3N~~</span> usa cadeira de rodas ou outro equipamento para andar?</span></p>
   - name: MICS7CH.UCF7
     conditions:
       - logic: UCF2=1 and chsex=1
@@ -649,7 +649,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCF13. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~UF3N~~</span> tem dificuldade em andar?</span></p>
+            <p><span class="Qnum">UCF13. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~UF3N~~</span> tem dificuldade para andar?</span></p>
   - name: MICS7CH.UCF14
     conditions:
       - logic: chsex=1
@@ -664,7 +664,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCF15. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> tem dificuldade em compreendê-lo(a)?</span></p>
+            <p><span class="Qnum">UCF15. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> tem dificuldade em entender o que os outros dizem?</span></p>
   - name: MICS7CH.UCF16
     conditions:
       - logic: chsex=1
@@ -679,12 +679,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCF17. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~UF3N~~</span> tem dificuldade em aprender coisas?</span></p>
+            <p><span class="Qnum">UCF17. </span><span class="Qtxt">Comparado com crianças da mesma idade, o/a <span class="REF">~~UF3N~~</span> tem dificuldade em aprender coisas?</span></p>
   - name: MICS7CH.UCF18
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">UCF18. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~UF3N~~</span> tem dificuldade em brincar?</span></p>
+            <p><span class="Qnum">UCF18. </span><span class="Qtxt">Comparado com crianças da mesma idade, o/a <span class="REF">~~UF3N~~</span> tem dificuldade em jogar?</span></p>
   - name: MICS7CH.UCF19
     conditions:
       - questionText:
@@ -706,17 +706,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BD4. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> bebeu alguma coisa por um biberão com tetina?</span></p>
+            <p><span class="Qnum">BD4. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> bebeu algo de biberão?</span></p>
   - name: MICS7CH.BD5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BD5. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> bebeu <span class="QtxtC">solução de Sais de Reidratação Oral (SRO)</span>?</span></p>
+            <p><span class="Qnum">BD5. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> bebeu alguma SRO (Solução de Reidratação Oral)?</span></p>
   - name: MICS7CH.BD6
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">BD6. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> bebeu ou comeu suplementos de vitaminas ou minerais ou algum medicamento?</span></p>
+            <p><span class="Qnum">BD6. </span><span class="Qtxt">Ontem, durante o dia ou à noite, <span class="REF">~~UF3N~~</span> tomou vitaminas, suplementos minerais ou quaisquer medicamentos?</span></p>
   - name: MICS7CH.BD7A
     conditions:
       - questionText:
@@ -941,17 +941,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM2. </span><span class="Qtxt">Tem um <span class="QtxtC">Boletim Nacional de Vacinação Infantil</span>, registos de vacinação de um prestador de saúde privado ou qualquer outro documento onde estejam registadas as vacinas de <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">IM2. </span><span class="Qtxt">Tem um cartão de vacinação ou um documento de saúde pessoal onde as vacinas do/a <span class="REF">~~UF3N~~</span> são registadas?</span></p>
   - name: MICS7CH.IM3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM3. </span><span class="Qtxt">Alguma vez teve um <span class="QtxtC">Boletim Nacional de Vacinação Infantil</span> ou registos de vacinação de um prestador de saúde privado para <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">IM3. </span><span class="Qtxt">Já teve um cartão ou um documento de saúde pessoal para <span class="REF">~~UF3N~~</span>?</span></p>
   - name: MICS7CH.IM5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM5. </span><span class="Qtxt">Posso ver o(s) cartão(ões) (e/ou) outro documento?</span></p>
+            <p><span class="Qnum">IM5. </span><span class="Qtxt">Posso ver a ficha/cartão (e/ou) o outro documento?</span></p>
   - name: MICS7CH.IM5AD
     conditions:
       - questionText:
@@ -1487,7 +1487,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM9. </span><span class="Qtxt">Além do que está registado no(s) documento(s) que me mostrou, <span class="REF">~~UF3N~~</span> recebeu alguma outra vacina, incluindo vacinas recebidas durante <span class="QtxtC">as campanhas, dias de vacinação ou dias de saúde infantil</span> que acabou de mencionar?</span></p>
+            <p><span class="Qnum">IM9. </span><span class="Qtxt">Além do que está registado no documento que nos mostrou, <span class="REF">~~UF3N~~</span> recebeu outras vacinas, incluindo vacinas recebidas durante as campanhas, dias nacionais de vacinação ou dias de saúde infantil que acabamos de mencionar?</span></p>
   - name: MICS7CH.IM11
     conditions:
       - logic: chsex=1
@@ -1517,17 +1517,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM14. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> alguma vez recebeu a vacina BCG contra a tuberculose, ou seja, uma injeção no braço ou no ombro que normalmente deixa cicatriz?</span></p>
+            <p><span class="Qnum">IM14. </span><span class="Qtxt">O/A <span class="REF">~~UF3N~~</span> já recebeu alguma vez a vacina do BCG contra à tuberculose, quer dizer uma injecção no braço que geralmente deixa uma cicatriz?</span></p>
   - name: MICS7CH.IM15
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM15. </span><span class="Qtxt">À nascença ou pouco depois, <span class="REF">~~UF3N~~</span> recebeu a vacina contra a Hepatite B, ou seja, uma injeção na parte de fora da coxa para prevenir a Hepatite B?</span></p>
+            <p><span class="Qnum">IM15. </span><span class="Qtxt">Ao nascer ou pouco depois, <span class="REF">~~UF3N~~</span> foi vacinado(a) contra a hepatite B, ou seja, recebeu uma injeção na parte externa da coxa para prevenir a hepatite B?</span></p>
   - name: MICS7CH.IM15A
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM15A. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> recebeu-a nas 24 horas após o nascimento?</span></p>
+            <p><span class="Qnum">IM15A. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> recebeu isso nas 24 horas seguintes ao nascimento?</span></p>
   - name: MICS7CH.IM16
     conditions:
       - logic: chsex=1
@@ -1566,7 +1566,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM19A. </span><span class="Qtxt">Quantas vezes recebeu a vacina injetável contra a poliomielite?</span></p>
+            <p><span class="Qnum">IM19A. </span><span class="Qtxt">Quantas vezes a vacina contra à polio foi administrada?</span></p>
   - name: MICS7CH.IM20
     conditions:
       - logic: chsex=1
@@ -1588,7 +1588,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM22. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> alguma vez recebeu a vacina pneumocócica, ou seja, uma injeção na coxa para prevenir a pneumonia?</span></p>
+            <p><span class="Qnum">IM22. </span><span class="Qtxt">O/A <span class="REF">~~UF3N~~</span> já recebeu alguma vez a vacina de PCV, quer dizer uma injecção na coxa esquerda para evitar de contrair Pneumonia?</span></p>
             <p><span class="Itxt">Investigue indicando que a vacina pneumocócica é por vezes dada ao mesmo tempo que a vacina Pentavalente.</span></p>
   - name: MICS7CH.IM23
     conditions:
@@ -1599,13 +1599,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM24. </span><span class="Qtxt"> <span class="REF">~~UF3N~~</span> alguma vez recebeu a vacina contra o rotavírus, ou seja, um líquido na boca para prevenir a diarreia?</span></p>
+            <p><span class="Qnum">IM24. </span><span class="Qtxt">O/A <span class="REF">~~UF3N~~</span> já recebeu a vacina contra o Rotavírus - ou seja, um líquido na boca para prevenir a diarreia?</span></p>
             <p><span class="Itxt">Investigue indicando que a vacina contra o rotavírus é por vezes dada ao mesmo tempo que a vacina Pentavalente.</span></p>
   - name: MICS7CH.IM25
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM25. </span><span class="Qtxt">Quantas vezes recebeu a vacina contra o rotavírus?</span></p>
+            <p><span class="Qnum">IM25. </span><span class="Qtxt">Quantas vezes a vacina contra o rotavírus foi administrada?</span></p>
   - name: MICS7CH.IM26
     conditions:
       - logic: chsex=1
@@ -1620,7 +1620,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">IM26A. </span><span class="Qtxt">Quantas vezes recebeu a vacina <span class="QtxtC">MMR/MR</span>?</span></p>
+            <p><span class="Qnum">IM26A. </span><span class="Qtxt">Quantas vezes a vacina ROR foi administrada?</span></p>
   - name: MICS7CH.IM27
     conditions:
       - logic: chsex=1
@@ -1648,7 +1648,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA1. </span><span class="Qtxt">Nas últimas duas semanas, <span class="REF">~~UF3N~~</span> teve diarreia?</span></p>
+            <p><span class="Qnum">DA1. </span><span class="Qtxt"><span class="REF">~~UF3N~~</span> teve diarreia nas últimas duas semanas?</span></p>
   - name: MICS7CH.DA3
     conditions:
       - logic: (UB2>=2 or (UB2<2 and (BD3=1 or BD2=8 or BD3=8))) and chsex=1
@@ -1687,12 +1687,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA5. </span><span class="Qtxt">Procurou algum conselho ou tratamento para a diarreia junto de alguma fonte?</span></p>
+            <p><span class="Qnum">DA5. </span><span class="Qtxt">Procurou aconselhamento ou tratamento para diarreia?</span></p>
   - name: MICS7CH.DA6
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA6. </span><span class="Qtxt">Onde procurou conselho ou tratamento?</span></p>
+            <p><span class="Qnum">DA6. </span><span class="Qtxt">Onde é que procurou aconselhamento ou tratamento?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Mais algum lugar?</span></p>
             <p><span class="Itxt">Registe todos os prestadores mencionados, mas <u>não</u> faça sugestões.</span></p>
             <p><span class="Itxt">Investigue para identificar cada tipo de prestador.</span></p>
@@ -1701,7 +1701,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA8. </span><span class="Qtxt">Onde procurou conselho ou tratamento pela primeira vez?</span></p>
+            <p><span class="Qnum">DA8. </span><span class="Qtxt">Onde procurou aconselhamento ou tratamento pela primeira vez? Se não conseguir determinar se se trata de um prestador público, privado ou ligado a uma ONG, registe temporariamente «76» até saber qual é a categoria adequada para a resposta.</span></p>
             <p><span class="Itxt"><u>Se não conseguir determinar se é público, privado ou de uma ONG em DA6</u>, registe temporariamente ‘76’ até saber a categoria adequada para a resposta.</span></p>
   - name: MICS7CH.DA9A
     conditions:
@@ -1747,39 +1747,39 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA10. </span><span class="Qtxt">Foi dada mais alguma coisa para tratar a diarreia?</span></p>
+            <p><span class="Qnum">DA10. </span><span class="Qtxt">Foi dado mais alguma coisa para tratar a diarreia?</span></p>
   - name: MICS7CH.DA11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">DA11. </span><span class="Qtxt">Que mais foi dado para tratar a diarreia?</span></p>
+            <p><span class="Qnum">DA11. </span><span class="Qtxt">O que foi dado para tratar a diarreia? Insista:</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Mais alguma coisa?</span></p>
             <p><span class="Itxt">Registe todos os tratamentos dados. Escreva o(s) nome(s) comercial(is) de todos os medicamentos mencionados.</span></p>
   - name: MICS7CH.AR1
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR1. </span><span class="Qtxt">Em algum momento nas últimas duas semanas, <span class="REF">~~UF3N~~</span> teve alguma doença com tosse?</span></p>
+            <p><span class="Qnum">AR1. </span><span class="Qtxt">Nas últimas duas semanas, o/a <span class="REF">~~UF3N~~</span> esteve com tosse em algum momento?</span></p>
   - name: MICS7CH.AR2
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR2. </span><span class="Qtxt">Em algum momento nas últimas duas semanas, <span class="REF">~~UF3N~~</span> teve respiração rápida e curta ou dificuldade em respirar?</span></p>
+            <p><span class="Qnum">AR2. </span><span class="Qtxt">Nas últimas duas semanas, <span class="REF">~~UF3N~~</span> teve respiração rápida, curta e forte ou dificuldade em respirar?</span></p>
   - name: MICS7CH.AR3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR3. </span><span class="Qtxt">A respiração rápida ou difícil devia-se a um problema no peito ou a nariz entupido ou com corrimento?</span></p>
+            <p><span class="Qnum">AR3. </span><span class="Qtxt">Estas dificuldades respiratórias foram devidas a um problema no peito ou nariz entupido ou que escorria?</span></p>
   - name: MICS7CH.AR4
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR4. </span><span class="Qtxt">Procurou algum conselho ou tratamento para a doença junto de alguma fonte?</span></p>
+            <p><span class="Qnum">AR4. </span><span class="Qtxt">Já procurou aconselhamento ou tratamento para a doença em algum lugar?</span></p>
   - name: MICS7CH.AR5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR5. </span><span class="Qtxt">Onde procurou conselho ou tratamento?</span></p>
+            <p><span class="Qnum">AR5. </span><span class="Qtxt">Onde procurou aconselhamento ou tratamento? Insista: Em outro lugar? Anote todos os prestadores mencionados, mas não faça sugestões.</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Mais algum lugar?</span></p>
             <p><span class="Itxt">Registe todos os prestadores mencionados, mas <u>não</u> faça sugestões.</span></p>
             <p><span class="Itxt">Investigue para identificar cada tipo de prestador.</span></p>
@@ -1802,12 +1802,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR9. </span><span class="Qtxt">Em algum momento durante a doença, <span class="REF">~~UF3N~~</span> tomou algum medicamento para a doença?</span></p>
+            <p><span class="Qnum">AR9. </span><span class="Qtxt">Em algum momento durante o período em que esteve doente, o/a <span class="REF">~~UF3N~~</span> recebeu algum medicamento para tratar esta doença?</span></p>
   - name: MICS7CH.AR10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">AR10. </span><span class="Qtxt">Que medicamento <span class="REF">~~UF3N~~</span> tomou?</span></p>
+            <p><span class="Qnum">AR10. </span><span class="Qtxt">Que medicamento foi dado a <span class="REF">~~UF3N~~</span>?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Algum outro medicamento?</span></p>
             <p><span class="Itxt">Registe todos os medicamentos dados.</span></p>
             <p><span class="Itxt"><u>Se não conseguir determinar o tipo de medicamento</u>, escreva o(s) nome(s) comercial(is) e registe temporariamente ‘W’ até saber a categoria adequada para a resposta.</span></p>
@@ -1815,7 +1815,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC1. </span><span class="Qtxt">Em algum momento nas últimas duas semanas, <span class="REF">~~UF3N~~</span> esteve doente com febre?</span></p>
+            <p><span class="Qnum">MC1. </span><span class="Qtxt">Nas últimas duas semanas, <span class="REF">~~UF3N~~</span> teve febre?</span></p>
   - name: MICS7CH.MC2
     conditions:
       - logic: chsex=1
@@ -1830,17 +1830,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC3. </span><span class="Qtxt">Algum profissional de saúde lhe disse que <span class="REF">~~UF3N~~</span> tinha malária?</span></p>
+            <p><span class="Qnum">MC3. </span><span class="Qtxt">Um profissional de saúde disse-lhe que <span class="REF">~~UF3N~~</span> estava com paludismo?</span></p>
   - name: MICS7CH.MC4
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC4. </span><span class="Qtxt">Procurou algum conselho ou tratamento para a doença junto de alguma fonte?</span></p>
+            <p><span class="Qnum">MC4. </span><span class="Qtxt">Já procurou aconselhamento ou tratamento para esta doença junto de alguma fonte?</span></p>
   - name: MICS7CH.MC5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC5. </span><span class="Qtxt">Onde procurou conselho ou tratamento?</span></p>
+            <p><span class="Qnum">MC5. </span><span class="Qtxt">Onde procurou aconselhamento ou tratamento?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Mais algum lugar?</span></p>
             <p><span class="Itxt">Registe todos os prestadores mencionados, mas <u>não</u> faça sugestões.</span></p>
             <p><span class="Itxt">Investigue para identificar cada tipo de prestador.</span></p>
@@ -1849,13 +1849,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC7. </span><span class="Qtxt">Onde procurou conselho ou tratamento pela primeira vez?</span></p>
+            <p><span class="Qnum">MC7. </span><span class="Qtxt">Onde procurou aconselhamento ou tratamento pela primeira vez?</span></p>
             <p><span class="Itxt"><u>Se não conseguir determinar se é público, privado ou de uma ONG em MC5</u>, registe temporariamente ‘76’ até saber a categoria adequada para a resposta.</span></p>
   - name: MICS7CH.MC8
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC8. </span><span class="Qtxt">Quantos dias depois de a doença começar procurou pela primeira vez conselho ou tratamento para <span class="REF">~~UF3N~~</span>?</span></p>
+            <p><span class="Qnum">MC8. </span><span class="Qtxt">Quantos dias após o início da doença procurou aconselhamento ou recebeu tratamento pela primeira vez para <span class="REF">~~UF3N~~</span>?</span></p>
             <p><span class="Itxt">Se foi imediatamente ou no mesmo dia, registe ‘00’.</span></p>
             <p><span class="Itxt">Registe ‘01’ se foi no dia seguinte; caso contrário, registe o número de dias.</span></p>
             <p><span class="Itxt">Registe ‘95’ se foram 95 dias ou mais, ou mais de três meses, depois de a doença começar.</span></p>
@@ -1863,12 +1863,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC9. </span><span class="Qtxt">Em algum momento durante a doença, <span class="REF">~~UF3N~~</span> tomou algum medicamento para a doença?</span></p>
+            <p><span class="Qnum">MC9. </span><span class="Qtxt">Em algum momento durante o período em que esteve doente, o/a <span class="REF">~~UF3N~~</span> recebeu algum medicamento para tratar esta doença?</span></p>
   - name: MICS7CH.MC10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC10. </span><span class="Qtxt">Que medicamento <span class="REF">~~UF3N~~</span> tomou?</span></p>
+            <p><span class="Qnum">MC10. </span><span class="Qtxt">Que medicamento foi dado a <span class="REF">~~UF3N~~</span>?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Algum outro medicamento?</span></p>
             <p><span class="Itxt">Registe todos os medicamentos dados.</span></p>
             <p><span class="Itxt"><u>Se não conseguir determinar o tipo de medicamento</u>, escreva o(s) nome(s) comercial(is) e registe temporariamente ‘W’ até saber a categoria adequada para a resposta.</span></p>
@@ -1876,7 +1876,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MC12. </span><span class="Qtxt">Quanto tempo depois de a febre começar <span class="REF">~~UF3N~~</span> tomou pela primeira vez uma terapia combinada à base de artemisinina?</span></p>
+            <p><span class="Qnum">MC12. </span><span class="Qtxt">Quanto tempo após o aparecimento da febre <span class="REF">~~UF3N~~</span> ele/ela tomou pela primeira vez uma terapia combinada à base de artemisinina?</span></p>
   - name: MICS7CH.UF12
     conditions:
       - questionText:
@@ -1964,7 +1964,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">AN7. </span><span class="Itxt">Número do medidor</span></p>
+            <p><span class="Inum">AN7. </span><span class="Itxt">Nome e número do medidor:</span></p>
   - name: MICS7CH.AN8
     conditions:
       - questionText:
@@ -1980,7 +1980,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">AN9. </span><span class="Itxt">A criança estava despida ao mínimo, ou seja, apenas com roupa muito leve ou roupa interior?</span></p>
+            <p><span class="Inum">AN9. </span><span class="Itxt">A criança foi despida ao mínimo?</span></p>
   - name: MICS7CH.AN11
     conditions:
       - logic: AN4<=1
@@ -2007,7 +2007,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">AN12. </span><span class="Itxt">Como foi a criança efetivamente medida? Deitada ou de pé?</span></p>
+            <p><span class="Inum">AN12. </span><span class="Itxt">Como a criança foi medida? Deitada ou em pé?</span></p>
   - name: MICS7CH.AN13
     conditions:
       - questionText:
@@ -2032,12 +2032,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HF5. </span><span class="Itxt">Número do inquiridor</span></p>
+            <p><span class="Inum">HF5. </span><span class="Itxt">Nome e número do(a) inquiridor(a): NOME Nº ___ ___</span></p>
   - name: MICS7CH.HF6
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HF6. </span><span class="Itxt">Nome da unidade de saúde</span></p>
+            <p><span class="Inum">HF6. </span><span class="Itxt">Indicar o nome do centro de saúde: NOME</span></p>
   - name: MICS7CH.HF8
     conditions:
       - questionText:
@@ -2475,5 +2475,5 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HF15. </span><span class="Itxt">Resultado da visita à unidade de saúde</span></p>
+            <p><span class="Inum">HF15. </span><span class="Itxt">Resultado da visita ao centro de saúde:</span></p>
 ...

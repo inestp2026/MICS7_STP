@@ -12,7 +12,7 @@ File=..\SharedDicts\MICS7WM.dcf
   
 [Form]
 Name=FORM001
-Label=Women's Information Panel
+Label=Painel de informação da mulher
 QuestionTextHeight=292
 Level=1
 Size=1146,702
@@ -107,7 +107,7 @@ Color=4210688
 [Text]
 Name=TEXT66
 Position=51,174,501,211
-Text=WOMEN'S INFORMATION PANEL
+Text=PAINEL DE INFORMAÇÃO DA MULHER
 Form=1
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -125,7 +125,7 @@ Color=4210688
 [Text]
 Name=TEXT68
 Position=320,48,680,134
-Text=QUESTIONNAIRE FOR \n INDIVIDUAL WOMEN
+Text=QUESTIONÁRIO INDIVIDUAL\NDA MULHER
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=39835
@@ -134,7 +134,7 @@ Color=39835
 [Text]
 Name=TEXT69
 Position=779,48,1119,91
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
@@ -143,7 +143,7 @@ Color=4210688
   
 [Form]
 Name=FORM002
-Label=Women's Background
+Label=Características da mulher
 QuestionTextHeight=249
 Level=1
 Size=628,497
@@ -199,7 +199,7 @@ Color=4210688
 [Text]
 Name=TEXT2
 Position=51,111,375,148
-Text=WOMEN'S BACKGROUND
+Text=CARACTERÍSTICAS DA MULHER
 Form=2
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -208,7 +208,7 @@ Color=49087
   
 [Form]
 Name=FORM024
-Label=Migration
+Label=Migração
 QuestionTextHeight=262
 Level=1
 Size=653,367
@@ -233,7 +233,7 @@ Color=49087
   
 [Form]
 Name=FORM000
-Label=ICT Use
+Label=Utilização das TIC
 QuestionTextHeight=249
 Level=1
 Size=593,655
@@ -264,7 +264,7 @@ Box=48,154,568,155,Etched
 [Text]
 Name=TEXT3
 Position=51,111,177,148
-Text=ICT USE
+Text=UTILIZAÇÃO DAS TIC
 Form=4
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -273,7 +273,7 @@ Color=49087
   
 [Form]
 Name=FORM013
-Label=Fertility/Birth History
+Label=Fecundidade/histórico dos nascimentos
 QuestionTextHeight=217
 Level=1
 Size=580,615
@@ -298,7 +298,7 @@ Box=51,153,530,154,Etched
 [Text]
 Name=TEXT10
 Position=51,111,501,148
-Text=FERTILITY / BIRTH HISTORY
+Text=FECUNDIDADE / HISTÓRICO DOS NASCIMENTOS
 Form=5
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -307,7 +307,7 @@ Color=49087
   
 [Form]
 Name=FORM022
-Label=Fertility/Birth History BH1 - BH2
+Label=Fecundidade/histórico dos nascimentos BH1 - BH2
 QuestionTextHeight=392
 Level=1
 Size=842,765
@@ -323,7 +323,7 @@ Box=51,154,754,155,Etched
 [Text]
 Name=TEXT11
 Position=51,111,501,148
-Text=BIRTH HISTORY - BH1 - BH2
+Text=HISTÓRICO DOS NASCIMENTOS - BH1 - BH2
 Form=6
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -332,7 +332,7 @@ Color=49087
   
 [Form]
 Name=FORM019
-Label=Fertility/Birth History
+Label=Fecundidade/histórico dos nascimentos
 QuestionTextHeight=238
 Level=1
 Size=1162,948
@@ -351,7 +351,7 @@ Box=50,153,1090,154,Etched
 [Text]
 Name=TEXT12
 Position=51,111,285,148
-Text=BIRTH HISTORY
+Text=HISTÓRICO DOS NASCIMENTOS
 Form=7
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -360,7 +360,7 @@ Color=49087
   
 [Form]
 Name=FORM009
-Label=Desire for Last Birth
+Label=Desejo do último nascimento
 QuestionTextHeight=119
 Level=1
 Size=460,330
@@ -375,7 +375,7 @@ Box=49,153,435,154,Etched
 [Text]
 Name=TEXT25
 Position=51,113,501,150
-Text=RC: DESIRE FOR LAST BIRTH
+Text=SR: DESEJO DO ÚLTIMO NASCIMENTO
 Form=8
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -384,7 +384,7 @@ Color=49087
   
 [Form]
 Name=FORM005
-Label=Antenatal Care
+Label=Cuidados pré-natais
 QuestionTextHeight=244
 Level=1
 Size=1235,810
@@ -425,7 +425,7 @@ Color=4210688
 [Text]
 Name=TEXT8
 Position=51,111,303,148
-Text=ANTENATAL CARE
+Text=CUIDADOS PRÉ-NATAIS
 Form=9
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -434,7 +434,7 @@ Color=49087
   
 [Form]
 Name=FORM027
-Label=Malaria: IPTP
+Label=Paludismo: TPI durante a gravidez
 QuestionTextHeight=180
 Level=1
 Size=623,395
@@ -449,7 +449,7 @@ Box=78,183,598,184,Etched
 [Text]
 Name=TEXT37
 Position=81,141,315,178
-Text=MALARIA: IPTP
+Text=PALUDISMO: TPI DURANTE A GRAVIDEZ
 Form=10
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -458,7 +458,7 @@ Color=49087
   
 [Form]
 Name=FORM028
-Label=Delivery Care
+Label=Cuidados durante o parto
 QuestionTextHeight=367
 Level=1
 Size=633,491
@@ -474,7 +474,7 @@ Box=88,193,608,194,Etched
 [Text]
 Name=TEXT38
 Position=91,151,325,188
-Text=DELIVERY CARE
+Text=CUIDADOS DURANTE O PARTO
 Form=11
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -483,7 +483,7 @@ Color=49087
   
 [Form]
 Name=FORM029
-Label=PN&NC: Thermal Care
+Label=SPN: higiene do recém-nascido
 QuestionTextHeight=367
 Level=1
 Size=643,480
@@ -500,7 +500,7 @@ Box=98,203,618,204,Etched
 [Text]
 Name=TEXT39
 Position=101,161,443,198
-Text=PN&NC: THERMAL CARE
+Text=SPN: HIGIENE DO RECÉM-NASCIDO
 Form=12
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -525,7 +525,7 @@ Color=4210688
   
 [Form]
 Name=FORM030
-Label=PN&NC: Cord Care
+Label=SPN: cuidados com o cordão umbilical
 QuestionTextHeight=367
 Level=1
 Size=612,358
@@ -541,7 +541,7 @@ Box=67,110,587,111,Etched
 [Text]
 Name=TEXT42
 Position=70,68,358,105
-Text=PN&NC: CORD CARE
+Text=SPN: CUIDADOS COM O CORDÃO UMBILICAL
 Form=13
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -550,7 +550,7 @@ Color=49087
   
 [Form]
 Name=FORM031
-Label=PN&NC: Birthweight
+Label=SPN: peso ao nascer
 QuestionTextHeight=367
 Level=1
 Size=625,317
@@ -582,7 +582,7 @@ Color=4210688
 [Text]
 Name=TEXT45
 Position=83,66,425,103
-Text=PN&NC:  BIRTHWEIGHT
+Text=SPN: PESO AO NASCER
 Form=14
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -591,7 +591,7 @@ Color=49087
   
 [Form]
 Name=FORM032
-Label=RC: Period Return
+Label=SR: retorno da menstruação
 QuestionTextHeight=367
 Level=1
 Size=628,194
@@ -604,7 +604,7 @@ Box=83,103,603,104,Etched
 [Text]
 Name=TEXT71
 Position=86,61,410,98
-Text=RC:  PERIOD RETURN
+Text=SR: RETORNO DA MENSTRUAÇÃO
 Form=15
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -613,7 +613,7 @@ Color=49087
   
 [Form]
 Name=FORM033
-Label=IYCF: Initial Breastfeeding
+Label=ANJCP: amamentação inicial
 QuestionTextHeight=367
 Level=1
 Size=641,327
@@ -629,7 +629,7 @@ Box=96,105,616,106,Etched
 [Text]
 Name=TEXT72
 Position=99,63,585,100
-Text=IYCF: INITIAL BREASTFEEDING
+Text=ANJCP: AMAMENTAÇÃO INICIAL
 Form=16
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -654,7 +654,7 @@ Color=4210688
   
 [Form]
 Name=FORM003
-Label=PN&NC: PNC for Newborns and Mothers
+Label=SPN: cuidados pós-parto para recém-nascidos e mães
 QuestionTextHeight=361
 Level=1
 Size=1148,690
@@ -737,7 +737,7 @@ Color=4210688
 [Text]
 Name=TEXT27
 Position=51,111,681,148
-Text=PN&NC: PNC FOR NEWBORNS AND MOTHERS
+Text=SPN: CUIDADOS PÓS-PARTO PARA RECÉM-NASCIDOS E MÃES
 Form=17
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -746,7 +746,7 @@ Color=49087
   
 [Form]
 Name=FORM034
-Label=PN&NC: Signal Care Functions
+Label=SPN: cuidados com o bebé e sintomas a observar
 QuestionTextHeight=180
 Level=1
 Size=838,492
@@ -764,7 +764,7 @@ Box=56,163,813,164,Etched
 [Text]
 Name=TEXT73
 Position=61,121,565,158
-Text=PN&NC: SIGNAL CARE FUNCTIONS
+Text=SPN: CUIDADOS COM O BEBÉ E SINTOMAS A OBSERVAR
 Form=18
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -773,7 +773,7 @@ Color=49087
   
 [Form]
 Name=FORM007
-Label=Contraception
+Label=Contraceção
 QuestionTextHeight=211
 Level=1
 Size=472,506
@@ -806,7 +806,7 @@ Color=4210688
 [Text]
 Name=TEXT15
 Position=51,111,357,148
-Text=RC: CONTRACEPTION
+Text=SR: CONTRACEÇÃO
 Form=19
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -815,7 +815,7 @@ Color=49087
   
 [Form]
 Name=FORM008
-Label=Unmet Need
+Label=Necessidade não satisfeita
 QuestionTextHeight=393
 Level=1
 Size=668,636
@@ -870,7 +870,7 @@ Color=4210688
 [Text]
 Name=TEXT16
 Position=51,111,303,148
-Text=RC: UNMET NEED
+Text=SR: NECESSIDADE NÃO SATISFEITA
 Form=20
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -879,7 +879,7 @@ Color=49087
   
 [Form]
 Name=FORM036
-Label=Menstural Health and Hygene
+Label=Saúde e higiene menstrual
 QuestionTextHeight=180
 Level=1
 Size=647,618
@@ -899,7 +899,7 @@ Box=59,164,576,165,Etched
 [Text]
 Name=TEXT75
 Position=61,121,565,158
-Text=MENSTRUAL HEALTH AND HYGIENE
+Text=SAÚDE E HIGIENE MENSTRUAL
 Form=21
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -934,7 +934,7 @@ Color=49087
   
 [Form]
 Name=FORM038
-Label=SDG16: Safety
+Label=ODS16: segurança
 QuestionTextHeight=180
 Level=1
 Size=704,301
@@ -948,7 +948,7 @@ Box=59,163,679,164,Etched
 [Text]
 Name=TEXT80
 Position=61,121,295,158
-Text=SDG16: SAFETY
+Text=ODS16: SEGURANÇA
 Form=23
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -957,7 +957,7 @@ Color=49087
   
 [Form]
 Name=FORM012
-Label=Marriage/Union
+Label=Casamento/união de facto
 QuestionTextHeight=265
 Level=1
 Size=558,549
@@ -1052,7 +1052,7 @@ Color=4210688
 [Text]
 Name=TEXT1
 Position=51,111,303,148
-Text=MARRIAGE/UNION
+Text=CASAMENTO/UNIÃO DE FACTO
 Form=24
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1061,7 +1061,7 @@ Color=49087
   
 [Form]
 Name=FORM014
-Label=RC: Sexual Activity
+Label=SR: atividade sexual
 QuestionTextHeight=360
 Level=1
 Size=394,497
@@ -1093,7 +1093,7 @@ Color=4210688
 [Text]
 Name=TEXT4
 Position=51,111,393,148
-Text=RC: SEXUAL ACTIVITY
+Text=SR: ATIVIDADE SEXUAL
 Form=25
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1102,7 +1102,7 @@ Color=49087
   
 [Form]
 Name=FORM015
-Label=Decision-making on Reproductive Health
+Label=Tomada de decisão em matéria de saúde reprodutiva
 QuestionTextHeight=180
 Level=1
 Size=842,422
@@ -1118,7 +1118,7 @@ Box=60,164,379,165,Etched
 [Text]
 Name=TEXT20
 Position=61,121,817,158
-Text=RC: DECISION-MAKING ON REPRODUCTIVE HEALTH
+Text=SR: TOMADA DE DECISÃO EM MATÉRIA DE SAÚDE REPRODUTIVA
 Form=26
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1127,7 +1127,7 @@ Color=49087
   
 [Form]
 Name=FORM016
-Label=Mental Health 1
+Label=Saúde mental 1
 QuestionTextHeight=198
 Level=1
 Size=1109,662
@@ -1174,7 +1174,7 @@ Box=68,174,688,175,Etched
 [Text]
 Name=TEXT24
 Position=68,131,338,168
-Text=MENTAL HEALTH 1
+Text=SAÚDE MENTAL 1
 Form=27
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1183,7 +1183,7 @@ Color=49087
   
 [Form]
 Name=FORM041
-Label=Mental Health 2
+Label=Saúde mental 2
 QuestionTextHeight=397
 Level=1
 Size=1337,873
@@ -1221,7 +1221,7 @@ Box=78,185,925,186,Etched
 [Text]
 Name=TEXT82
 Position=80,142,350,179
-Text=MENTAL HEALTH 2
+Text=SAÚDE MENTAL 2
 Form=28
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1230,7 +1230,7 @@ Color=49087
   
 [Form]
 Name=FORM004
-Label=Violence Against Woman
+Label=Violência contra as mulheres
 QuestionTextHeight=320
 Level=1
 Size=4348,1010
@@ -1242,7 +1242,7 @@ Box=57,153,532,154,Etched
 [Text]
 Name=TEXT18
 Position=56,110,452,147
-Text=VIOLENCE AGAINST WOMEN
+Text=VIOLÊNCIA CONTRA AS MULHERES
 Form=29
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1251,7 +1251,7 @@ Color=49087
   
 [Form]
 Name=FORM023
-Label=End of Interview
+Label=Fim da entrevista
 QuestionTextHeight=180
 Level=1
 Size=972,1225
@@ -1302,7 +1302,7 @@ Color=4210688
 [Text]
 Name=TEXT64
 Position=51,111,339,148
-Text=END OF INTERVIEW
+Text=FIM DA ENTREVISTA
 Form=30
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=49087
@@ -1316,7 +1316,7 @@ Label=Women
 [Group]
 Required=Yes
 Name=FORMWM
-Label=Women's Information Panel
+Label=Painel de informação da mulher
 Form=1
 Max=1
   
@@ -1332,7 +1332,7 @@ Form=1
   
 [Text]
 Position=51,263,336,295
-Text=WM1. Cluster number
+Text=WM1. Número da AE selecionada
 Color=4210688
  
   
@@ -1348,7 +1348,7 @@ Form=1
   
 [Text]
 Position=51,325,366,357
-Text=WM2. Household number
+Text=WM2. Número do Agregado Familiar
 Color=4210688
  
   
@@ -1365,7 +1365,7 @@ Form=1
   
 [Text]
 Position=51,389,501,421
-Text=WM3. Woman’s name, line number
+Text=WM3. Nome e número de linha da mulher
 Color=4210688
  
   
@@ -1392,7 +1392,7 @@ Form=1
   
 [Text]
 Position=629,263,959,295
-Text=WM4. Supervisor number
+Text=WM4. Nome e número do chefe da equipa
 Color=4210688
  
   
@@ -1408,7 +1408,7 @@ Form=1
   
 [Text]
 Position=629,325,974,357
-Text=WM5. Interviewer number
+Text=WM5. Nome e número do/a inquiridor/a
 Color=4210688
  
   
@@ -1424,7 +1424,7 @@ Form=1
   
 [Text]
 Position=629,389,974,453
-Text=Interviewer number for \nHousehold Questionnaire
+Text=Número do inquiridor do\nquestionário do agregado
 Color=4210688
  
   
@@ -1440,7 +1440,7 @@ Form=1
   
 [Text]
 Position=51,522,336,554
-Text=WM6. Interview date
+Text=WM6. Dia / Mês / Ano da entrevista
 Color=4210688
  
   
@@ -1478,7 +1478,7 @@ Form=1
   
 [Text]
 Position=629,522,1004,554
-Text=WM7. Interview start time
+Text=WM7. Hora de início da entrevista
 Color=4210688
  
   
@@ -1527,7 +1527,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMWB
-Label=Women's Background
+Label=Características da mulher
 Form=2
 Max=1
   
@@ -1682,7 +1682,7 @@ Text=WB7B3
 [Group]
 Required=Yes
 Name=FORMMG
-Label=Migration
+Label=Migração
 Form=3
 Max=1
   
@@ -1732,7 +1732,7 @@ Text=WB10
 [Group]
 Required=Yes
 Name=FORMIC
-Label=ICT Use
+Label=Utilização das TIC
 Form=4
 Max=1
   
@@ -1992,7 +1992,7 @@ Text=IC11
 [Group]
 Required=Yes
 Name=FORMCM
-Label=Fertility/Birth History
+Label=Fecundidade/histórico dos nascimentos
 Form=5
 Max=1
   
@@ -2167,7 +2167,7 @@ Form=5
   
 [Text]
 Position=269,372,524,500
-Text=CM11. Sum of\nanswers to \nCM3, CM4, CM6, \nCM7, CM9 and CM10
+Text=CM11. Some as\nrespostas de CM3,\nCM4, CM6, CM7,\nCM9 e CM10
 Color=4210688
  
   
@@ -2191,7 +2191,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMBX
-Label=Fertility/Birth History BH1 - BH2
+Label=Fecundidade/histórico dos nascimentos BH1 - BH2
 Form=6
 Max=1
   
@@ -2211,7 +2211,7 @@ Color=4210688
   
 [Grid]
 Name=FORMBX_ROSTER
-Label=Fertility/Birth History (initial)
+Label=Fecundidade/histórico dos nascimentos (inicial)
 Form=6
 Required=No
 Type=Record
@@ -2419,7 +2419,7 @@ Width=302
   
 [HeaderText]
 Position=4,0,297,40
-Text=Another live birth?
+Text=Outro nado-vivo?
 HorizontalAlignment=Center
 VerticalAlignment=Middle
 Color=4210688
@@ -2432,7 +2432,7 @@ DataCaptureType=RadioButton
 Keyboard=1033
   
 [Text]
-Text=Another live birth?
+Text=Outro nado-vivo?
 HorizontalAlignment=Center
 VerticalAlignment=Middle
 Color=4210688
@@ -2452,7 +2452,7 @@ Form=6
   
 [Text]
 Position=56,685,341,717
-Text=Another live birth?
+Text=Outro nado-vivo?
 Color=4210688
  
 [EndGroup]
@@ -2460,7 +2460,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMBH
-Label=Fertility/Birth History
+Label=Fecundidade/histórico dos nascimentos
 Form=7
 Max=1
   
@@ -2480,7 +2480,7 @@ Color=4210688
   
 [Grid]
 Name=FORMBH_ROSTER
-Label=Birth history
+Label=Histórico dos nascimentos
 Form=7
 Required=No
 Type=Record
@@ -2939,7 +2939,7 @@ Form=7
   
 [Text]
 Position=55,728,1060,760
-Text=CM15. Number in CM11 and number of births listed in BH roster same?
+Text=CM15. Compare o número em CM11 com o número de filhos registados no módulo histórico dos nascimentos acima e verifique
 Form=5
 Color=4210688
  
@@ -2956,7 +2956,7 @@ Form=7
   
 [Text]
 Position=55,784,805,816
-Text=CM17. Last birth occurred within the last 2 years?
+Text=CM17. Nados-vivos nos últimos dois anos
 Form=5
 Color=4210688
  
@@ -2974,7 +2974,7 @@ Form=7
   
 [Text]
 Position=55,842,415,874
-Text=CM18. Name of last birth
+Text=CM18. Nome do último filho nascido
 Form=5
 Color=4210688
  
@@ -2983,7 +2983,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMDB
-Label=Desire for Last Birth
+Label=Desejo do último nascimento
 Form=8
 Max=1
   
@@ -3023,7 +3023,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMN
-Label=Antenatal Care
+Label=Cuidados pré-natais
 Form=9
 Max=1
   
@@ -3202,7 +3202,7 @@ Text=MN6G
 [Group]
 Required=Yes
 Name=FORMMN2
-Label=Malaria: IPTP
+Label=Paludismo: TPI durante a gravidez
 Form=10
 Max=1
   
@@ -3253,7 +3253,7 @@ Text=MN18
 [Group]
 Required=Yes
 Name=FORMMN3
-Label=Delivery Care
+Label=Cuidados durante o parto
 Form=11
 Max=1
   
@@ -3318,7 +3318,7 @@ Text=MN22
 [Group]
 Required=Yes
 Name=FORMMN4
-Label=PN&NC: Thermal Care
+Label=SPN: higiene do recém-nascido
 Form=12
 Max=1
   
@@ -3391,7 +3391,7 @@ Form=12
 [Group]
 Required=Yes
 Name=FORMMN5
-Label=PN&NC: Cord Care
+Label=SPN: cuidados com o cordão umbilical
 Form=13
 Max=1
   
@@ -3463,7 +3463,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMN6
-Label=PN&NC: Birthweight
+Label=SPN: peso ao nascer
 Form=14
 Max=1
   
@@ -3531,7 +3531,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMN7
-Label=RC: Period Return
+Label=SR: retorno da menstruação
 Form=15
 Max=1
   
@@ -3555,7 +3555,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMN8
-Label=IYCF: Initial Breastfeeding
+Label=ANJCP: amamentação inicial
 Form=16
 Max=1
   
@@ -3621,7 +3621,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMPN
-Label=PN&NC: PNC for Newborns and Mothers
+Label=SPN: cuidados pós-parto para recém-nascidos e mães
 Form=17
 Max=1
   
@@ -3944,7 +3944,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMPN2
-Label=PN&NC: Signal Care Functions
+Label=SPN: cuidados com o bebé e sintomas a observar
 Form=18
 Max=1
   
@@ -4054,7 +4054,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMCP
-Label=Contraception
+Label=Contraceção
 Form=19
 Max=1
   
@@ -4113,7 +4113,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMUN
-Label=Unmet Need
+Label=Necessidade não satisfeita
 Form=20
 Max=1
   
@@ -4267,7 +4267,7 @@ Form=20
 [Group]
 Required=Yes
 Name=FORMUN2
-Label=Menstural Health and Hygene
+Label=Saúde e higiene menstrual
 Form=21
 Max=1
   
@@ -4465,7 +4465,7 @@ Text=HP6
 [Group]
 Required=Yes
 Name=FORMVT1
-Label=SDG16: Safety
+Label=ODS16: segurança
 Form=23
 Max=1
   
@@ -4505,7 +4505,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMA
-Label=Marriage/Union
+Label=Casamento/união de facto
 Form=24
 Max=1
   
@@ -4629,7 +4629,7 @@ Form=24
 [Group]
 Required=Yes
 Name=FORMSB
-Label=RC: Sexual Activity
+Label=SR: atividade sexual
 Form=25
 Max=1
   
@@ -4677,7 +4677,7 @@ Form=25
 [Group]
 Required=Yes
 Name=FORMDM
-Label=Decision-making on Reproductive Health
+Label=Tomada de decisão em matéria de saúde reprodutiva
 Form=26
 Max=1
   
@@ -4733,7 +4733,7 @@ Text=DM6
 [Group]
 Required=Yes
 Name=FORMMH
-Label=Mental Health 1
+Label=Saúde mental 1
 Form=27
 Max=1
   
@@ -5228,7 +5228,7 @@ Text=MH38
 [Group]
 Required=Yes
 Name=FORMMH2
-Label=Mental Health 2
+Label=Saúde mental 2
 Form=28
 Max=1
   
@@ -5577,7 +5577,7 @@ Text=MH51
 [Group]
 Required=Yes
 Name=FORMVW
-Label=Violence Against Woman
+Label=Violência contra as mulheres
 Form=29
 Max=1
   
@@ -5590,56 +5590,56 @@ Max=1
   
 [Block]
 Name=BLOCK000
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=0
 Length=0
   
 [Block]
 Name=BLOCK001
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=1
 Length=0
   
 [Block]
 Name=BLOCK002
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=2
 Length=0
   
 [Block]
 Name=BLOCK003
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=3
 Length=0
   
 [Block]
 Name=BLOCK004
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=4
 Length=0
   
 [Block]
 Name=BLOCK005
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=5
 Length=0
   
 [Block]
 Name=BLOCK006
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=6
 Length=0
   
 [Block]
 Name=BLOCK007
-Label=New Block
+Label=Novo bloco
 DisplayTogether=Yes
 Position=7
 Length=0
@@ -5649,7 +5649,7 @@ Length=0
 [Group]
 Required=Yes
 Name=FORMEND
-Label=End of Interview
+Label=Fim da entrevista
 Form=30
 Max=1
   
@@ -5665,7 +5665,7 @@ Form=30
   
 [Text]
 Position=51,235,411,267
-Text=WM10. Interview end time
+Text=WM10. Hora de fim da entrevista
 Form=24
 Color=4210688
  
@@ -5824,7 +5824,7 @@ Text=WM15I
   
 [Grid]
 Name=MODWPN000
-Label=MICS plus consent
+Label=Consentimento MICS Plus
 Form=30
 Required=No
 Type=Record

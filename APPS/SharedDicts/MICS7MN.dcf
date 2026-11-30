@@ -20,7 +20,7 @@ Name=MN
 [IdItems]
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Número de AE Selecionada|Cluster number
 Name=MWM1
 Start=1
 Len=5
@@ -44,7 +44,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número de linha do homem|Man's line number
+Label=Nome e número da linha do homem: NOME|Man's line number
 Name=MWM3
 Start=14
 Len=2
@@ -52,7 +52,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de linha do homem
+Label=Nome e número da linha do homem: NOME
 Name=MWM3_VST
 Value=1:50
 
@@ -70,7 +70,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número do supervisor|Supervisor number
+Label=Nome e número do chefe da equipa: NOME|Supervisor number
 Name=MWM4
 Start=36
 Len=3
@@ -78,7 +78,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número do/a Inquiridor/a: NomE|Interviewer number
 Name=MWM5
 Start=39
 Len=3
@@ -86,7 +86,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Data da entrevista|Date of interview
+Label=Dia / Mês / Ano da entrevista|Date of interview
 Name=MWM6
 Start=42
 Len=8
@@ -161,7 +161,7 @@ Value=1;SIM, JÁ ENTREVISTADO|YES, INTERVIEWED ALREADY
 Value=2;NÃO, PRIMEIRA ENTREVISTA|NO, FIRST INTERVIEW
 
 [Item]
-Label=Consentimento|Consent
+Label=A entrevista durará cerca de 20 minutos. mais uma vez, todas as informações recolhidas ficarão estritamente confidenciais e anônimas. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. POSSO COMEÇAR AGORA?|Consent
 Name=MWM9
 Start=51
 Len=1
@@ -169,7 +169,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento
+Label=A entrevista durará cerca de 20 minutos. mais uma vez, todas as informações recolhidas ficarão estritamente confidenciais e anônimas. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. POSSO COMEÇAR AGORA?
 Name=MWM9_VST
 Value=1;SIM|YES
 Value=2;NÃO / NÃO PERGUNTADO|NO / NOT ASKED
@@ -459,7 +459,7 @@ Value=9;SETEMBRO|SEPTEMBER
 Value=10;OUTUBRO|OCTOBER
 Value=11;NOVEMBRO|NOVEMBER
 Value=12;DEZEMBRO|DECEMBER
-Value=98;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NS MÊS|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -475,11 +475,12 @@ ZeroFill=Yes
 Label=Ano de nascimento do homem
 Name=MWB3Y_VST
 Value=1975:2010
-Value=9998;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NS MÊS
+Value=9998;DATA DE NASCIMENTO: NS ANO|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade do homem|Age of man
+Label=Qual é a sua idade?|Age of man
 Name=MWB4
 Start=22
 Len=2
@@ -487,12 +488,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade do homem
+Label=Qual é a sua idade?
 Name=MWB4_VST
 Value=15:49
 
 [Item]
-Label=Nasceu neste país ou noutro país|Born in this country or another one
+Label=Onde nasceu? No país ou noutro país?|Born in this country or another one
 Name=MWB5
 Start=24
 Len=1
@@ -500,10 +501,10 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nasceu neste país ou noutro país
+Label=Onde nasceu? No país ou noutro país?
 Name=MWB5_VS1
-Value=1;ESTE PAÍS|THIS COUNTRY
-Value=2;OUTRO PAÍS|OTHER COUNTRY
+Value=1;MESTE PAÍS|THIS COUNTRY
+Value=2;OUTROS PAÍSES|OTHER COUNTRY
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -527,7 +528,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=País de nascimento|Country of birth
+Label=Em que país nasceu?|Country of birth
 Name=MWB6
 Start=27
 Len=3
@@ -535,7 +536,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=País de nascimento
+Label=Em que país nasceu?
 Name=MWB6_VS1
 Value=4;Afeganistão|Afghanistan
 Value=8;Albânia|Albania
@@ -786,7 +787,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / INCAPAZ DE DETERMINAR|UNABLE TO DETERMINE
 Value=998;NÃO SABE|DK
 Value=999;SEM RESPOSTA|NO RESPONSE
 
@@ -807,7 +808,7 @@ Value=3;NÃO, SEM CIDADANIA|NO, NO CITIZENSHIP
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tem nacionalidade de outro país|Have citizenship from another country
+Label=Tem a cidadania de outro país?|Have citizenship from another country
 Name=MWB7A
 Start=31
 Len=1
@@ -815,7 +816,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tem nacionalidade de outro país
+Label=Tem a cidadania de outro país?
 Name=MWB7A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1081,7 +1082,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / INCAPAZ DE DETERMINAR|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1345,7 +1346,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / INCAPAZ DE DETERMINAR|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1609,7 +1610,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / INCAPAZ DE DETERMINAR|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1684,7 +1685,7 @@ Required=No
 RecordLen=20
 
 [Item]
-Label=Tempo de residência na cidade, vila ou aldeia atual|Time lived in current city/town/village
+Label=Há quanto tempo vive continuamente neste nome do bairro, vila/comunidade ou localidade de residência actual?|Time lived in current city/town/village
 Name=MWB8
 Start=16
 Len=2
@@ -1692,14 +1693,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tempo de residência na cidade, vila ou aldeia atual
+Label=Há quanto tempo vive continuamente neste nome do bairro, vila/comunidade ou localidade de residência actual?
 Name=MWB8_VS1
 Value=0:48;ANOS|YEARS
 Value=95;SEMPRE / DESDE O NASCIMENTO|ALWAYS / SINCE BIRTH
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tipo de local de residência antes da mudança|Type of place before move
+Label=Pouco antes de mudar para cá, vivia num bairro, vila, comunidade ou numa localidade?|Type of place before move
 Name=MWB9
 Start=18
 Len=1
@@ -1707,17 +1708,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de local de residência antes da mudança
+Label=Pouco antes de mudar para cá, vivia num bairro, vila, comunidade ou numa localidade?
 Name=MWB9_VS1
-Value=1;CIDADE|CITY
-Value=2;VILA|TOWN
-Value=3;ZONA RURAL|RURAL AREA
-Value=5;NÃO FOI POSSÍVEL DETERMINAR SE CIDADE/VILA/ZONA RURAL|UNABLE TO DETERMINE IF CITY/TOWN/RURAL
+Value=1;BAIRRO|CITY
+Value=2;VILA / COMUNIDADE|TOWN
+Value=3;LOCALIDADE|RURAL AREA
+Value=5;IMPOSSÍVEL DETERMINAR SE BAIRRO / VILA / COMUNIDADE / LOCALIDADE|UNABLE TO DETERMINE IF CITY/TOWN/RURAL
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK/ DON'T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Região de residência antes da mudança|Region lived before move
+Label=Antes de vir morar aqui, em que distrito morava?|Region lived before move
 Name=MWB10
 Start=19
 Len=2
@@ -1725,14 +1726,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Região de residência antes da mudança
+Label=Antes de vir morar aqui, em que distrito morava?
 Name=MWB10_VS1
 Value=1;REGIÃO 1|REGION 1
 Value=2;REGIÃO 2|REGION 2
 Value=3;REGIÃO 3|REGION 3
 Value=4;REGIÃO 4|REGION 4
 Value=5;REGIÃO 5|REGION 5
-Value=96;FORA DO PAÍS|OUTSIDE OF COUNTRY
+Value=96;FORA DO PAÍS (NO ESTRANGEIRO)|OUTSIDE OF COUNTRY
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Record]
@@ -1773,7 +1774,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização de telemóvel nos últimos 3 meses|Mobile phone usage in the last 3 months
+Label=Durante os últimos 3 meses, com que frequência utilizou telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?|Mobile phone usage in the last 3 months
 Name=MIC3
 Start=18
 Len=1
@@ -1781,16 +1782,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização de telemóvel nos últimos 3 meses
+Label=Durante os últimos 3 meses, com que frequência utilizou telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?
 Name=MIC3_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez utilizou um computador ou tablet|Ever used a computer or a tablet
+Label=O Senhor já utilizou um computador, seja um computador de secretária, um portátil, um tablet ou um dispositivo semelhante?|Ever used a computer or a tablet
 Name=MIC4
 Start=19
 Len=1
@@ -1798,14 +1799,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez utilizou um computador ou tablet
+Label=O Senhor já utilizou um computador, seja um computador de secretária, um portátil, um tablet ou um dispositivo semelhante?
 Name=MIC4_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização de computador ou tablet nos últimos 3 meses|Computer / tablet usage in the last 3 months
+Label=Nos últimos 3 meses, utilizou um computador ou tablet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou? Se « Pelo menos uma vez por semana », insistir: Diria que isso acontece quase todos os dias?|Computer / tablet usage in the last 3 months
 Name=MIC5
 Start=20
 Len=1
@@ -1813,16 +1814,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização de computador ou tablet nos últimos 3 meses
+Label=Nos últimos 3 meses, utilizou um computador ou tablet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou? Se « Pelo menos uma vez por semana », insistir: Diria que isso acontece quase todos os dias?
 Name=MIC5_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Copiou e colou conteúdo num documento|During the last 3 months: Use a copy / paste in document
+Label=Utilizou uma função de copiar colar para duplicar ou mover dados, informações e conteúdos em meios digitais, por exemplo, dentro de um documento, entre dispositivos ou na nuvem?|During the last 3 months: Use a copy / paste in document
 Name=MIC7B
 Start=21
 Len=1
@@ -1830,14 +1831,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Copiou e colou conteúdo num documento
+Label=Utilizou uma função de copiar colar para duplicar ou mover dados, informações e conteúdos em meios digitais, por exemplo, dentro de um documento, entre dispositivos ou na nuvem?
 Name=MIC7B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Enviou um e-mail com ficheiro anexo|During the last 3 months: Send an e-mail with attached file
+Label=Enviou uma mensagem, por exemplo, por e-mail, serviço de mensagens ou SMS, com um ficheiro anexado, por exemplo, um documento, uma imagem ou um vídeo?|During the last 3 months: Send an e-mail with attached file
 Name=MIC7C
 Start=22
 Len=1
@@ -1845,14 +1846,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Enviou um e-mail com ficheiro anexo
+Label=Enviou uma mensagem, por exemplo, por e-mail, serviço de mensagens ou SMS, com um ficheiro anexado, por exemplo, um documento, uma imagem ou um vídeo?
 Name=MIC7C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Utilizou uma fórmula aritmética básica numa folha de cálculo|During the last 3 months: Use a basic arithmetic formula in a spreadsheet
+Label=Utilizou uma fórmula aritmética básica numa|During the last 3 months: Use a basic arithmetic formula in a spreadsheet
 Name=MIC7D
 Start=23
 Len=1
@@ -1860,14 +1861,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Utilizou uma fórmula aritmética básica numa folha de cálculo
+Label=Utilizou uma fórmula aritmética básica numa
 Name=MIC7D_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Ligou e instalou um novo dispositivo|During the last 3 months: Connect and install a new device
+Label=Conetou e instalou um novo dispositivo, como um modem, uma câmara ou uma impressora?|During the last 3 months: Connect and install a new device
 Name=MIC7E
 Start=24
 Len=1
@@ -1875,14 +1876,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Ligou e instalou um novo dispositivo
+Label=Conetou e instalou um novo dispositivo, como um modem, uma câmara ou uma impressora?
 Name=MIC7E_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Procurou, descarregou, instalou e configurou software|During the last 3 months: Find, download, install and configure software
+Label=Procurou, descarregou, instalou e configurou um software?|During the last 3 months: Find, download, install and configure software
 Name=MIC7F
 Start=25
 Len=1
@@ -1890,14 +1891,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Procurou, descarregou, instalou e configurou software
+Label=Procurou, descarregou, instalou e configurou um software?
 Name=MIC7F_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Criou uma apresentação eletrónica|During the last 3 months: Create an electronic presentation
+Label=Criou uma apresentação eletrónica com recurso a um software adequado, incluindo texto, imagem, som, vídeo ou gráficos?|During the last 3 months: Create an electronic presentation
 Name=MIC7G
 Start=26
 Len=1
@@ -1905,14 +1906,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Criou uma apresentação eletrónica
+Label=Criou uma apresentação eletrónica com recurso a um software adequado, incluindo texto, imagem, som, vídeo ou gráficos?
 Name=MIC7G_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Transferiu um ficheiro|During the last 3 months: Transfer a file
+Label=Transferiu um ficheiro de um computador para outro dispositivo?|During the last 3 months: Transfer a file
 Name=MIC7H
 Start=27
 Len=1
@@ -1920,14 +1921,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Transferiu um ficheiro
+Label=Transferiu um ficheiro de um computador para outro dispositivo?
 Name=MIC7H_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Configurou medidas de segurança eficazes|During the last 3 months: Set up effective security measures
+Label=Implementou medidas de segurança eficazes, como palavras-passe fortes ou notificações de tentativas de ligação, para proteger os dispositivos e as contas online?|During the last 3 months: Set up effective security measures
 Name=MIC7I
 Start=28
 Len=1
@@ -1935,14 +1936,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Configurou medidas de segurança eficazes
+Label=Implementou medidas de segurança eficazes, como palavras-passe fortes ou notificações de tentativas de ligação, para proteger os dispositivos e as contas online?
 Name=MIC7I_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Alterou definições de privacidade|During the last 3 months: Change privacy settings
+Label=Alterou as definições de privacidade no seu dispositivo, conta ou aplicação para limitar a partilha de dados e informações pessoais, tais como o seu nome, contactos ou fotografias?|During the last 3 months: Change privacy settings
 Name=MIC7J
 Start=29
 Len=1
@@ -1950,14 +1951,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Alterou definições de privacidade
+Label=Alterou as definições de privacidade no seu dispositivo, conta ou aplicação para limitar a partilha de dados e informações pessoais, tais como o seu nome, contactos ou fotografias?
 Name=MIC7J_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Verificou a fiabilidade de informações encontradas na Internet|During the last 3 months: Verify the reliability of information found online
+Label=Verificou a fiabilidade das informações encontradas online?|During the last 3 months: Verify the reliability of information found online
 Name=MIC7K
 Start=30
 Len=1
@@ -1965,14 +1966,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Verificou a fiabilidade de informações encontradas na Internet
+Label=Verificou a fiabilidade das informações encontradas online?
 Name=MIC7K_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Escreveu um programa informático|During the last 3 months: Write a computer program
+Label=Escreve um programa informático utilizando uma linguagem de programação especializada, incluindo a programação ou à codificação em ambientes digitais, por exemplo, o desenvolvimento de software ou de aplicações|During the last 3 months: Write a computer program
 Name=MIC7L
 Start=31
 Len=1
@@ -1980,14 +1981,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Escreveu um programa informático
+Label=Escreve um programa informático utilizando uma linguagem de programação especializada, incluindo a programação ou à codificação em ambientes digitais, por exemplo, o desenvolvimento de software ou de aplicações
 Name=MIC7L_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez utilizou a Internet|Ever used internet
+Label=Já utilizou a Internet a partir de qualquer lugar e de qualquer dispositivo?|Ever used internet
 Name=MIC10
 Start=32
 Len=1
@@ -1995,14 +1996,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez utilizou a Internet
+Label=Já utilizou a Internet a partir de qualquer lugar e de qualquer dispositivo?
 Name=MIC10_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização da Internet nos últimos 3 meses|Internet usage in the last 3 months
+Label=Nos últimos 3 meses, utilizou a Internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?|Internet usage in the last 3 months
 Name=MIC11
 Start=33
 Len=1
@@ -2010,9 +2011,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização da Internet nos últimos 3 meses
+Label=Nos últimos 3 meses, utilizou a Internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?
 Name=MIC11_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
@@ -2026,7 +2027,7 @@ Required=No
 RecordLen=17
 
 [Item]
-Label=Sente-se seguro ao caminhar sozinho no bairro depois de escurecer|Feeling safe walking alone in neighbourhood after dark
+Label=Gostaria agora de avaliar a sua sensação de segurança em determinadas situações. Sente-se seguro quando anda sozinho pelo seu bairro/localidade depois de anoitecer?|Feeling safe walking alone in neighbourhood after dark
 Name=MVT20
 Start=16
 Len=1
@@ -2034,17 +2035,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sente-se seguro ao caminhar sozinho no bairro depois de escurecer
+Label=Gostaria agora de avaliar a sua sensação de segurança em determinadas situações. Sente-se seguro quando anda sozinho pelo seu bairro/localidade depois de anoitecer?
 Name=MVT20_VST
 Value=1;MUITO SEGURO|VERY SAFE
 Value=2;SEGURO|SAFE
 Value=3;INSEGURO|UNSAFE
 Value=4;MUITO INSEGURO|VERY UNSAFE
-Value=7;NUNCA ANDA SOZINHO DEPOIS DE ESCURECER|NEVER WALK ALONE AFTER DARK
+Value=7;NUNCA CAMINHA SOZINHO(A) DEPOIS DE ANOITECER|NEVER WALK ALONE AFTER DARK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sente-se seguro em casa sozinho depois de escurecer|Feeling safe at home alone after dark
+Label=Sente-se seguro quando está sozinho em casa depois de anoitecer?|Feeling safe at home alone after dark
 Name=MVT21
 Start=17
 Len=1
@@ -2052,13 +2053,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sente-se seguro em casa sozinho depois de escurecer
+Label=Sente-se seguro quando está sozinho em casa depois de anoitecer?
 Name=MVT21_VST
 Value=1;MUITO SEGURO|VERY SAFE
 Value=2;SEGURO|SAFE
 Value=3;INSEGURO|UNSAFE
 Value=4;MUITO INSEGURO|VERY UNSAFE
-Value=7;NUNCA SOZINHO DEPOIS DE ESCURECER|NEVER ALONE AFTER DARK
+Value=7;NUNCA ESTÁ SOZINHO(A) DEPOIS DE ANOITECER|NEVER ALONE AFTER DARK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Record]
@@ -2069,7 +2070,7 @@ Required=No
 RecordLen=37
 
 [Item]
-Label=Atualmente é casado ou vive em união com uma mulher|Currently married or living with a woman
+Label=Atualmente é casado ou vive com alguém como se fossem casados (união de facto)?|Currently married or living with a woman
 Name=MMA1
 Start=16
 Len=1
@@ -2077,15 +2078,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Atualmente é casado ou vive em união com uma mulher
+Label=Atualmente é casado ou vive com alguém como se fossem casados (união de facto)?
 Name=MMA1_VST
 Value=1;SIM, ATUALMENTE CASADO|YES, CURRENTLY MARRIED
-Value=2;SIM, VIVE COM UMA COMPANHEIRA|YES, LIVING WITH A PARTNER
-Value=3;NÃO, NÃO ESTÁ EM UNIÃO|NO, NOT IN UNION
+Value=2;SIM, VIVE COM ALGUÉM EM UNIÃO DE FACTO|YES, LIVING WITH A PARTNER
+Value=3;NÃO, NÃO VIVE EM UNIÃO|NO, NOT IN UNION
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outras esposas ou companheiras com quem coabita|Other wifes or live-in partners
+Label=Tem outras parceiras ou atualmente vive com outras mulheres como se fossem casados (união de facto)?|Other wifes or live-in partners
 Name=MMA3
 Start=17
 Len=1
@@ -2093,14 +2094,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outras esposas ou companheiras com quem coabita
+Label=Tem outras parceiras ou atualmente vive com outras mulheres como se fossem casados (união de facto)?
 Name=MMA3_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de esposas ou companheiras com quem coabita|Number of wifes or live-in partners
+Label=Quantas outras mulheres ou parceiras tem?|Number of wifes or live-in partners
 Name=MMA4
 Start=18
 Len=2
@@ -2108,14 +2109,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de esposas ou companheiras com quem coabita
+Label=Quantas outras mulheres ou parceiras tem?
 Name=MMA4_VST
 Value=1:19
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez foi casado ou viveu em união com uma mulher|Ever married or lived with a woman
+Label=Já foi casado ou já viveu com alguém como se fossem casados (união de facto)?|Ever married or lived with a woman
 Name=MMA5
 Start=20
 Len=1
@@ -2123,15 +2124,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez foi casado ou viveu em união com uma mulher
+Label=Já foi casado ou já viveu com alguém como se fossem casados (união de facto)?
 Name=MMA5_VST
-Value=1;SIM, FOI CASADO|YES, FORMERLY MARRIED
-Value=2;SIM, VIVEU COM UMA COMPANHEIRA|YES, FORMERLY LIVED WITH A PARTNER
+Value=1;SIM, JÁ FOI CASADO|YES, FORMERLY MARRIED
+Value=2;SIM, VIVEU EM UNIÃO|YES, FORMERLY LIVED WITH A PARTNER
 Value=3;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Estado civil|Marital status
+Label=Qual é o seu estado civil atual: é viúvo, divorciado ou separado?|Marital status
 Name=MMA6
 Start=21
 Len=1
@@ -2139,7 +2140,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Estado civil
+Label=Qual é o seu estado civil atual: é viúvo, divorciado ou separado?
 Name=MMA6_VST
 Value=1;VIÚVO|WIDOWED
 Value=2;DIVORCIADO|DIVORCED
@@ -2147,7 +2148,7 @@ Value=3;SEPARADO|SEPARATED
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Foi casado ou viveu em união com uma mulher uma ou mais vezes|Married or lived with a woman once or more than once
+Label=Já foi casado ou já viveu com alguém como se fossem casados uma ou mais de uma vez?|Married or lived with a woman once or more than once
 Name=MMA7
 Start=22
 Len=1
@@ -2155,9 +2156,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Foi casado ou viveu em união com uma mulher uma ou mais vezes
+Label=Já foi casado ou já viveu com alguém como se fossem casados uma ou mais de uma vez?
 Name=MMA7_VST
-Value=1;APENAS UMA VEZ|ONLY ONCE
+Value=1;SÓ UMA VEZ|ONLY ONCE
 Value=2;MAIS DE UMA VEZ|MORE THAN ONCE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -2193,7 +2194,7 @@ Value=9;SETEMBRO|SEPTEMBER
 Value=10;OUTUBRO|OCTOBER
 Value=11;NOVEMBRO|NOVEMBER
 Value=12;DEZEMBRO|DECEMBER
-Value=98;NÃO SABE|DK
+Value=98;MMA8B|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2209,11 +2210,12 @@ ZeroFill=Yes
 Label=Ano da primeira união
 Name=MMA8Y_VST
 Value=1988:2025
+Value=98;MMA8B
 Value=9998;NÃO SABE|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade à primeira união|Age at first union
+Label=Quantos anos tinha quando começou a viver com a sua esposa/parceira?|Age at first union
 Name=MMA11
 Start=29
 Len=2
@@ -2221,7 +2223,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade à primeira união
+Label=Quantos anos tinha quando começou a viver com a sua esposa/parceira?
 Name=MMA11_VST
 Value=12:49
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -2279,11 +2281,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Privacidade assegurada
 Name=MMH1_VS1
-Value=1;PRIVACIDADE OBTIDA|PRIVACY OBTAINED
-Value=2;PRIVACIDADE NÃO POSSÍVEL|PRIVACY NOT POSSIBLE
+Value=1;PRIVACIDADE GARANTIDA|PRIVACY OBTAINED
+Value=2;REAGENDAMENTO DA ENTREVISTA NÃO FOR POSSÍVEL OU A PRIVACIDADE NÃO PUDER SER OBTIDA MESMO APÓS O REAGENDAMENTO PRIVACIDADE NÃO GARANTIDA|PRIVACY NOT POSSIBLE
 
 [Item]
-Label=Introdução|Introduction
+Label=Para cada uma das situações que vou descrever, existem quatro respostas possíveis. Pode indicar que vivenciou esse problema: nunca, às vezes, frequentemente ou sempre.|Introduction
 Name=MMH2
 Start=17
 Len=1
@@ -2291,12 +2293,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução
+Label=Para cada uma das situações que vou descrever, existem quatro respostas possíveis. Pode indicar que vivenciou esse problema: nunca, às vezes, frequentemente ou sempre.
 Name=MMH2_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Sentiu-se muito triste ou deprimida nas últimas duas semanas|Been feeling very sad or depressed during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu muito triste ou deprimido?|Been feeling very sad or depressed during the past two weeks
 Name=MMH3
 Start=18
 Len=1
@@ -2304,7 +2306,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se muito triste ou deprimida nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu muito triste ou deprimido?
 Name=MMH3_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2313,7 +2315,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se facilmente incomodada ou irritada com pequenas coisas nas últimas duas semanas|Felt easily annoyyed or irritable at small things during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu facilmente irritado ou irritável por pequenas coisas?|Felt easily annoyyed or irritable at small things during the past two weeks
 Name=MMH4
 Start=19
 Len=1
@@ -2321,7 +2323,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se facilmente incomodada ou irritada com pequenas coisas nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu facilmente irritado ou irritável por pequenas coisas?
 Name=MMH4_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2330,7 +2332,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Deixou de sentir prazer em atividades de que antes gostava nas últimas duas semanas|Not enjoyed doing things she eused to enjoy during the past two weeks
+Label=Nas últimas duas semanas, com que frequência deixou de sentir prazer em fazer coisas de que costumava gostar, tais como praticar desporto, cantar e dançar, passar tempo com amigos ou assistir vídeos?|Not enjoyed doing things she eused to enjoy during the past two weeks
 Name=MMH5
 Start=20
 Len=1
@@ -2338,7 +2340,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Deixou de sentir prazer em atividades de que antes gostava nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência deixou de sentir prazer em fazer coisas de que costumava gostar, tais como praticar desporto, cantar e dançar, passar tempo com amigos ou assistir vídeos?
 Name=MMH5_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2347,7 +2349,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu falta de esperança em relação ao futuro nas últimas duas semanas|Felt hopeless about the future during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?|Felt hopeless about the future during the past two weeks
 Name=MMH6
 Start=21
 Len=1
@@ -2355,7 +2357,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu falta de esperança em relação ao futuro nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?
 Name=MMH6_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2364,7 +2366,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se nervosa, ansiosa ou inquieta nas últimas duas semanas|Felt nervous anxious or on edge during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu nervoso, ansioso ou tenso?|Felt nervous anxious or on edge during the past two weeks
 Name=MMH7
 Start=22
 Len=1
@@ -2372,7 +2374,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se nervosa, ansiosa ou inquieta nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu nervoso, ansioso ou tenso?
 Name=MMH7_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2381,7 +2383,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se por não fazer as coisas corretamente ou por ter um mau desempenho nas últimas duas semanas|Worried not doing the things right or doing poorly during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?|Worried not doing the things right or doing poorly during the past two weeks
 Name=MMH8
 Start=23
 Len=1
@@ -2389,7 +2391,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se por não fazer as coisas corretamente ou por ter um mau desempenho nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?
 Name=MMH8_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2398,7 +2400,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se com o que os outros pensam dela nas últimas duas semanas|Worried about what others think of her during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?|Worried about what others think of her during the past two weeks
 Name=MMH9
 Start=24
 Len=1
@@ -2406,7 +2408,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se com o que os outros pensam dela nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?
 Name=MMH9_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2415,7 +2417,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se com a possibilidade de acontecer algo de mau nas últimas duas semanas|Worried something bad will happen during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou com a possibilidade de acontecer algo de mal a si ou à sua família?|Worried something bad will happen during the past two weeks
 Name=MMH10
 Start=25
 Len=1
@@ -2423,7 +2425,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se com a possibilidade de acontecer algo de mau nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou com a possibilidade de acontecer algo de mal a si ou à sua família?
 Name=MMH10_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2432,7 +2434,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se excessivamente com diferentes assuntos nas últimas duas semanas|Worried too much about different things during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou demasiado com diferentes coisas?|Worried too much about different things during the past two weeks
 Name=MMH11
 Start=26
 Len=1
@@ -2440,7 +2442,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se excessivamente com diferentes assuntos nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou demasiado com diferentes coisas?
 Name=MMH11_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2449,7 +2451,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se incapaz de parar ou controlar as suas preocupações nas últimas duas semanas|Felt unable to stop or control your worries during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?|Felt unable to stop or control your worries during the past two weeks
 Name=MMH12
 Start=27
 Len=1
@@ -2457,7 +2459,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se incapaz de parar ou controlar as suas preocupações nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?
 Name=MMH12_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2466,7 +2468,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve falta de apetite ou comeu em excesso nas últimas duas semanas|Not wanted to eat food or eaten too much during past two weeks
+Label=Nas últimas duas semanas, com que frequência não teve vontade de comer, mesmo quando havia comida disponível, ou comeu demais?|Not wanted to eat food or eaten too much during past two weeks
 Name=MMH15
 Start=28
 Len=1
@@ -2474,7 +2476,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve falta de apetite ou comeu em excesso nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência não teve vontade de comer, mesmo quando havia comida disponível, ou comeu demais?
 Name=MMH15_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2483,7 +2485,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve problemas de sono nas últimas duas semanas|Had sleeping issues during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve problemas para adormecer, problemas para dormir bem ou problemas para dormir demais?|Had sleeping issues during past two weeks
 Name=MMH16
 Start=29
 Len=1
@@ -2491,7 +2493,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve problemas de sono nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve problemas para adormecer, problemas para dormir bem ou problemas para dormir demais?
 Name=MMH16_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2500,7 +2502,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se facilmente cansada ou sem energia nas últimas duas semanas|Felt she got tired easily or did not have energy during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu que se cansava facilmente ou não tinha energia para realizar as atividades diárias?|Felt she got tired easily or did not have energy during past two weeks
 Name=MMH17
 Start=30
 Len=1
@@ -2508,7 +2510,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se facilmente cansada ou sem energia nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu que se cansava facilmente ou não tinha energia para realizar as atividades diárias?
 Name=MMH17_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2517,7 +2519,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dificuldade em concentrar-se nas últimas duas semanas|Had trouble on concentrating things during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dificuldade para se concentrar em tarefas como fazer o dever de casa, realizar tarefas domésticas ou outras atividades, como assistir a vídeos ou usar redes sociais, por exemplo, WhatsApp ou Instagram?|Had trouble on concentrating things during past two weeks
 Name=MMH18
 Start=31
 Len=1
@@ -2525,7 +2527,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dificuldade em concentrar-se nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dificuldade para se concentrar em tarefas como fazer o dever de casa, realizar tarefas domésticas ou outras atividades, como assistir a vídeos ou usar redes sociais, por exemplo, WhatsApp ou Instagram?
 Name=MMH18_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2534,7 +2536,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se sozinha nas últimas duas semanas|Felt lonely during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu sozinho(a)?|Felt lonely during past two weeks
 Name=MMH19
 Start=32
 Len=1
@@ -2542,7 +2544,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se sozinha nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu sozinho(a)?
 Name=MMH19_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2551,7 +2553,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se fracassada nas últimas duas semanas|Felt like a failure during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que desiludiu a si próprio ou à sua família?|Felt like a failure during past two weeks
 Name=MMH20
 Start=33
 Len=1
@@ -2559,7 +2561,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se fracassada nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que desiludiu a si próprio ou à sua família?
 Name=MMH20_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2568,7 +2570,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pensou que seria melhor estar morta ou em magoar-se nas últimas duas semanas|Had thoughts rather be dead or hurting herself during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve pensamentos de que preferia estar morto ou pensamentos de se magoar a si próprio?|Had thoughts rather be dead or hurting herself during past two weeks
 Name=MMH21
 Start=34
 Len=1
@@ -2576,7 +2578,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pensou que seria melhor estar morta ou em magoar-se nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve pensamentos de que preferia estar morto ou pensamentos de se magoar a si próprio?
 Name=MMH21_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2602,7 +2604,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outras pessoas disseram que estava inquieta nas últimas duas semanas|Others said she was restless during past two weeks
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que está inquieto ou que não consegue estar quieto?|Others said she was restless during past two weeks
 Name=MMH23
 Start=36
 Len=1
@@ -2610,7 +2612,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outras pessoas disseram que estava inquieta nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que está inquieto ou que não consegue estar quieto?
 Name=MMH23_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2619,7 +2621,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu dificuldade em respirar nas últimas duas semanas|Felt that it was difficult to breath during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu dificuldade em respirar?|Felt that it was difficult to breath during past two weeks
 Name=MMH24
 Start=37
 Len=1
@@ -2627,7 +2629,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu dificuldade em respirar nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu dificuldade em respirar?
 Name=MMH24_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2636,7 +2638,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu tonturas ou sensação de desmaio nas últimas duas semanas|Felt dizzy or faint during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu tonto ou com sensação de desmaio?|Felt dizzy or faint during past two weeks
 Name=MMH25
 Start=38
 Len=1
@@ -2644,7 +2646,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu tonturas ou sensação de desmaio nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu tonto ou com sensação de desmaio?
 Name=MMH25_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2653,7 +2655,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu medo repentino sem motivo aparente nas últimas duas semanas|Gotten suddenly scared for no reason during past two weeks
+Label=Nas últimas duas semanas, com que frequência se assustou subitamente, sem qualquer motivo ou sem saber o que o assustou?|Gotten suddenly scared for no reason during past two weeks
 Name=MMH27
 Start=39
 Len=1
@@ -2661,7 +2663,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu medo repentino sem motivo aparente nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se assustou subitamente, sem qualquer motivo ou sem saber o que o assustou?
 Name=MMH27_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2670,7 +2672,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dificuldade em relaxar ou sentir-se calma nas últimas duas semanas|Had difficulty relaxing or feeling calm during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo?|Had difficulty relaxing or feeling calm during past two weeks
 Name=MMH28
 Start=40
 Len=1
@@ -2678,7 +2680,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dificuldade em relaxar ou sentir-se calma nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo?
 Name=MMH28_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2687,7 +2689,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu o coração a bater muito forte ou demasiado depressa nas últimas duas semanas|Felt like her heart was pounding or beating too fast during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu que o seu coração estava a bater com força ou demasiado depressa?|Felt like her heart was pounding or beating too fast during past two weeks
 Name=MMH29
 Start=41
 Len=1
@@ -2695,7 +2697,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu o coração a bater muito forte ou demasiado depressa nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu que o seu coração estava a bater com força ou demasiado depressa?
 Name=MMH29_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2704,7 +2706,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dores de cabeça ou tensão muscular nas últimas duas semanas|Had headaches or muscle tension during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?|Had headaches or muscle tension during past two weeks
 Name=MMH30
 Start=42
 Len=1
@@ -2712,7 +2714,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dores de cabeça ou tensão muscular nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?
 Name=MMH30_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2721,7 +2723,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As suas atividades diárias foram afetadas negativamente nas últimas duas semanas|Her daily activities negatively affected during past two weeks
+Label=Nas últimas duas semanas, com que frequência algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades diárias ou as suas relações em casa?|Her daily activities negatively affected during past two weeks
 Name=MMH33
 Start=43
 Len=1
@@ -2729,7 +2731,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As suas atividades diárias foram afetadas negativamente nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades diárias ou as suas relações em casa?
 Name=MMH33_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2738,7 +2740,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As suas atividades escolares ou profissionais foram afetadas negativamente nas últimas duas semanas|Her school or work activities negatively affected during past two weeks
+Label=Nas últimas duas semanas, com que frequência é que algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?|Her school or work activities negatively affected during past two weeks
 Name=MMH34
 Start=44
 Len=1
@@ -2746,7 +2748,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As suas atividades escolares ou profissionais foram afetadas negativamente nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência é que algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?
 Name=MMH34_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2773,7 +2775,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Falou com alguém sobre estes sentimentos e experiências|Talking to someone else about these feelings and experiences
+Label=Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências. Diria que é: nunca, às vezes, frequentemente ou sempre?|Talking to someone else about these feelings and experiences
 Name=MMH36
 Start=46
 Len=1
@@ -2781,7 +2783,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Falou com alguém sobre estes sentimentos e experiências
+Label=Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências. Diria que é: nunca, às vezes, frequentemente ou sempre?
 Name=MMH36_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -2790,7 +2792,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Falou com alguém sobre estes sentimentos e experiências - Confirmação|Talking to someone else about these feelings and experiences - to confirm
+Label=Alguma vez falou sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?|Talking to someone else about these feelings and experiences - to confirm
 Name=MMH36A
 Start=47
 Len=1
@@ -2798,16 +2800,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Falou com alguém sobre estes sentimentos e experiências - Confirmação
+Label=Alguma vez falou sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?
 Name=MMH36A_VS1
-Value=0;NÃO, NUNCA|NO, NEVER
-Value=1;SIM, ÀS VEZES|YES, SOMETIMES
-Value=2;SIM, FREQUENTEMENTE|YES, OFTEN
-Value=3;SIM, SEMPRE|YES, ALWAYS
+Value=0;NUNCA|NO, NEVER
+Value=1;AS VEZES|YES, SOMETIMES
+Value=2;FREQUENTEMENTE|YES, OFTEN
+Value=3;SEMPRE|YES, ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=No último mês, falou com alguém sobre estes problemas ou preocupações|In the past month talked someone about these kinds of problems or worries
+Label=No último mês, falou com alguém sobre este tipo de problemas ou preocupações?|In the past month talked someone about these kinds of problems or worries
 Name=MMH37
 Start=48
 Len=1
@@ -2815,14 +2817,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=No último mês, falou com alguém sobre estes problemas ou preocupações
+Label=No último mês, falou com alguém sobre este tipo de problemas ou preocupações?
 Name=MMH37_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=No último mês, falou com alguém sobre estes problemas ou preocupações - Confirmação|In the past month talked someone about these kinds of problems or worries - to confrm
+Label=Gostaria apenas de confirmar: Durante o último mês, você se encontrou ou contatou alguém sobre esse tipo de problema ou preocupação, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?|In the past month talked someone about these kinds of problems or worries - to confrm
 Name=MMH37A
 Start=49
 Len=1
@@ -2830,21 +2832,21 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=No último mês, falou com alguém sobre estes problemas ou preocupações - Confirmação
+Label=Gostaria apenas de confirmar: Durante o último mês, você se encontrou ou contatou alguém sobre esse tipo de problema ou preocupação, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?
 Name=MMH37A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoa com quem falou|Person taked to
+Label=Com quem é que falou? Insistir: "Mais alguém?"|Person taked to
 Name=MMH38
 Start=50
 Len=12
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoa com quem falou
+Label=Com quem é que falou? Insistir: "Mais alguém?"
 Name=MMH38_VS1
 Value='A           ';CONSELHEIRO|COUNSELLOR
 Value='B           ';MÉDICO / ENFERMEIRO / AUXILIAR DE SAÚDE|DOCTOR / NURSE / HEALTH AID
@@ -3027,7 +3029,7 @@ Name=MMH38NR_VS1
 Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Privacidade assegurada|Privacy obtanied
+Label=As perguntas que se seguem são extremamente sensíveis. Verifique, com atenção, se não se encontra mais ninguém por perto. Ninguém deve estar a uma distância que permita ouvir. Não prossiga enquanto a privacidade não estiver assegurada.|Privacy obtanied
 Name=MMH40
 Start=62
 Len=1
@@ -3035,13 +3037,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Privacidade assegurada
+Label=As perguntas que se seguem são extremamente sensíveis. Verifique, com atenção, se não se encontra mais ninguém por perto. Ninguém deve estar a uma distância que permita ouvir. Não prossiga enquanto a privacidade não estiver assegurada.
 Name=MMH40_VS1
-Value=1;PRIVACIDADE OBTIDA|PRIVACY OBTAINED
-Value=2;PRIVACIDADE NÃO POSSÍVEL|PRIVACY NOT POSSIBLE
+Value=1;PRIVACIDADE GARANTIDA|PRIVACY OBTAINED
+Value=2;PRIVACIDADE NÃO GARANTIDA|PRIVACY NOT POSSIBLE
 
 [Item]
-Label=Tentou suicidar-se nos últimos 12 meses|Tried suicide in past 12 months
+Label=Nos últimos 12 meses, tentou magoar-se com a intenção ou o desejo de pôr fim à sua vida? Por exemplo, cortando-se de propósito, ingerindo veneno ou uma dose excessiva de medicamentos, ou tentando enforcar-se?|Tried suicide in past 12 months
 Name=MMH42
 Start=63
 Len=1
@@ -3049,14 +3051,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tentou suicidar-se nos últimos 12 meses
+Label=Nos últimos 12 meses, tentou magoar-se com a intenção ou o desejo de pôr fim à sua vida? Por exemplo, cortando-se de propósito, ingerindo veneno ou uma dose excessiva de medicamentos, ou tentando enforcar-se?
 Name=MMH42_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pensou em suicidar-se nas últimas duas semanas|Thought about suicide in the past 2 weeks
+Label=Nas últimas 2 semanas, pensou em fazer algo para pôr fim à sua vida? Por exemplo, cortar-se propositadamente, ingerir veneno ou uma dose excessiva de medicamentos, ou tentar enforcar-se?|Thought about suicide in the past 2 weeks
 Name=MMH43
 Start=64
 Len=1
@@ -3064,7 +3066,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pensou em suicidar-se nas últimas duas semanas
+Label=Nas últimas 2 semanas, pensou em fazer algo para pôr fim à sua vida? Por exemplo, cortar-se propositadamente, ingerir veneno ou uma dose excessiva de medicamentos, ou tentar enforcar-se?
 Name=MMH43_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3081,8 +3083,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Protocolo de encaminhamento de emergência para risco elevado de suicídio
 Name=MMH45_VS1
-Value=1;SIM, PERMISSÃO PARA ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
-Value=2;SEM PERMISSÃO PARA ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
+Value=1;CONCORDA E AUTORIZA O ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
+Value=2;NÃO CONCORDAR OU NÃO AUTORIZAR O ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
 
 [Item]
 Label=Filtro MH46|MH46 filter
@@ -3111,11 +3113,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Protocolo de encaminhamento para risco baixo ou moderado
 Name=MMH48_VS1
-Value=1;SIM, PERMISSÃO PARA ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
-Value=2;SEM PERMISSÃO PARA ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
+Value=1;CONCORDA E AUTORIZA O ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
+Value=2;NÃO CONCORDAR OU NÃO AUTORIZAR O ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
 
 [Item]
-Label=Texto do protocolo MH49AB|Protocol text MH49AB
+Label=Enquanto aguardas o contacto do conselheiro, seria importante falares sobre as tuas preocupações com um adulto em quem confies como um dos teus pais, um familiar ou um professor, para que essa pessoa te possa apoiar. Aconselho-te vivamente a fazê-lo.|Protocol text MH49AB
 Name=MMH49AB
 Start=69
 Len=1
@@ -3123,7 +3125,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49AB
+Label=Enquanto aguardas o contacto do conselheiro, seria importante falares sobre as tuas preocupações com um adulto em quem confies como um dos teus pais, um familiar ou um professor, para que essa pessoa te possa apoiar. Aconselho-te vivamente a fazê-lo.
 Name=MMH49AB_VS1
 Value=1;CONTINUAR|CONTINUE
 
@@ -3301,7 +3303,7 @@ Len=40
 DataType=Alpha
 
 [Item]
-Label=Texto do protocolo MH49C|Protocol text MH49C
+Label=De qualquer forma, seria importante conversar sobre as suas preocupações com um adulto em quem confie como um dos seus pais, um familiar ou um professor, para que essa pessoa o possa apoiar. Aconselho-o vivamente a fazê-lo.|Protocol text MH49C
 Name=MMH49C
 Start=454
 Len=1
@@ -3309,12 +3311,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49C
+Label=De qualquer forma, seria importante conversar sobre as suas preocupações com um adulto em quem confie como um dos seus pais, um familiar ou um professor, para que essa pessoa o possa apoiar. Aconselho-o vivamente a fazê-lo.
 Name=MMH49C_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Texto do protocolo MH49D|Protocol text MH49D
+Label=Obrigado pelo seu tempo e colaboração. Seguem-se algumas informações sobre serviços de aconselhamento na sua área, aos quais poderá recorrer gratuitamente, caso necessite de os contactar. Desejo-lhe o melhor.|Protocol text MH49D
 Name=MMH49D
 Start=455
 Len=1
@@ -3322,12 +3324,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49D
+Label=Obrigado pelo seu tempo e colaboração. Seguem-se algumas informações sobre serviços de aconselhamento na sua área, aos quais poderá recorrer gratuitamente, caso necessite de os contactar. Desejo-lhe o melhor.
 Name=MMH49D_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Observações do entrevistador|Interviewer's Observations
+Label=Observações do entrevistador sobre a aplicação do módulo de Saúde Mental (p. ex., eventuais reações emocionais do inquirido que tenham tornado difícil ou impossível responder a alguma das perguntas, etc.).|Interviewer's Observations
 Name=MMH51
 Start=456
 Len=50
@@ -3370,12 +3372,6 @@ Start=25
 Len=1
 DataType=Numeric
 ZeroFill=Yes
-
-[ValueSet]
-Label=Outro número de telefone, pessoal ou partilhado, através do qual possa ser contactado
-Name=MWM15L_VS1
-Value=1;SIM|YES
-Value=2;NÃO|NO
 
 [Record]
 Label=Registos de data e hora dos módulos do questionário da mulher|Time Stamps of the Women Questionnaire Modules

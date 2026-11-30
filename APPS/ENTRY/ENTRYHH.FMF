@@ -12,7 +12,7 @@ File=..\shareddicts\MICS7HH.dcf
   
 [Form]
 Name=FORM000
-Label=Household Information Panel
+Label=Painel de informação do agregado familiar
 QuestionTextHeight=408
 Level=1
 Size=1577,918
@@ -65,7 +65,7 @@ Color=4210688
 [Text]
 Name=TEXT000000
 Position=41,132,527,169
-Text=HOUSEHOLD INFORMATION PANEL
+Text=PAINEL DE INFORMAÇÃO DO AGREGADO FAMILIAR
 Form=1
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6447871
@@ -83,7 +83,7 @@ Color=4210688
 [Text]
 Name=TEXT001000
 Position=301,38,761,81
-Text=HOUSEHOLD QUESTIONNAIRE
+Text=QUESTIONÁRIO DO AGREGADO FAMILIAR
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=176
@@ -92,7 +92,7 @@ Color=176
 [Text]
 Name=TEXT2
 Position=41,805,371,837
-Text=Name of household head
+Text=Nome do chefe do agregado familiar
 Form=1
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -101,7 +101,7 @@ Color=4210688
 [Text]
 Name=TEXT3
 Position=859,36,1199,79
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
@@ -164,7 +164,7 @@ Color=4210688
   
 [Form]
 Name=FORM007
-Label=List of Household Members - HL1- HL4
+Label=Lista dos membros do agregado familiar - HL1 - HL4
 QuestionTextHeight=277
 Level=1
 Size=1007,998
@@ -179,7 +179,7 @@ Box=42,176,982,177,Etched
 [Text]
 Name=TEXT9
 Position=41,132,707,169
-Text=LIST OF HOUSEHOLD MEMBERS - HL1 - HL4
+Text=LISTA DOS MEMBROS DO AGREGADO FAMILIAR - HL1 - HL4
 Form=2
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -188,7 +188,7 @@ Color=6447871
   
 [Form]
 Name=FORM001
-Label=List of Household Members
+Label=Lista dos membros do agregado familiar
 QuestionTextHeight=231
 Level=1
 Size=1612,1348
@@ -210,7 +210,7 @@ Box=41,176,1579,177,Etched
 [Text]
 Name=TEXT40
 Position=41,131,491,168
-Text=LIST OF HOUSEHOLD MEMBERS
+Text=LISTA DOS MEMBROS DO AGREGADO FAMILIAR
 Form=3
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -219,7 +219,7 @@ Color=6447871
   
 [Form]
 Name=FORM002
-Label=Education: Attainment and Attendance
+Label=Educação: nível de instrução e frequência escolar
 QuestionTextHeight=255
 Level=1
 Size=1746,901
@@ -232,7 +232,7 @@ Box=40,176,1488,177,Etched
 [Text]
 Name=TEXT41
 Position=41,132,689,169
-Text=EDUCATION: ATTAINMENT AND ATTENDANCE
+Text=EDUCAÇÃO: NÍVEL DE INSTRUÇÃO E FREQUÊNCIA ESCOLAR
 Form=4
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -241,7 +241,7 @@ Color=6447871
   
 [Form]
 Name=FORM005
-Label=Household Characteristics
+Label=Características do agregado familiar
 QuestionTextHeight=212
 Level=1
 Size=1145,550
@@ -295,7 +295,7 @@ Box=41,56,1120,57,Etched
 [Text]
 Name=TEXT42
 Position=41,15,491,52
-Text=HOUSEHOLD CHARACTERISTICS
+Text=CARACTERÍSTICAS DO AGREGADO FAMILIAR
 Form=5
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -304,7 +304,7 @@ Color=6447871
   
 [Form]
 Name=FORM011
-Label=Household Energy Use
+Label=Utilização de energia no agregado familiar
 QuestionTextHeight=205
 Level=1
 Size=571,343
@@ -323,7 +323,7 @@ Box=39,81,402,82,Etched
 [Text]
 Name=TEXT11
 Position=41,38,401,75
-Text=HOUSEHOLD ENERGY USE
+Text=UTILIZAÇÃO DE ENERGIA NO AGREGADO FAMILIAR
 Form=6
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -332,7 +332,7 @@ Color=6447871
   
 [Form]
 Name=FORM010
-Label=Malaria: ITNS
+Label=Paludismo: mosquiteiros impregnados com inseticida
 QuestionTextHeight=97
 Level=1
 Size=676,831
@@ -347,7 +347,7 @@ Box=52,185,612,186,Etched
 [Text]
 Name=TEXT6
 Position=51,141,285,178
-Text=MALARIA: ITNS
+Text=PALUDISMO: MOSQUITEIROS IMPREGNADOS COM INSETICIDA
 Form=7
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -356,7 +356,7 @@ Color=6447871
   
 [Form]
 Name=FORM006
-Label=Social Transfers
+Label=Transferências sociais
 QuestionTextHeight=263
 Level=1
 Size=3727,545
@@ -369,7 +369,7 @@ Box=30,67,882,68,Etched
 [Text]
 Name=TEXT1
 Position=28,23,316,60
-Text=SOCIAL TRANSFERS
+Text=TRANSFERÊNCIAS SOCIAIS
 Form=8
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -378,7 +378,7 @@ Color=6447871
   
 [Form]
 Name=FORM004
-Label=Water
+Label=Água
 QuestionTextHeight=161
 Level=1
 Size=837,496
@@ -415,7 +415,7 @@ Color=6447871
   
 [Form]
 Name=FORM008
-Label=Sanitation
+Label=Saneamento
 QuestionTextHeight=296
 Level=1
 Size=935,450
@@ -450,7 +450,7 @@ Color=6447871
   
 [Form]
 Name=FORM009
-Label=Hygiene
+Label=Higiene
 QuestionTextHeight=250
 Level=1
 Size=337,489
@@ -476,7 +476,7 @@ Color=6447871
   
 [Form]
 Name=FORM003
-Label=End of Interview
+Label=Fim da entrevista
 QuestionTextHeight=207
 Level=1
 Size=1666,1083
@@ -539,7 +539,7 @@ Color=4210688
 [Text]
 Name=TEXT16
 Position=41,132,329,169
-Text=END OF INTERVIEW
+Text=FIM DA ENTREVISTA
 Form=12
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=6447871
@@ -548,14 +548,14 @@ Color=6447871
 [Text]
 Name=TEXT47
 Position=904,342,1609,374
-Text=Selection of Violence Against Women (VW) Module
+Text=Seleção para o módulo de violência contra as mulheres (VW)
 Form=12
  
 [EndForm]
   
 [Form]
 Name=FORM013
-Label=Water Quality Testing Questionnaire
+Label=Questionário do teste da qualidade da água
 QuestionTextHeight=339
 Level=1
 Size=1147,1232
@@ -783,7 +783,7 @@ Color=4210688
 [Text]
 Name=TEXT44
 Position=252,48,672,134
-Text=WATER QUALITY TESTING\n    QUESTIONNAIRE
+Text=QUESTIONÁRIO DO TESTE DA\NQUALIDADE DA ÁGUA
 Form=13
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=176
@@ -792,7 +792,7 @@ Color=176
 [Text]
 Name=TEXT45
 Position=765,48,1105,91
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=13
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -806,7 +806,7 @@ Label=Household questionnaire
 [Group]
 Required=Yes
 Name=FORMHH
-Label=Household Information Panel
+Label=Painel de informação do agregado familiar
 Form=1
 Max=1
   
@@ -822,7 +822,7 @@ Form=1
   
 [Text]
 Position=41,223,326,255
-Text=HH1. Cluster number
+Text=HH1. Número de AE Selecionada
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -839,7 +839,7 @@ Form=1
   
 [Text]
 Position=707,224,1022,256
-Text=HH2. Household number
+Text=HH2. Número do agregado familiar
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -873,7 +873,7 @@ Form=1
   
 [Text]
 Position=39,277,384,309
-Text=HH3. Interviewer number
+Text=HH3. Nome e número de Inquiridor/a: NOME
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -890,7 +890,7 @@ Form=1
   
 [Text]
 Position=707,273,1037,305
-Text=HH4. Supervisor number
+Text=HH4. Nome e número de chefe da equipa: NOME
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -907,7 +907,7 @@ Form=1
   
 [Text]
 Position=36,359,321,391
-Text=HH5. Interview date
+Text=HH5. Dia / Mês / Ano do inquérito: / / 2 0 2
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -946,7 +946,7 @@ Form=1
   
 [Text]
 Position=707,338,842,370
-Text=HH6. Area
+Text=HH6. Meio de residência
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -963,7 +963,7 @@ Form=1
   
 [Text]
 Position=39,420,204,452
-Text=HH7. Region
+Text=HH7. Nome e número da região: NOME
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -980,7 +980,7 @@ Form=1
   
 [Text]
 Position=40,471,640,503
-Text=HH8. Selected for Questionnaire for Men?
+Text=HH8. O agregado familiar é selecionado para o QUESTIONÁRIO HOMEM?
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -997,7 +997,7 @@ Form=1
   
 [Text]
 Position=40,553,640,585
-Text=HH9. Selected for Water Quality Testing?
+Text=HH9. Agregado familiar selecionado para o teste da qualidade da água
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -1014,7 +1014,7 @@ Form=1
   
 [Text]
 Position=707,544,1202,576
-Text=HH10. Selected for Blank Testing?
+Text=HH10. Agregado familiar selecionado para o teste em branco
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
  
@@ -1031,7 +1031,7 @@ Form=1
   
 [Text]
 Position=713,674,1103,706
-Text=HH11. Interview start time
+Text=HH11. Hora de início da entrevista
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -1103,7 +1103,7 @@ Form=1
   
 [Text]
 Position=41,860,341,892
-Text=Address of household
+Text=Endereço do agregado familiar
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -1112,7 +1112,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMHX
-Label=List of Household Members - HL1- HL4
+Label=Lista dos membros do agregado familiar - HL1 - HL4
 Form=2
 Max=1
   
@@ -1134,7 +1134,7 @@ Color=4210688
   
 [Grid]
 Name=FORMHX_ROSTER
-Label=Household listing (1)
+Label=Lista dos membros do agregado (1)
 Form=2
 Required=No
 Type=Record
@@ -1561,7 +1561,7 @@ Width=128
   
 [HeaderText]
 Position=0,0,128,72
-Text=Another member?
+Text=Outro membro?
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 VerticalAlignment=Top
  
@@ -1574,7 +1574,7 @@ DataCaptureType=RadioButton
 Keyboard=1033
   
 [Text]
-Text=Another member?
+Text=Outro membro?
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 VerticalAlignment=Top
  
@@ -1594,7 +1594,7 @@ Form=2
   
 [Text]
 Position=52,940,277,972
-Text=Another member?
+Text=Outro membro?
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -1603,13 +1603,13 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMHL
-Label=List of Household Members
+Label=Lista dos membros do agregado familiar
 Form=3
 Max=1
   
 [Grid]
 Name=FORMHL_ROSTER
-Label=Household listing (2)
+Label=Lista dos membros do agregado (2)
 Form=3
 Required=No
 Type=Record
@@ -2109,7 +2109,7 @@ Keyboard=1033
   
 [Text]
 Position=0,0,123,16
-Text=Date of birth month
+Text=Mês de nascimento
 Font=-013 0000 0000 0000 0700 0000 0000 0000 0000 0000 0000 0000 0000 Consolas
  
 [Field]
@@ -2122,7 +2122,7 @@ Keyboard=1033
   
 [Text]
 Position=0,0,114,16
-Text=Date of Birth year
+Text=Ano de nascimento
 Font=-013 0000 0000 0000 0700 0000 0000 0000 0000 0000 0000 0000 0000 Consolas
  
 [EndColumn]
@@ -2569,7 +2569,7 @@ Form=3
   
 [Text]
 Position=47,983,602,1015
-Text=HH49. Total number of women age 15-49
+Text=HH49. Número de mulheres dos 15 aos 49 anos
 Form=2
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -2587,7 +2587,7 @@ Form=3
   
 [Text]
 Position=47,1027,827,1059
-Text=HH50. Total number of men age 15-49 for selected HHs
+Text=HH50. Número de homens dos 15 aos 49 anos [se o agregado foi selecionado para o questionário dos homens]
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -2604,7 +2604,7 @@ Form=3
   
 [Text]
 Position=47,1071,677,1103
-Text=HH51. Total number of children age under 5
+Text=HH51. Número de crianças menores de 5 anos
 Form=2
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -2622,7 +2622,7 @@ Form=3
   
 [Text]
 Position=47,1114,632,1146
-Text=HH52. Total number of children age 5-17
+Text=HH52. Número de crianças dos 5 aos 17 anos
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -2639,7 +2639,7 @@ Form=3
   
 [Text]
 Position=47,1161,662,1193
-Text=HH53. Completed number of women age 15-49
+Text=HH53. Número de questionários de mulheres concluídos
 Form=2
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -2657,7 +2657,7 @@ Form=3
   
 [Text]
 Position=47,1205,887,1237
-Text=HH54. Completed number of men age 15-49 for selected HHs
+Text=HH54. Número de questionários de homens concluídos [se o agregado foi selecionado para o questionário dos homens]
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -2674,7 +2674,7 @@ Form=3
   
 [Text]
 Position=47,1247,737,1279
-Text=HH55. Completed number of children age under 5
+Text=HH55. Número de questionários de menores de 5 anos concluídos
 Form=2
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -2692,7 +2692,7 @@ Form=3
   
 [Text]
 Position=47,1290,692,1322
-Text=HH56. Completed number of children age 5-17
+Text=HH56. Número de questionários de crianças dos 5 aos 17 anos concluídos
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -2701,13 +2701,13 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMED
-Label=Education: Attainment and Attendance
+Label=Educação: nível de instrução e frequência escolar
 Form=4
 Max=1
   
 [Grid]
 Name=FORMED_ROSTER
-Label=Education 1
+Label=Educação 1
 Form=4
 Required=No
 Type=Record
@@ -3608,7 +3608,7 @@ HorizontalAlignment=Center
 [Group]
 Required=Yes
 Name=FORMHC
-Label=Household Characteristics
+Label=Características do agregado familiar
 Form=5
 Max=1
   
@@ -4321,7 +4321,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMEU
-Label=Household Energy Use
+Label=Utilização de energia no agregado familiar
 Form=6
 Max=1
   
@@ -4446,7 +4446,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMTN
-Label=Malaria: ITNS
+Label=Paludismo: mosquiteiros impregnados com inseticida
 Form=7
 Max=1
   
@@ -4484,7 +4484,7 @@ Color=4210688
   
 [Grid]
 Name=FORMTN_ROSTER
-Label=Insecticide Treated Nets
+Label=Mosquiteiros impregnados com inseticida
 Form=7
 Required=No
 Type=Record
@@ -4861,13 +4861,13 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMST
-Label=Social Transfers
+Label=Transferências sociais
 Form=8
 Max=1
   
 [Grid]
 Name=FORMST_ROSTER
-Label=Social Transfers
+Label=Transferências sociais
 Form=8
 Required=No
 Type=Record
@@ -4882,7 +4882,7 @@ FreeMovement=No
 [Text]
 Position=0,0,169,46
 Text=[A]
-Text=ASSISTANCE TYPE 1
+Text=TIPO DE ASSISTÊNCIA 1
 Font=-016 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 HorizontalAlignment=Center
 Color=255
@@ -4891,7 +4891,7 @@ Color=255
 [Text]
 Position=0,0,169,46
 Text=[B]
-Text=ASSISTANCE TYPE 2
+Text=TIPO DE ASSISTÊNCIA 2
 Font=-016 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 HorizontalAlignment=Center
 Color=255
@@ -4900,7 +4900,7 @@ Color=255
 [Text]
 Position=0,0,169,46
 Text=[C]
-Text=ASSISTANCE TYPE 3
+Text=TIPO DE ASSISTÊNCIA 3
 Font=-016 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 HorizontalAlignment=Center
 Color=255
@@ -4909,7 +4909,7 @@ Color=255
 [Text]
 Position=0,0,169,65
 Text=[D]
-Text=ANY RETIREMENT PENSION
+Text=QUALQUER PENSÃO DE REFORMA
 Font=-016 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 HorizontalAlignment=Center
  
@@ -4917,7 +4917,7 @@ HorizontalAlignment=Center
 [Text]
 Position=0,0,169,103
 Text=[X]
-Text=ANY OTHER EXTERNAL ASSISTANCE PROGRAMME
+Text=QUALQUER OUTRO PROGRAMA DE ASSISTÊNCIA EXTERNA
 Font=-016 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 HorizontalAlignment=Center
  
@@ -5068,7 +5068,7 @@ Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 [Group]
 Required=Yes
 Name=FORMWS
-Label=Water
+Label=Água
 Form=9
 Max=1
   
@@ -5333,7 +5333,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMWS2
-Label=Sanitation
+Label=Saneamento
 Form=10
 Max=1
   
@@ -5565,7 +5565,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMHW
-Label=Hygiene
+Label=Higiene
 Form=11
 Max=1
   
@@ -5654,7 +5654,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMEND
-Label=End of Interview
+Label=Fim da entrevista
 Form=12
 Max=1
   
@@ -5670,7 +5670,7 @@ Form=12
   
 [Text]
 Position=46,261,406,293
-Text=HH13. Interview end time
+Text=HH13. Registre a hora
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -5770,7 +5770,7 @@ Form=12
   
 [Text]
 Position=46,405,691,437
-Text=HH26A. Rank number (HH20) of selected child
+Text=HH26A. Número de ordem da criança selecionada
 Form=13
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -5788,7 +5788,7 @@ Form=12
   
 [Text]
 Position=46,462,691,494
-Text=HH26B. Line number (HH21) of selected child
+Text=HH26B. Número de ordem da criança
 Form=13
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -5806,7 +5806,7 @@ Form=12
   
 [Text]
 Position=46,518,571,550
-Text=HH26C. Age (HH24) of selected child
+Text=HH26C. Idade da criança
 Form=13
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
@@ -5822,7 +5822,7 @@ Form=12
   
 [Text]
 Position=907,405,1582,437
-Text=HH30HA. Rank number (HH30C) of selected woman
+Text=HH30HA. Número de ordem da mulher selecionada para o módulo VW
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
  
   
@@ -5836,7 +5836,7 @@ Form=12
   
 [Text]
 Position=908,458,1583,490
-Text=HH30HB. Line number (HH30D) of selected woman
+Text=HH30HB. Número de ordem da mulher para o módulo VW
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
  
   
@@ -5850,13 +5850,13 @@ Form=12
   
 [Text]
 Position=908,517,1463,549
-Text=HH30HC. Age (HH30F) of selected woman
+Text=HH30HC. Idade da mulher selecionada para o módulo VW
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
  
   
 [Grid]
 Name=HH33X000
-Label=Roster to check the consent for interview girls 15-17
+Label=Lista para verificar o consentimento para entrevistar raparigas dos 15-17 anos
 Form=12
 Required=Yes
 Type=Item
@@ -6271,7 +6271,7 @@ Color=4210688
   
 [Grid]
 Name=HH39X000
-Label=Roster to check the consent for interview boys 15-17
+Label=Lista para verificar o consentimento para entrevistar rapazes dos 15-17 anos
 Form=12
 Required=Yes
 Type=Item
@@ -6752,7 +6752,7 @@ Color=4210688
   
 [Grid]
 Name=MODHPN000
-Label=MICS Plus Consent
+Label=Consentimento MICS Plus
 Form=12
 Required=No
 Type=Record
@@ -6934,7 +6934,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMWQ
-Label=Water Quality Testing Questionnaire
+Label=Questionário do teste da qualidade da água
 Form=13
 Max=1
   
@@ -6950,7 +6950,7 @@ Form=13
   
 [Text]
 Position=53,230,338,262
-Text=WQ1. Cluster number
+Text=WQ1. Número do conglomerado
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -6967,7 +6967,7 @@ Form=13
   
 [Text]
 Position=53,288,368,320
-Text=WQ2. Household number
+Text=WQ2. Número do agregado familiar
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -7001,7 +7001,7 @@ Form=13
   
 [Text]
 Position=53,381,398,413
-Text=WQ4. Interviewer number
+Text=WQ4. Número do entrevistador
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -7054,7 +7054,7 @@ Form=13
   
 [Text]
 Position=536,230,1016,262
-Text=WQ6. Selected for Blank Testing?
+Text=WQ6. Agregado familiar selecionado para teste em branco
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -7088,7 +7088,7 @@ Form=13
   
 [Text]
 Position=536,356,1076,388
-Text=WQ8. Permission given to test water?
+Text=WQ8. Consentimento para o teste da qualidade da água
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  
@@ -7265,7 +7265,7 @@ Form=13
   
 [Text]
 Position=536,686,1031,718
-Text=WQ20. Selected for Blank Testing?
+Text=WQ20. Agregado familiar selecionado para teste em branco
 Font=-027 0000 0000 0000 0400 0000 0000 0000 0000 0003 0002 0001 0018 Consolas
 Color=4210688
  

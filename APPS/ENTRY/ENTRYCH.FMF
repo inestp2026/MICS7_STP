@@ -12,7 +12,7 @@ File=..\shareddicts\MICS7CH.dcf
   
 [Form]
 Name=FORM000
-Label=Under-Five Child Information Panel
+Label=Painel de informação da criança menor de 5 anos
 QuestionTextHeight=325
 Level=1
 Size=1227,759
@@ -65,7 +65,7 @@ Color=4210688
 [Text]
 Name=TEXT12
 Position=44,253,329,285
-Text=UF1. Cluster number
+Text=UF1. Número AE Selecionada
 Form=1
 Color=4210688
  
@@ -73,7 +73,7 @@ Color=4210688
 [Text]
 Name=TEXT19
 Position=44,370,494,402
-Text=UF3. Child’s name, line number
+Text=UF3. Nome e número de linha da criança
 Form=1
 Color=4210688
  
@@ -81,7 +81,7 @@ Color=4210688
 [Text]
 Name=TEXT20
 Position=44,460,659,492
-Text=UF4. Mother/Caregiver’s name, line number
+Text=UF4. Nome e número de linha da mãe / encarregado(a)
 Form=1
 Color=4210688
  
@@ -97,7 +97,7 @@ Color=4210688
 [Text]
 Name=TEXT26
 Position=717,588,1092,620
-Text=UF8. Interview start time
+Text=UF8. Hora de início da entrevista
 Form=1
 Color=4210688
  
@@ -105,7 +105,7 @@ Color=4210688
 [Text]
 Name=TEXT27
 Position=44,588,329,620
-Text=UF7. Interview date
+Text=UF7. Dia/ Mês/ Ano do inquérito / / 2 0 2
 Form=1
 Color=4210688
  
@@ -113,7 +113,7 @@ Color=4210688
 [Text]
 Name=TEXT30
 Position=44,314,359,346
-Text=UF2. Household number
+Text=UF2. Número do Agregado Familiar
 Form=1
 Color=4210688
  
@@ -137,7 +137,7 @@ Color=4210688
 [Text]
 Name=TEXT21
 Position=717,314,1047,346
-Text=UF6. Supervisor number
+Text=UF6. Nome e Número do chefe da equipa
 Form=1
 Color=4210688
  
@@ -145,7 +145,7 @@ Color=4210688
 [Text]
 Name=TEXT97
 Position=717,373,1062,437
-Text=Interviewer number for \nHousehold Questionnaire
+Text=Número do inquiridor do\nquestionário do agregado
 Form=1
 Color=4210688
  
@@ -153,7 +153,7 @@ Color=4210688
 [Text]
 Name=TEXT22
 Position=44,173,656,210
-Text=UNDER-FIVE CHILD INFORMATION PANEL
+Text=PAINEL DE INFORMAÇÃO DA CRIANÇA MENOR DE 5 ANOS
 Form=1
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -219,7 +219,7 @@ Color=4210688
 [Text]
 Name=TEXT25
 Position=345,48,725,134
-Text=QUESTIONNAIRE FOR\nCHILDREN UNDER FIVE
+Text=QUESTIONÁRIO PARA CRIANÇAS MENORES\NDE 5 ANOS
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4821760
@@ -228,7 +228,7 @@ Color=4821760
 [Text]
 Name=TEXT98
 Position=855,48,1195,91
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
@@ -237,7 +237,7 @@ Color=4210688
   
 [Form]
 Name=FORM001
-Label=Under-Five's Background
+Label=Características da criança menor de 5 anos
 QuestionTextHeight=366
 Level=1
 Size=774,490
@@ -312,7 +312,7 @@ Color=4210688
 [Text]
 Name=TEXT99
 Position=51,111,465,148
-Text=UNDER-FIVE’S BACKGROUND
+Text=CARACTERÍSTICAS DA CRIANÇA MENOR DE 5 ANOS
 Form=2
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -321,7 +321,7 @@ Color=6472704
   
 [Form]
 Name=FORM015
-Label=Health Insurance
+Label=Seguro de saúde
 QuestionTextHeight=222
 Level=1
 Size=389,332
@@ -334,7 +334,7 @@ Box=58,165,347,166,Etched
 [Text]
 Name=TEXT11
 Position=61,121,349,158
-Text=HEALTH INSURANCE
+Text=SEGURO DE SAÚDE
 Form=3
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -343,7 +343,7 @@ Color=6472704
   
 [Form]
 Name=FORM011
-Label=Birth Registration
+Label=Registo de nascimento
 QuestionTextHeight=305
 Level=1
 Size=402,385
@@ -358,7 +358,7 @@ Box=50,155,377,156,Etched
 [Text]
 Name=TEXT138
 Position=51,112,375,149
-Text=BIRTH REGISTRATION
+Text=REGISTO DE NASCIMENTO
 Form=4
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -367,7 +367,7 @@ Color=6472704
   
 [Form]
 Name=FORM003
-Label=Early Childhood Development
+Label=Desenvolvimento na primeira infância
 QuestionTextHeight=343
 Level=1
 Size=997,741
@@ -417,7 +417,7 @@ Box=49,154,970,155,Etched
 [Text]
 Name=TEXT139
 Position=51,111,537,148
-Text=EARLY CHILDHOOD DEVELOPMENT
+Text=DESENVOLVIMENTO NA PRIMEIRA INFÂNCIA
 Form=5
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -426,7 +426,7 @@ Color=6472704
   
 [Form]
 Name=FORM002
-Label=Child Discipline
+Label=Disciplina infantil
 QuestionTextHeight=318
 Level=1
 Size=646,775
@@ -452,7 +452,7 @@ Box=49,157,621,158,Etched
 [Text]
 Name=TEXT140
 Position=51,111,339,148
-Text=CHILD DISCIPLINE
+Text=DISCIPLINA INFANTIL
 Form=6
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -461,7 +461,7 @@ Color=6472704
   
 [Form]
 Name=FORM006
-Label=Child Functioning (age 2-4)
+Label=Capacidades funcionais da criança (2-4 anos)
 QuestionTextHeight=352
 Level=1
 Size=382,571
@@ -487,7 +487,7 @@ Box=49,156,356,157,Etched
 [Text]
 Name=TEXT141
 Position=51,111,357,148
-Text=CHILD FUNCTIONING
+Text=CAPACIDADES FUNCIONAIS DA CRIANÇA
 Form=7
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -496,7 +496,7 @@ Color=6472704
   
 [Form]
 Name=FORM004
-Label=Breastfeeding and Dietary Intake
+Label=Aleitamento materno e alimentação
 QuestionTextHeight=174
 Level=1
 Size=899,1063
@@ -530,7 +530,7 @@ Box=50,155,666,156,Etched
 [Text]
 Name=TEXT142
 Position=51,111,735,148
-Text=IYCF: BREASTFEEDING AND DIETARY INTAKE
+Text=ANJCP: ALEITAMENTO MATERNO E ALIMENTAÇÃO
 Form=8
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -539,7 +539,7 @@ Color=6472704
   
 [Form]
 Name=FORM008
-Label=Breastfeeding and Dietary Intake (Cont)
+Label=Aleitamento materno e alimentação (cont.)
 QuestionTextHeight=316
 Level=1
 Size=1359,1687
@@ -572,7 +572,7 @@ Box=50,157,1234,157,Etched
 [Text]
 Name=TEXT143
 Position=51,111,879,148
-Text=IYCF: BREASTFEEDING AND DIETARY INTAKE - Cont.
+Text=ANJCP: ALEITAMENTO MATERNO E ALIMENTAÇÃO - CONT.
 Form=9
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -581,7 +581,7 @@ Color=6472704
   
 [Form]
 Name=FORM007
-Label=Immunization
+Label=Vacinação
 QuestionTextHeight=237
 Level=1
 Size=958,1630
@@ -727,7 +727,7 @@ Color=4210688
   
 [Form]
 Name=FORM009
-Label=Immunization (Cont)
+Label=Vacinação (cont.)
 QuestionTextHeight=213
 Level=1
 Size=607,670
@@ -765,7 +765,7 @@ Box=50,155,581,156,Etched
 [Text]
 Name=TEXT145
 Position=51,111,411,148
-Text=IMMUNIZATION - Cont.
+Text=VACINAÇÃO - CONT.
 Form=11
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -774,7 +774,7 @@ Color=6472704
   
 [Form]
 Name=FORM005
-Label=Care-seeking and Treatment of Diarrhoea
+Label=Recurso a cuidados e tratamento da diarreia
 QuestionTextHeight=311
 Level=1
 Size=779,802
@@ -798,7 +798,7 @@ Box=49,156,754,157,Etched
 [Text]
 Name=TEXT146
 Position=51,111,753,148
-Text=CARE-SEEKING AND TREATMENT OF DIARRHOEA
+Text=RECURSO A CUIDADOS E TRATAMENTO DA DIARREIA
 Form=12
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -807,7 +807,7 @@ Color=6472704
   
 [Form]
 Name=FORM016
-Label=Care-seeking and Treatment of Symptoms of ARI
+Label=Recurso a cuidados e tratamento dos sintomas de IRA
 QuestionTextHeight=222
 Level=1
 Size=896,676
@@ -827,7 +827,7 @@ Box=59,166,870,167,Etched
 [Text]
 Name=TEXT96
 Position=61,121,871,158
-Text=CARE-SEEKING AND TREATMENT OF SYMPTOMS OF ARI
+Text=RECURSO A CUIDADOS E TRATAMENTO DOS SINTOMAS DE IRA
 Form=13
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -836,7 +836,7 @@ Color=6472704
   
 [Form]
 Name=FORM017
-Label=Malaria: Care-seeking and Treatment
+Label=Paludismo: recurso a cuidados e tratamento
 QuestionTextHeight=293
 Level=1
 Size=989,749
@@ -857,7 +857,7 @@ Box=59,166,764,167,Etched
 [Text]
 Name=TEXT148
 Position=61,121,691,158
-Text=MALARIA: CARE-SEEKING AND TREATMENT
+Text=PALUDISMO: RECURSO A CUIDADOS E TRATAMENTO
 Form=14
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -866,7 +866,7 @@ Color=6472704
   
 [Form]
 Name=FORM014
-Label=End of Interview
+Label=Fim da entrevista
 QuestionTextHeight=188
 Level=1
 Size=923,837
@@ -923,7 +923,7 @@ Color=4210688
 [Text]
 Name=TEXT7
 Position=51,111,339,148
-Text=END OF INTERVIEW
+Text=FIM DA ENTREVISTA
 Form=15
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -932,7 +932,7 @@ Color=6472704
   
 [Form]
 Name=FORM010
-Label=Anthropometry
+Label=Antropometria
 QuestionTextHeight=139
 Level=1
 Size=699,1071
@@ -1018,7 +1018,7 @@ Color=6472704
   
 [Form]
 Name=FORM012
-Label=Vaccination Records at Health Facility
+Label=Registos de vacinação no centro de saúde
 QuestionTextHeight=136
 Level=1
 Size=1201,930
@@ -1063,7 +1063,7 @@ Color=4210688
 [Text]
 Name=TEXT18
 Position=54,628,624,660
-Text=HF7A. Child's date of birth (from UB2)
+Text=HF7A. Data de nascimento da criança segundo UB2
 Form=17
 Color=4210688
  
@@ -1296,7 +1296,7 @@ Color=4210688
 [Text]
 Name=TEXT158
 Position=54,225,666,262
-Text=UNDER-FIVE CHILD INFORMATION PANEL
+Text=PAINEL DE INFORMAÇÃO DA CRIANÇA MENOR DE 5 ANOS
 Form=17
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=6472704
@@ -1314,7 +1314,7 @@ Color=4210688
 [Text]
 Name=TEXT160
 Position=318,58,778,144
-Text=FACILITY-BASED RECORDS \n OF VACCINATIONS FORM
+Text=FORMULÁRIO PARA REGISTO DE VACINAÇÕES\NNOS CENTROS DE SAÚDE
 Form=17
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4821760
@@ -1323,7 +1323,7 @@ Color=4821760
 [Text]
 Name=TEXT161
 Position=835,58,1175,101
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=17
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
@@ -1372,7 +1372,7 @@ Color=4210688
   
 [Form]
 Name=FORM013
-Label=Vaccination Records at Health Facility (Cont)
+Label=Registos de vacinação no centro de saúde (cont.)
 QuestionTextHeight=165
 Level=1
 Size=754,1455
@@ -1460,7 +1460,7 @@ Color=4210688
 [Text]
 Name=TEXT29
 Position=143,354,368,386
-Text=HepB (at birth)
+Text=HepB (à nascença)
 Form=18
 Color=4210688
  
@@ -1482,7 +1482,7 @@ Color=4210688
 [Text]
 Name=TEXT43
 Position=143,402,473,434
-Text=Polio (OPV) (at birth)
+Text=Pólio (VPO) (à nascença)
 Form=18
 Color=4210688
  
@@ -1504,7 +1504,7 @@ Color=4210688
 [Text]
 Name=TEXT46
 Position=143,449,338,481
-Text=Polio (OPV) 1
+Text=Pólio (VPO) 1
 Form=18
 Color=4210688
  
@@ -1526,7 +1526,7 @@ Color=4210688
 [Text]
 Name=TEXT50
 Position=143,496,338,528
-Text=Polio (OPV) 2
+Text=Pólio (VPO) 2
 Form=18
 Color=4210688
  
@@ -1548,7 +1548,7 @@ Color=4210688
 [Text]
 Name=TEXT53
 Position=143,542,338,574
-Text=Polio (OPV) 3
+Text=Pólio (VPO) 3
 Form=18
 Color=4210688
  
@@ -1570,7 +1570,7 @@ Color=4210688
 [Text]
 Name=TEXT56
 Position=143,589,338,621
-Text=Polio (IPV) 1
+Text=Pólio (VPI) 1
 Form=18
 Color=4210688
  
@@ -1592,7 +1592,7 @@ Color=4210688
 [Text]
 Name=TEXT59
 Position=143,684,533,716
-Text=Pentavalent (DTPHibHepB) 1
+Text=Pentavalente (DTP-Hib-HepB) 1
 Form=18
 Color=4210688
  
@@ -1614,7 +1614,7 @@ Color=4210688
 [Text]
 Name=TEXT62
 Position=143,731,533,763
-Text=Pentavalent (DTPHibHepB) 2
+Text=Pentavalente (DTP-Hib-HepB) 2
 Form=18
 Color=4210688
  
@@ -1636,7 +1636,7 @@ Color=4210688
 [Text]
 Name=TEXT65
 Position=143,777,533,809
-Text=Pentavalent (DTPHibHepB) 3
+Text=Pentavalente (DTP-Hib-HepB) 3
 Form=18
 Color=4210688
  
@@ -1658,7 +1658,7 @@ Color=4210688
 [Text]
 Name=TEXT68
 Position=143,824,533,856
-Text=Pneumococcal (Conjugate) 1
+Text=Pneumocócica (conjugada) 1
 Form=18
 Color=4210688
  
@@ -1680,7 +1680,7 @@ Color=4210688
 [Text]
 Name=TEXT71
 Position=143,871,533,903
-Text=Pneumococcal (Conjugate) 2
+Text=Pneumocócica (conjugada) 2
 Form=18
 Color=4210688
  
@@ -1702,7 +1702,7 @@ Color=4210688
 [Text]
 Name=TEXT76
 Position=143,917,533,949
-Text=Pneumococcal (Conjugate) 3
+Text=Pneumocócica (conjugada) 3
 Form=18
 Color=4210688
  
@@ -1724,7 +1724,7 @@ Color=4210688
 [Text]
 Name=TEXT79
 Position=143,963,308,995
-Text=Rotavirus 1
+Text=Rotavírus 1
 Form=18
 Color=4210688
  
@@ -1746,7 +1746,7 @@ Color=4210688
 [Text]
 Name=TEXT82
 Position=143,1009,308,1041
-Text=Rotavirus 2
+Text=Rotavírus 2
 Form=18
 Color=4210688
  
@@ -1768,7 +1768,7 @@ Color=4210688
 [Text]
 Name=TEXT85
 Position=143,1055,308,1087
-Text=Rotavirus 3
+Text=Rotavírus 3
 Form=18
 Color=4210688
  
@@ -1776,7 +1776,7 @@ Color=4210688
 [Text]
 Name=TEXT86
 Position=143,1100,263,1132
-Text=MMR/MR 1
+Text=VASPR/VAR 1
 Form=18
 Color=4210688
  
@@ -1836,7 +1836,7 @@ Color=4210688
 [Text]
 Name=TEXT94
 Position=143,1194,323,1226
-Text=Yellow Fever
+Text=Febre-amarela
 Form=18
 Color=4210688
  
@@ -1929,7 +1929,7 @@ Label=Children
 [Group]
 Required=Yes
 Name=FORMUF
-Label=Under-Five Child Information Panel
+Label=Painel de informação da criança menor de 5 anos
 Form=1
 Max=1
   
@@ -1967,7 +1967,7 @@ Form=1
   
 [Text]
 Position=717,253,1062,285
-Text=UF5. Interviewer number
+Text=UF5. Nome e número do inquiridor(a)
 Color=4210688
  
   
@@ -2123,7 +2123,7 @@ Form=1
 [Group]
 Required=Yes
 Name=FORMUB
-Label=Under-Five's Background
+Label=Características da criança menor de 5 anos
 Form=2
 Max=1
   
@@ -2214,7 +2214,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMUIN
-Label=Health Insurance
+Label=Seguro de saúde
 Form=3
 Max=1
   
@@ -2256,7 +2256,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMBR
-Label=Birth Registration
+Label=Registo de nascimento
 Form=4
 Max=1
   
@@ -2312,7 +2312,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMEC
-Label=Early Childhood Development
+Label=Desenvolvimento na primeira infância
 Form=5
 Max=1
   
@@ -2875,7 +2875,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMUCD
-Label=Child Discipline
+Label=Disciplina infantil
 Form=6
 Max=1
   
@@ -3067,7 +3067,7 @@ Form=6
   
 [Text]
 Position=243,226,588,386
-Text=UCD3. Mother/Caregiver \nof another child \nage under 5 or \nselected child \nage 5-17?
+Text=UCD3. Mãe/cuidadora de outra\ncriança menor de 5\nanos ou da criança\nselecionada dos 5 aos\n17 anos
 Color=4210688
  
   
@@ -3106,7 +3106,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMUCF
-Label=Child Functioning (age 2-4)
+Label=Capacidades funcionais da criança (2-4 anos)
 Form=7
 Max=1
   
@@ -3338,7 +3338,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMBD
-Label=Breastfeeding and Dietary Intake
+Label=Aleitamento materno e alimentação
 Form=8
 Max=1
   
@@ -3428,7 +3428,7 @@ Form=8
   
 [Text]
 Position=199,236,469,268
-Text=BD7A. Plain water?
+Text=BD7A. A criança bebeu água simples ontem
 Color=4210688
  
   
@@ -3443,7 +3443,7 @@ Form=8
   
 [Text]
 Position=244,275,514,307
-Text=B. Infant formula?
+Text=B. Leite infantil em pó, como Nan, Aptamil, Nutriben?
 Color=4210688
  
   
@@ -3458,7 +3458,7 @@ Form=8
   
 [Text]
 Position=244,316,724,380
-Text=B1. Number of times drank infant\n    formula
+Text=B1. Número de vezes que\nbebeu leite infantil em pó
 Color=4210688
  
   
@@ -3473,7 +3473,7 @@ Form=8
   
 [Text]
 Position=244,380,559,412
-Text=C. Milk from animals?
+Text=C. Leite de origem animal, seja fresco, em lata ou em pó?
 Color=4210688
  
   
@@ -3488,7 +3488,7 @@ Form=8
   
 [Text]
 Position=244,414,769,478
-Text=C1. Number of times drank milk from\n    animals
+Text=C1. Número de vezes\nque bebeu leite
 Color=4210688
  
   
@@ -3502,7 +3502,7 @@ Form=8
   
 [Text]
 Position=242,482,767,514
-Text=C2. Sweet or flavoured type of milk
+Text=C2. Leite com açúcar ou aromatizado
 Color=4210688
  
   
@@ -3516,7 +3516,7 @@ Form=8
   
 [Text]
 Position=242,522,482,554
-Text=D. Yogurt drinks
+Text=D. Iogurte líquido
 Color=4210688
  
   
@@ -3530,7 +3530,7 @@ Form=8
   
 [Text]
 Position=242,565,827,597
-Text=D1. Number of times drank yogurt drinks
+Text=D1. Número de vezes que bebeu iogurte
 Color=4210688
  
   
@@ -3544,7 +3544,7 @@ Form=8
   
 [Text]
 Position=242,609,707,673
-Text=D2. Sweet or flavoured type of \n    yogurt drinks
+Text=D2. Iogurte para beber\ncom açúcar ou aromatizado
 Color=4210688
  
   
@@ -3558,7 +3558,7 @@ Form=8
   
 [Text]
 Position=242,674,677,706
-Text=E. Chocolate-flavoured drinks
+Text=E. Bebidas achocolatadas
 Color=4210688
  
   
@@ -3572,7 +3572,7 @@ Form=8
   
 [Text]
 Position=242,718,842,750
-Text=F. Fruit juice or fruit-flavoured drinks
+Text=F. Sumo de fruta ou bebidas à base de fruta
 Color=4210688
  
   
@@ -3586,7 +3586,7 @@ Form=8
   
 [Text]
 Position=241,761,691,825
-Text=G. Sodas, malt drinks, sports \n   drinks or energy drinks
+Text=G. Refrigerantes, bebidas de malte,\nbebidas desportivas ou energéticas
 Color=4210688
  
   
@@ -3600,7 +3600,7 @@ Form=8
   
 [Text]
 Position=242,820,722,852
-Text=H. Tea, coffee, or herbal drinks
+Text=H. Chá, café ou infusão de plantas
 Color=4210688
  
   
@@ -3614,7 +3614,7 @@ Form=8
   
 [Text]
 Position=242,860,692,924
-Text=H1. Sweetened tea, coffee, or \n    herbal drinks
+Text=H1. Chá, café\nou infusão adoçada
 Color=4210688
  
   
@@ -3628,7 +3628,7 @@ Form=8
   
 [Text]
 Position=242,924,662,956
-Text=I. Clear broth or clear soup
+Text=I. Canja ou sopa à base de água
 Color=4210688
  
   
@@ -3643,7 +3643,7 @@ Form=8
   
 [Text]
 Position=242,962,497,994
-Text=X. Other liquids?
+Text=X. Quaisquer outros líquidos?
 Color=4210688
  
   
@@ -3657,7 +3657,7 @@ Form=8
   
 [Text]
 Position=242,1008,647,1040
-Text=X2. Sweetened other liquids
+Text=X2. Outros líquidos com açúcar
 Color=4210688
  
 [EndGroup]
@@ -3665,7 +3665,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMBD1
-Label=Breastfeeding and Dietary Intake (Cont)
+Label=Aleitamento materno e alimentação (cont.)
 Form=9
 Max=1
   
@@ -3696,7 +3696,7 @@ Form=9
   
 [Text]
 Position=51,260,621,292
-Text=BD8A. Yogurt other than yogurt drinks?
+Text=BD8A. A criança comeu iogurte (não líquido) ontem
 Form=10
 Color=4210688
  
@@ -3712,7 +3712,7 @@ Form=9
   
 [Text]
 Position=94,305,544,337
-Text=A1. Number of times ate yogurt
+Text=A1. Número de vezes que comeu iogurte
 Form=10
 Color=4210688
  
@@ -3727,7 +3727,7 @@ Form=9
   
 [Text]
 Position=94,352,1114,416
-Text=B. Porridge, bread, rice, noodles, pasta, or [insert other commonly \n   consumed grains and foods made from grains]?
+Text=B. Aveia, pão, arroz, macarrão/esparguete, papa ou\noutros alimentos à base de cereais?
  
   
 [Field]
@@ -3740,7 +3740,7 @@ Form=9
   
 [Text]
 Position=94,419,1069,483
-Text=C. Pumpkin, carrots, sweet red peppers, squash, or sweet potatoes\n   that are yellow or orange inside?
+Text=C. Abóbora, cenoura, pimento vermelho, batata-doce, que\nsão amarelos ou alaranjados por dentro?
  
   
 [Field]
@@ -3753,7 +3753,7 @@ Form=9
   
 [Text]
 Position=94,488,1144,584
-Text=D. Plantains, white potatoes, white yams, manioc, cassava, or [insert \n   other commonly consumedstarchy tubers or starchy tuberous roots \n   that are white or pale inside]?
+Text=D. Banana-da-terra, batata, inhame, matabala,\nmandioca ou outros alimentos à\nbase de tubérculos?
  
   
 [Field]
@@ -3766,7 +3766,7 @@ Form=9
   
 [Text]
 Position=94,588,1099,652
-Text=E. Dark green, leafy vegetables, such as [insert commonly consumed \n   vitamin A-rich dark green leafy vegetables]?
+Text=E. Legumes de folhas verdes escuras, como\nalface, couve, gimboa, folha de mandioca?
  
   
 [Field]
@@ -3779,7 +3779,7 @@ Form=9
   
 [Text]
 Position=94,654,1159,686
-Text=F. Any other vegetables, such as [insert commonly consumed vegetables]?
+Text=F. Qualquer outro legume, como feijão-verde, tomate, cebola, pepino?
  
   
 [Field]
@@ -3792,7 +3792,7 @@ Form=9
   
 [Text]
 Position=94,700,994,764
-Text=G. Ripe mangoes, ripe papayas, or [insert commonly consumed \n   vitamin A-rich fruits]?
+Text=G. Mangas maduras, mamão maduro,\nbanana madura, goiaba vermelha, pitanga?
  
   
 [Field]
@@ -3805,7 +3805,7 @@ Form=9
   
 [Text]
 Position=94,775,1024,807
-Text=H. Any other fruits such as [insert commonly consumed fruits]?
+Text=H. Qualquer outro fruto, como safú, abacate, cajamanga, ananás, caju, jaca?
  
   
 [Field]
@@ -3818,7 +3818,7 @@ Form=9
   
 [Text]
 Position=94,819,1189,851
-Text=I. Liver, kidney, heart, or [insert other commonly consumed organ meats]?
+Text=I. Fígado, rins, coração ou outras miudezas?
  
   
 [Field]
@@ -3831,7 +3831,7 @@ Form=9
   
 [Text]
 Position=94,858,1099,922
-Text=J. Sausages, hot dogs, ham, bacon, salami, canned meat, or [insert \n   other commonly consumed processed meats]
+Text=J. Salsichas, fiambre, bacon,\nchouriço, salame, carne enlatada
  
   
 [Field]
@@ -3844,7 +3844,7 @@ Form=9
   
 [Text]
 Position=94,923,1069,987
-Text=K. Any other meat, such as beef, pork, lamb, goat, chicken, duck \n   or [insert other commonly consumed meat]?
+Text=K. Qualquer outra carne, como galinha,\nporco, vaca, carneiro, cabrito, pato?
  
   
 [Field]
@@ -3857,7 +3857,7 @@ Form=9
   
 [Text]
 Position=94,992,214,1024
-Text=L. Eggs?
+Text=L. Ovos?
  
   
 [Field]
@@ -3870,7 +3870,7 @@ Form=9
   
 [Text]
 Position=94,1034,694,1066
-Text=M. Fresh fish, dried fish, or shellfish?
+Text=M. Peixe fresco ou seco, moluscos ou mariscos?
  
   
 [Field]
@@ -3883,7 +3883,7 @@ Form=9
   
 [Text]
 Position=94,1064,1099,1128
-Text=N. Beans, peas, lentils, nuts, seeds, or [insert commonly consumed \n   foods made from these]?
+Text=N. Feijões, ervilhas, grão-de-bico,\nlentilhas, nozes, sementes (amendoim/ginguba)?
  
   
 [Field]
@@ -3896,7 +3896,7 @@ Form=9
   
 [Text]
 Position=94,1128,1204,1160
-Text=O. Hard or soft cheese such as [insert commonly consumed types of cheese]?
+Text=O. Queijo de consistência dura ou mole ou outros tipos de queijo?
  
   
 [Field]
@@ -3909,7 +3909,7 @@ Form=9
   
 [Text]
 Position=94,1158,1159,1254
-Text=P. Sweet foods such as chocolates, candies, pastries, cakes, biscuits, \n   or frozen treats like ice cream and popsicles, or [insert other \n   commonly consumed sentinel sweet foods]?
+Text=P. Alimentos com açúcar,\ncomo chocolates, doces, bolos,\nbiscoitos, gelados/sorvetes?
  
   
 [Field]
@@ -3922,7 +3922,7 @@ Form=9
   
 [Text]
 Position=94,1256,1144,1320
-Text=Q. Chips, crisps, puffs, French fries, fried dough, instant noodles, \n   or [insert other commonly consumed sentinel fried and salty foods]?
+Text=Q. Chips, folhados, rissóis, pastéis, massas instantâneas\nou outros alimentos fritos ou salgados?
  
   
 [Field]
@@ -3935,7 +3935,7 @@ Form=9
   
 [Text]
 Position=94,1329,709,1361
-Text=X. Other solid, semi-solid, or soft food?
+Text=X. Outro alimento sólido, semissólido ou mole?
  
   
 [Field]
@@ -3958,7 +3958,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMIM
-Label=Immunization
+Label=Vacinação
 Form=10
 Max=1
   
@@ -4079,7 +4079,7 @@ Form=10
   
 [Text]
 Position=127,476,352,508
-Text=HepB (at birth)
+Text=HepB (à nascença)
 Color=4210688
  
   
@@ -4114,7 +4114,7 @@ Form=10
   
 [Text]
 Position=127,520,457,552
-Text=Polio (OPV) (at birth)
+Text=Pólio (VPO) (à nascença)
 Color=4210688
  
   
@@ -4149,7 +4149,7 @@ Form=10
   
 [Text]
 Position=127,566,322,598
-Text=Polio (OPV) 1
+Text=Pólio (VPO) 1
 Color=4210688
  
   
@@ -4184,7 +4184,7 @@ Form=10
   
 [Text]
 Position=127,615,322,647
-Text=Polio (OPV) 2
+Text=Pólio (VPO) 2
 Color=4210688
  
   
@@ -4219,7 +4219,7 @@ Form=10
   
 [Text]
 Position=127,662,322,694
-Text=Polio (OPV) 3
+Text=Pólio (VPO) 3
 Color=4210688
  
   
@@ -4254,7 +4254,7 @@ Form=10
   
 [Text]
 Position=127,706,322,738
-Text=Polio (IPV) 1
+Text=Pólio (VPI) 1
 Color=4210688
  
   
@@ -4288,7 +4288,7 @@ Form=10
   
 [Text]
 Position=127,759,322,791
-Text=Polio (IPV) 2
+Text=Pólio (VPI) 2
 Color=4210688
  
   
@@ -4321,7 +4321,7 @@ Form=10
   
 [Text]
 Position=127,810,517,842
-Text=Pentavalent (DTPHibHepB) 1
+Text=Pentavalente (DTP-Hib-HepB) 1
 Color=4210688
  
   
@@ -4356,7 +4356,7 @@ Form=10
   
 [Text]
 Position=127,857,517,889
-Text=Pentavalent (DTPHibHepB) 2
+Text=Pentavalente (DTP-Hib-HepB) 2
 Color=4210688
  
   
@@ -4391,7 +4391,7 @@ Form=10
   
 [Text]
 Position=127,902,517,934
-Text=Pentavalent (DTPHibHepB) 3
+Text=Pentavalente (DTP-Hib-HepB) 3
 Color=4210688
  
   
@@ -4426,7 +4426,7 @@ Form=10
   
 [Text]
 Position=127,948,517,980
-Text=Pneumococcal (Conjugate) 1
+Text=Pneumocócica (conjugada) 1
 Color=4210688
  
   
@@ -4461,7 +4461,7 @@ Form=10
   
 [Text]
 Position=127,995,517,1027
-Text=Pneumococcal (Conjugate) 2
+Text=Pneumocócica (conjugada) 2
 Color=4210688
  
   
@@ -4496,7 +4496,7 @@ Form=10
   
 [Text]
 Position=127,1041,517,1073
-Text=Pneumococcal (Conjugate) 3
+Text=Pneumocócica (conjugada) 3
 Color=4210688
  
   
@@ -4531,7 +4531,7 @@ Form=10
   
 [Text]
 Position=127,1090,292,1122
-Text=Rotavirus 1
+Text=Rotavírus 1
 Color=4210688
  
   
@@ -4566,7 +4566,7 @@ Form=10
   
 [Text]
 Position=127,1135,292,1167
-Text=Rotavirus 2
+Text=Rotavírus 2
 Color=4210688
  
   
@@ -4601,7 +4601,7 @@ Form=10
   
 [Text]
 Position=127,1181,292,1213
-Text=Rotavirus 3
+Text=Rotavírus 3
 Color=4210688
  
   
@@ -4636,7 +4636,7 @@ Form=10
   
 [Text]
 Position=127,1231,247,1263
-Text=MMR/MR 1
+Text=VASPR/VAR 1
 Color=4210688
  
   
@@ -4671,7 +4671,7 @@ Form=10
   
 [Text]
 Position=127,1275,247,1307
-Text=MMR/MR 2
+Text=VASPR/VAR 2
 Color=4210688
  
   
@@ -4706,7 +4706,7 @@ Form=10
   
 [Text]
 Position=127,1319,307,1351
-Text=Yellow Fever
+Text=Febre-amarela
 Color=4210688
  
   
@@ -4740,7 +4740,7 @@ Form=10
   
 [Text]
 Position=127,1367,307,1399
-Text=Td Booster 1
+Text=Td reforço 1
 Color=4210688
  
   
@@ -4766,7 +4766,7 @@ Form=10
 [Group]
 Required=Yes
 Name=FORMIM2
-Label=Immunization (Cont)
+Label=Vacinação (cont.)
 Form=11
 Max=1
   
@@ -5186,7 +5186,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMDA
-Label=Care-seeking and Treatment of Diarrhoea
+Label=Recurso a cuidados e tratamento da diarreia
 Form=12
 Max=1
   
@@ -5384,7 +5384,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMAR
-Label=Care-seeking and Treatment of Symptoms of ARI
+Label=Recurso a cuidados e tratamento dos sintomas de IRA
 Form=13
 Max=1
   
@@ -5539,7 +5539,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMMC
-Label=Malaria: Care-seeking and Treatment
+Label=Paludismo: recurso a cuidados e tratamento
 Form=14
 Max=1
   
@@ -5689,7 +5689,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMEND
-Label=End of Interview
+Label=Fim da entrevista
 Form=15
 Max=1
   
@@ -5705,7 +5705,7 @@ Form=15
   
 [Text]
 Position=51,242,411,274
-Text=UF11. Interview end time
+Text=UF11. Hora de fim da entrevista
 Form=15
 Color=4210688
  
@@ -5846,7 +5846,7 @@ Color=4210688
   
 [Grid]
 Name=MODCPN000
-Label=MICS plus consent
+Label=Consentimento MICS Plus
 Form=15
 Required=No
 Type=Record
@@ -5988,7 +5988,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMAN
-Label=Anthropometry
+Label=Antropometria
 Form=16
 Max=1
   
@@ -6004,7 +6004,7 @@ Form=16
   
 [Text]
 Position=51,243,336,275
-Text=AN1. Cluster number
+Text=AN1. Numéro de AE Seleccionada
 Color=4210688
  
   
@@ -6020,7 +6020,7 @@ Form=16
   
 [Text]
 Position=51,297,366,329
-Text=AN2. Household number
+Text=AN2. Número do agregado familiar
 Color=4210688
  
   
@@ -6037,7 +6037,7 @@ Form=16
   
 [Text]
 Position=51,351,501,383
-Text=AN3. Child’s name, line number
+Text=AN3. Nome e número da linha da criança: Nome
 Color=4210688
  
   
@@ -6064,7 +6064,7 @@ Form=16
   
 [Text]
 Position=51,444,291,476
-Text=AN4. Child’s age
+Text=AN4. Idade da criança no UB2: Idade (em anos completos)
 Color=4210688
  
   
@@ -6081,7 +6081,7 @@ Form=16
   
 [Text]
 Position=51,505,666,537
-Text=AN5. Mother/Caregiver's name, line number
+Text=AN5. Nome e número da linha da mãe /encarregado/a: NomE
 Color=4210688
  
   
@@ -6108,7 +6108,7 @@ Form=16
   
 [Text]
 Position=51,599,396,631
-Text=AN6. Interviewer number
+Text=AN6. Nome e número do(a) inquirido(a): NomE
 Color=4210688
  
   
@@ -6133,7 +6133,7 @@ Form=16
   
 [Text]
 Position=51,741,216,773
-Text=AN8. WEIGHT
+Text=AN8. PESO DA CRIANÇA (QUILOGRAMAS)
 Color=4210688
  
   
@@ -6164,7 +6164,7 @@ Form=16
   
 [Text]
 Position=50,834,230,866
-Text=AN11. HEIGHT
+Text=AN11. COMPRIMENTO OU ALTURA DA CRIANÇA (CENTÍMETROS)
 Color=4210688
  
   
@@ -6237,7 +6237,7 @@ Form=16
 [Group]
 Required=Yes
 Name=FORMHF
-Label=Vaccination Records at Health Facility
+Label=Registos de vacinação no centro de saúde
 Form=17
 Max=1
   
@@ -6253,7 +6253,7 @@ Form=17
   
 [Text]
 Position=54,302,339,334
-Text=HF1. Cluster number
+Text=HF1. Número do AE selecionada
 Color=4210688
  
   
@@ -6269,7 +6269,7 @@ Form=17
   
 [Text]
 Position=54,355,369,387
-Text=HF2. Household number
+Text=HF2. Número do agregado familiar
 Color=4210688
  
   
@@ -6286,7 +6286,7 @@ Form=17
   
 [Text]
 Position=54,417,504,449
-Text=HF3. Child’s name, line number
+Text=HF3. Nome e número da linha da criança: NOME
 Color=4210688
  
   
@@ -6314,7 +6314,7 @@ Form=17
   
 [Text]
 Position=54,477,669,509
-Text=HF4. Mother/Caregiver’s name, line number
+Text=HF4. Nome e número de linha da mãe/responsável principal: NOME
 Color=4210688
  
   
@@ -6394,7 +6394,7 @@ Form=17
   
 [Text]
 Position=54,709,639,741
-Text=HF7B. Child's date of birth (from IM5A)
+Text=HF7B. Data de nascimento da criança segundo IM5A
 Color=4210688
  
   
@@ -6507,7 +6507,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMHF2
-Label=Vaccination Records at Health Facility (Cont)
+Label=Registos de vacinação no centro de saúde (cont.)
 Form=18
 Max=1
   
@@ -6766,7 +6766,7 @@ Form=18
   
 [Text]
 Position=143,636,338,668
-Text=Polio (IPV) 2
+Text=Pólio (VPI) 2
 Color=4210688
  
   
@@ -7099,7 +7099,7 @@ Form=18
   
 [Text]
 Position=143,1148,263,1180
-Text=MMR/MR 2
+Text=VASPR/VAR 2
 Color=4210688
  
   
@@ -7163,7 +7163,7 @@ Form=18
   
 [Text]
 Position=143,1241,323,1273
-Text=Td Booster 1
+Text=Td reforço 1
 Color=4210688
  
   

@@ -3,8 +3,6 @@ Version=CSPro 7.7
 AppType=Entry
 ShowInApplicationListing=Hidden
 
-[DataEntryInit]
-
 [Files]
 Application=.\ENTRYHH.ENT
 InputData=..\SharedDicts\HH.csdb
@@ -12,4 +10,4 @@ Paradata=.\ENTRYHH.cslog
 
 [ExternalFiles]
 CLUSTERS=..\..\PUBLIC\CLUSTERS.csdb
-STAFF_DICT=..\..\..\MICS7capiV7.2.3\MICS7capiV7.2.3\PUBLIC\STAFF.csdb
+STAFF_DICT=..\..\PUBLIC\STAFF.csdb

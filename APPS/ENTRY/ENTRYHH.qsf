@@ -1,4 +1,4 @@
----
+﻿---
 fileType: Question Text
 version: CSPro 7.7
 languages:
@@ -60,7 +60,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p style="text-indent: -9.6px; "><span class="Qnum" style="font-family: &quot;Courier New&quot;;">HH12.&nbsp;</span><span style="font-family: &quot;Courier New&quot;; text-indent: -0.1in;">Olá, o meu nome é ~~STAFF_NAME~~</span><span style="text-indent: -9.6px; font-family: &quot;Courier New&quot;;">&nbsp;</span><span style="text-indent: -0.1in;"><span style="font-family: &quot;Courier New&quot;;">. Somos</span> do </span><span class="adaptationnoteChar" style="text-indent: -0.1in; font-family: &quot;Times New Roman&quot;, serif;"><span style="color: red; font-family: &quot;Times New Roman&quot;;">Instituto Nacional de Estatística</span></span><span style="text-indent: -0.1in;">. Estamos a realizar um inquérito sobre a situação das crianças, das famílias e dos agregados.&nbsp;</span></p><p><span style="text-indent: -0.2pt;">Esta entrevista demora normalmente cerca de<span style="font-family: &quot;Courier New&quot;;"> </span></span><span class="adaptationnoteChar" style="font-family: &quot;Times New Roman&quot;, serif; text-indent: -0.2pt;"><span style="color: red; font-family: &quot;Courier New&quot;;">número</span></span><span style="text-indent: -0.2pt;">
+            <p><span class="Qnum">HH12.&nbsp;</span><span class="Qtxt">Bom dia, chamo-me ~~STAFF_NAME~~. Sou inquiridor/a do Instituto Nacional de Estatística (INE) e estamos a realizar um inquérito sobre a situação das crianças, das famílias e dos agregados familiares. Gostaria de falar consigo sobre estes aspetos. A nossa conversa tomará aproximadamente 30 minutos do seu tempo. Todas informações recolhidas serão tratadas de maneira estritamente confidencial e anônima. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?</span></p><p><span style="text-indent: -0.2pt;">Esta entrevista demora normalmente cerca de<span style="font-family: &quot;Courier New&quot;;"> </span></span><span class="adaptationnoteChar" style="font-family: &quot;Times New Roman&quot;, serif; text-indent: -0.2pt;"><span style="color: red; font-family: &quot;Courier New&quot;;">número</span></span><span style="text-indent: -0.2pt;">
             minutos.</span></p><p><span style="text-indent: -9pt;">A participação neste inquérito é voluntária. Não será dado qualquer pagamento ou incentivo a si nem aos membros da sua família por responderem a estas perguntas. No entanto, a informação recolhida será muito útil para o governo e para o público em geral compreenderem melhor a situação e as necessidades da população.</span></p><p><span style="text-indent: -0.1in;">Saiba que toda a informação que partilhar durante a entrevista permanecerá estritamente confidencial e anónima. Nenhuma informação sobre si ou sobre o seu agregado será tornada pública. Apenas produziremos informação sobre a população em geral.</span></p><p><span style="text-indent: -0.1in;">Se se sentir desconfortável com alguma pergunta e não quiser responder, basta dizer-me e podemos passar à pergunta seguinte. Além disso, se quiser parar a entrevista em qualquer momento, basta dizer-me.</span></p><p><span style="text-indent: -0.1in; font-size: 26px;">Se em algum momento tiver alguma reclamação ou preocupação sobre este inquérito, por favor use a informação deste cartão para contactar </span><span style="text-indent: -0.1in; color: red; font-size: 26px;">nome da organização</span><span style="text-indent: -0.1in; font-size: 26px;">.</span></p><p><span style="font-size: 26px;">Posso começar a entrevista?</span></p>
         helpText:
           ENG: |
@@ -77,7 +77,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HL2. </span><span class="Qtxt">Primeiro, por favor diga-me o nome de cada pessoa que vive habitualmente aqui, começando pelo chefe do agregado.</span></p>
+            <p><span class="Qnum">HL2. </span><span class="Qtxt">Antes de começar, diga-me por favor o nome de cada pessoa que vive habitualmente no agregado, começando pelo chefe do agregado..</span></p>
         helpText:
           ENG: |
             
@@ -139,7 +139,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HL5. </span><span class="Qtxt">Qual é a data de nascimento de <span class="REF">~~HL2~~</span>?</span></p>
+            <p><span class="Qnum">HL5. </span><span class="Qtxt">Qual é a data do nascimento <span class="REF">~~HL2~~</span>?</span></p>
             <p><span class="Itxt">Registe o mês de nascimento. </span></p>
             <p><span class="Itxt">Se 'NS', registe '98'.</span></p>
         helpText:
@@ -158,7 +158,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HL6. </span><span class="Qtxt">Que idade tem <span class="REF">~~HL2~~</span>?</span></p>
+            <p><span class="Qnum">HL6. </span><span class="Qtxt">Qual é a idade de <span class="REF">~~HL2~~</span>?</span></p>
             <p><span class="Itxt">Registe em anos completos.</span></p>
             <p><span class="Itxt">Se a idade for 95 ou mais, registe '95'.</span></p>
         helpText:
@@ -192,7 +192,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HL14. </span><span class="Itxt">Registe o número de linha da mãe biológica.</span></p>
+            <p><span class="Inum">HL14. </span><span class="Itxt">Circule o número da mãe e passar para HL16.</span></p>
         helpText:
           ENG: |
             
@@ -224,7 +224,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HL18. </span><span class="Itxt">Registe o número de linha do pai biológico.</span></p>
+            <p><span class="Inum">HL18. </span><span class="Itxt">Circule o número do pai e passar para HL20.</span></p>
         helpText:
           ENG: |
             
@@ -250,7 +250,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HH47. </span><span class="Itxt">Nome e número de linha do inquirido da entrevista do Questionário do Agregado</span></p>
+            <p><span class="Inum">HH47. </span><span class="Itxt">Nome e número da linha do INQUIRIDO do QUESTIONÁRIO AGREGADO: FAMILIAR NOME ___ ___</span></p>
         helpText:
           ENG: |
             
@@ -258,7 +258,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-family: &quot;Courier New&quot;; font-size: 26px;">ED4. </span><span style="font-size: 26px; text-indent: 0in; font-family: &quot;Courier New&quot;;"></span><span style="font-style: italic; font-size: 26px; font-family: &quot;Courier New&quot;;">~~ED2~~</span><span style="font-size: 26px; text-indent: 0in; font-family: &quot;Courier New&quot;;">&nbsp;alguma vez frequentou a escola ou algum </span><span style="font-size: 26px; text-indent: 0in; color: red; font-family: &quot;Courier New&quot;;">programa de Educação Pré-escolar</span><span style="font-size: 26px; text-indent: 0in; font-family: &quot;Courier New&quot;;">?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
+            <p><span class="Qnum">ED4. </span><span class="Qtxt">~~ED2~~ já frequentou alguma vez uma escola ou uma instituição pré-escolar?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
             line-height:115%"><span lang="EN-GB" style="font-size:10.0pt;line-height:115%"><o:p></o:p></span></p><p><span style="font-family: &quot;Times New Roman&quot;; font-size: 26px;"><br></span></p>
         helpText:
           ENG: |
@@ -267,7 +267,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-family: &quot;Times New Roman&quot;; font-size: 26px;">ED5.<span style="font-size: 26px;">&nbsp;</span></span><span style="font-size: 26px;">Qual é o nível e a classe ou ano de escolaridade mais alto<span style="font-family: &quot;Courier New&quot;;"> que&nbsp;</span></span><span style="font-style: italic; font-size: 26px; font-family: &quot;Courier New&quot;;">~~ED2~~</span><span style="font-size: 26px; font-family: &quot;Courier New&quot;;">&nbsp;alguma vez </span><u style="font-size: 10pt;"><span style="font-size: 26px; font-family: &quot;Courier New&quot;;">frequentou</span></u><span style="font-size: 26px; font-family: &quot;Courier New&quot;;">?</span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p><p><span style="font-family: &quot;Courier New&quot;; font-size: 26px;"><font color="#0000ff"><i>Registe a classe.</i></font></span></p>
+            <p><span class="Qnum">ED5.<span style="font-size: 26px;">&nbsp;</span><span class="Qtxt">Qual é o nível e a classe/ano mais elevado que ~~ED2~~ frequentou?</span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p><p><span style="font-family: &quot;Courier New&quot;; font-size: 26px;"><font color="#0000ff"><i>Registe a classe.</i></font></span></p>
         helpText:
           ENG: |
             
@@ -275,7 +275,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED5.&nbsp;</span>Qual é o nível e a classe ou ano de escolaridade mais alto que&nbsp;<span style="font-style: italic;">~~ED2~~</span>&nbsp;alguma vez&nbsp;<u style="font-size: 10pt;"><span style="font-size: 26px;">frequentou</span></u>?<br></p><p><font color="#0000ff"><i>Registe o ano.</i></font></p>
+            <p><span class="Qnum">ED5.&nbsp;</span><span class="Qtxt">Qual é o nível e a classe/ano mais elevado que ~~ED2~~ frequentou?</span></p><p><font color="#0000ff"><i>Registe o ano.</i></font></p>
         helpText:
           ENG: |
             
@@ -283,7 +283,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-size: 26px;">ED6. </span><span style="font-size: 26px; text-indent: 0in;"></span><span style="font-style: italic; font-size: 26px;">~~ED2~~</span><span style="font-size: 26px; text-indent: 0in;">&nbsp;alguma vez </span><u style="font-size: 10pt; text-indent: 0in;"><span style="font-size: 26px;">concluiu</span></u><span style="font-size: 26px; text-indent: 0in;"> essa (classe/ano)?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
+            <p><span class="Qnum">ED6. </span><span class="Qtxt">O(a) ~~ED2~~ concluiu esta ~~ED2~~?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
             line-height:115%"><span lang="EN-GB" style="font-size:10.0pt;line-height:115%"><o:p></o:p></span></p>
         helpText:
           ENG: |
@@ -292,7 +292,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-size: 26px;">ED9. </span><span style="font-size: 26px; text-indent: 0in;">Em algum momento durante o ano letivo </span><span style="font-size: 26px; text-indent: 0in; color: red;">atual</span><span style="font-size: 26px; text-indent: 0in;">,&nbsp;</span><span style="font-style: italic; font-size: 26px;">~~ED2~~</span><span style="font-size: 26px; text-indent: 0in;">&nbsp;frequentou a escola ou algum </span><span style="font-size: 26px; text-indent: 0in; color: red;">programa de Educação Pré-escolar</span><span style="font-size: 26px; text-indent: 0in;">?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
+            <p><span class="Qnum">ED9. </span><span class="Qtxt">Atualmente ~~ED2~~ esta a frequentar uma escola ou uma instituição pré-escolar?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
             line-height:115%"><span lang="EN-GB" style="font-size:9.0pt;line-height:115%"><o:p></o:p></span></p>
         helpText:
           ENG: |
@@ -301,7 +301,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED10<span style="font-size: 26px;">.&nbsp;</span></span><span style="font-size: 26px;">Durante o ano letivo </span><span style="font-size: 26px; color: red;">atual</span><span style="font-size: 26px;">, que nível e classe ou ano&nbsp;</span><span style="font-style: italic; font-size: 26px;">~~ED2~~</span><span style="font-size: 26px;">&nbsp;</span><u style="font-size: 9pt;"><span style="font-size: 26px;">está a frequentar</span></u><span style="font-size: 26px;">?</span></p><p><i style="color: rgb(0, 0, 255);">Registe a classe.</i><span style="font-size: 26px;"><br></span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p>
+            <p><span class="Qnum">ED10<span style="font-size: 26px;">.&nbsp;</span><span class="Qtxt">Durante este ano letivo, qual é o nível e a classe/ano que ~~ED2~~ frequenta?</span></p><p><i style="color: rgb(0, 0, 255);">Registe a classe.</i><span style="font-size: 26px;"><br></span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p>
         helpText:
           ENG: |
             
@@ -309,7 +309,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED10.&nbsp;</span>Durante o ano letivo&nbsp;<span style="color: red;">atual</span>, que nível e classe ou ano&nbsp;<span style="font-style: italic;">~~ED2~~</span>&nbsp;<u style="font-size: 9pt;"><span style="font-size: 26px;">está a frequentar</span></u>?</p><p><span class="Qtxt"><i style="color: rgb(0, 0, 255);">Registe o ano.</i><br></span></p>
+            <p><span class="Qnum">ED10.&nbsp;</span><span class="Qtxt">Durante este ano letivo, qual é o nível e a classe/ano que ~~ED2~~ frequenta?</span></p><p><span class="Qtxt"><i style="color: rgb(0, 0, 255);">Registe o ano.</i><br></span></p>
         helpText:
           ENG: |
             
@@ -326,7 +326,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED12. </span><span class="Qtxt">No ano letivo <span class="QtxtC">atual, </span> <span class="REF">~~ED2~~ </span>recebeu algum apoio para as propinas escolares?</span></p>
+            <p><span class="Qnum">ED12. </span><span class="Qtxt">No ano letivo em corrente, <span class="REF">~~ED2~~</span> recebeu algum apoio para o pagamento das propinas?</span></p>
             <p><span class="Itxt">Se sim, investigue para garantir que o apoio não foi recebido da família, de outros parentes, amigos ou vizinhos.</span></p>
         helpText:
           ENG: |
@@ -351,7 +351,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED14. </span><span class="Qtxt">No ano letivo <span class="QtxtC">atual, </span> <span class="REF">~~ED2~~ </span></span>recebeu algum apoio material ou dinheiro para comprar sapatos, cadernos, blocos de notas, uniformes escolares ou outro material escolar?</span></p>
+            <p><span class="Qnum">ED14. </span><span class="Qtxt">No ano letivo corrente, <span class="REF">~~ED2~~</span> recebeu algum apoio material ou dinheiro para comprar sapatos, cadernos, blocos de notas, uniformes escolares ou outros materiais escolares?</span></p>
             <p><span class="Itxt">Se sim, investigue para garantir que o apoio não foi recebido da família, de outros parentes, amigos ou vizinhos.</span></p>
         helpText:
           ENG: |
@@ -367,7 +367,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED<span style="font-size: 26px;">15. </span></span><span lang="EN-GB" style="text-indent: 0in; font-size: 9pt; line-height: 115%;"><span style="font-size: 26px;">Em algum momento durante o ano letivo </span><span style="color: red; font-size: 26px;">anterior</span><span style="font-size: 26px;">,&nbsp;</span></span><span style="font-style: italic; font-size: 26px;">~~ED2~~&nbsp;</span><span lang="EN-GB" style="text-indent: 0in; font-size: 26px; line-height: 115%;">frequentou a escola </span><span lang="EN-GB" style="text-indent: 0in; font-size: 9pt; line-height: 115%;"><span style="font-size: 26px;">ou algum </span><span style="color: red; font-size: 26px;">programa de Educação Pré-escolar</span><span style="font-size: 26px;">?</span></span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
+            <p><span class="Qnum">ED<span style="font-size: 26px;">15. </span><span class="Qtxt">Em algum momento do ano letivo anterior, ~~ED2~~ frequentou uma escola ou uma escola ou uma instituição pré-escolar?</span></p><p class="MsoNormal" style="margin-left:0in;mso-add-space:auto;text-indent:0in;
             line-height:115%"><span lang="EN-GB" style="font-size:9.0pt;
             mso-bidi-font-size:10.0pt;line-height:115%"><o:p></o:p></span></p>
         helpText:
@@ -377,7 +377,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED1<span style="font-size: 26px;">6. </span></span><span style="font-size: 26px;">Durante o ano letivo </span><span style="font-size: 26px; color: red;">anterior</span><span style="font-size: 26px;">, que nível e classe ou ano&nbsp;</span><span style="font-style: italic; font-size: 26px;">~~ED2~~</span><span style="font-size: 26px;">&nbsp;</span><u style="font-size: 9pt;"><span style="font-size: 26px;">frequentou</span></u><span style="font-size: 26px;">?</span></p><p><i style="color: rgb(0, 0, 255);">Registe a classe.</i><span style="font-size: 26px;"><br></span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p>
+            <p><span class="Qnum">ED1<span style="font-size: 26px;">6. </span><span class="Qtxt">Durante o ano letivo anterior, qual foi o nível e a classe/ano que ~~ED2~~ frequentou?</span></p><p><i style="color: rgb(0, 0, 255);">Registe a classe.</i><span style="font-size: 26px;"><br></span></p><p class="MsoNormal"><span lang="EN-GB"><o:p></o:p></span></p>
         helpText:
           ENG: |
             
@@ -385,7 +385,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">ED16.&nbsp;</span>Durante o ano letivo&nbsp;<span style="color: red;">anterior</span>, que nível e classe ou ano&nbsp;<span style="font-style: italic;">~~ED2~~</span>&nbsp;<u style="font-size: 9pt;"><span style="font-size: 26px;">frequentou</span></u>?</p><p><i style="color: rgb(0, 0, 255);">Registe o ano.</i><br></p>
+            <p><span class="Qnum">ED16.&nbsp;</span><span class="Qtxt">Durante o ano letivo anterior, qual foi o nível e a classe/ano que ~~ED2~~ frequentou?</span></p><p><i style="color: rgb(0, 0, 255);">Registe o ano.</i><br></p>
         helpText:
           ENG: |
             
@@ -418,7 +418,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC3. </span>Quantas divisões os membros deste agregado usam habitualmente para dormir?</p>
+            <p><span class="Qnum">HC3. </span><span class="Qtxt">Neste agregado familiar, quantos compartimentos são utilizados para dormir?</span></p>
         helpText:
           ENG: |
             
@@ -454,13 +454,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum"><span style="font-family: &quot;Courier New&quot;;">HC7</span><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">.&nbsp;</span></span><span class="Qtxt" style="font-family: &quot;Courier New&quot;; font-size: 26px;">O seu agregado tem:</span></p><p><span class="Qnum" style="font-family: &quot;Courier New&quot;; font-size: 26px;">[A]&nbsp;</span><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">Uma linha de telefone fixo?</span></p><p></p>
+            <p><span class="Qnum"><span style="font-family: &quot;Courier New&quot;;">HC7</span><span class="Qtxt">Neste agregado familiar tem:</span></p><p><span class="Qtxt">[A] Telefone fixo?</span></p><p></p>
   - name: MICS7HH.HC7B
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC7. </span><span class="Qtxt">O seu agregado tem:</span></p>
-            <p><span class="Qnum">[B] </span><span class="Qtxt">Um rádio?</span></p>
+            <p><span class="Qnum">HC7. </span><span class="Qtxt">Neste agregado familiar tem:</span></p>
+            <p><span class="Qtxt">[B] Rádio?</span></p>
         helpText:
           ENG: |
             
@@ -477,12 +477,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">HC8.&nbsp;</span><span class="Qtxt">O seu agregado tem eletricidade?</span><p></p>
+            <p><span class="Qnum">HC8.&nbsp;</span><span class="Qtxt">No seu alojamento tem eletricidade?</span></p>
   - name: MICS7HH.HC8A
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum"><span style="font-size: 26px; font-family: &quot;Courier New&quot;;">HC8A</span><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">.&nbsp;</span></span><span style="font-size: 26px; text-indent: -0.1in; font-family: &quot;Courier New&quot;;">Que fonte de eletricidade é usada neste agregado?</span></p><p><i style="text-indent: -0.1in;"><span lang="EN-GB" style="font-size: 26px; line-height: 150%; font-family: &quot;Courier New&quot;;"><font color="#0000ff">Registe tudo o que for mencionado.</font></span></i></p>
+            <p><span class="Qnum"><span style="font-size: 26px; font-family: &quot;Courier New&quot;;">HC8A</span><span class="Qtxt">Qual fonte de eletricidade é utilizada neste agregado familiar?</span></p><p><i style="text-indent: -0.1in;"><span lang="EN-GB" style="font-size: 26px; line-height: 150%; font-family: &quot;Courier New&quot;;"><font color="#0000ff">Registe tudo o que for mencionado.</font></span></i></p>
         helpText:
           ENG: |
             
@@ -490,12 +490,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC8B.&nbsp;</span><span style="text-indent: -0.1in;">Que fonte de eletricidade é usada <u>na maior parte</u> do tempo neste agregado?</span></p><p><i style="text-indent: -0.1in;"><span lang="EN-GB" style="line-height: 39px;"><font color="#0000ff">Só pode registar aqui uma fonte que tenha sido registada em HC8A.</font></span></i></p><p></p>
+            <p><span class="Qnum">HC8B.&nbsp;</span><span class="Qtxt">Qual é a fonte de eletricidade mais utilizada neste agregado familiar?</span></p><p><i style="text-indent: -0.1in;"><span lang="EN-GB" style="line-height: 39px;"><font color="#0000ff">Só pode registar aqui uma fonte que tenha sido registada em HC8A.</font></span></i></p><p></p>
   - name: MICS7HH.HC9A
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC9.&nbsp;</span><span class="Qtxt">O seu agregado tem:</span></p><p><span class="Qnum">[A]&nbsp;</span><span class="Qtxt">Uma televisão?</span></p>
+            <p><span class="Qnum">HC9.&nbsp;</span><span class="Qtxt">Neste agregado familiar tem:</span></p><p><span class="Qtxt">[A] Televisão?</span></p>
         helpText:
           ENG: |
             
@@ -503,8 +503,8 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC9. </span><span class="Qtxt">O seu agregado tem:</span></p>
-            <p><span class="Qnum">[B] </span><span class="Qtxt">Um frigorífico?</span></p>
+            <p><span class="Qnum">HC9. </span><span class="Qtxt">Neste agregado familiar tem:</span></p>
+            <p><span class="Qtxt">[B] Frigorífico?</span></p>
         helpText:
           ENG: |
             
@@ -520,7 +520,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[A]&nbsp;</span><span class="Qtxt">Um relógio de pulso?</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[A] Relogio de Pulso?</span></p>
         helpText:
           ENG: |
             
@@ -528,7 +528,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[B]&nbsp;</span><span class="Qtxt">Uma bicicleta?</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[B] Bicicleta?</span></p>
         helpText:
           ENG: |
             
@@ -536,7 +536,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[C]&nbsp;</span><span class="Qtxt">Uma motorizada ou scooter?</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[C] Motorizada?</span></p>
         helpText:
           ENG: |
             
@@ -544,7 +544,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[D]&nbsp;</span><span class="Qtxt">Uma carroça puxada por animais?</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[D] Carroça puxada por um animal?</span></p>
         helpText:
           ENG: |
             
@@ -552,7 +552,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[E]&nbsp;</span><span class="Qtxt">Um carro, camião ou carrinha?</span></p><p class="MsoNormal" style="margin-left:.1in;mso-add-space:auto;text-indent:-.1in;
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[E] Carro, camião ou um carrinha?</span></p><p class="MsoNormal" style="margin-left:.1in;mso-add-space:auto;text-indent:-.1in;
             line-height:normal;tab-stops:25.1pt"><span lang="MN" style="font-size:10.0pt;
             mso-ansi-language:MN"><o:p></o:p></span></p>
         helpText:
@@ -562,7 +562,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="Qnum">[F]&nbsp;</span><span class="Qtxt">Um barco a motor?</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[F] Barco/Canoa a motor?</span></p>
         helpText:
           ENG: |
             
@@ -570,7 +570,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado possui:</span></p><p><span class="QnumC">[G]&nbsp;</span><span class="QtxtC">Artigos específicos do país (ver Diretrizes de Adaptação)</span></p>
+            <p><span class="Qnum">HC10.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui</span></p><p><span class="Qtxt">[G] Canoa sem motor?</span></p>
         helpText:
           ENG: |
             
@@ -578,7 +578,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC11.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado tem um computador de secretária, portátil, tablet ou semelhante?</span><br></p>
+            <p><span class="Qnum">HC11.&nbsp;</span><span class="Qtxt">Algum membro deste agregado familiar tem computador, computador portátil, tablet?</span></p>
         helpText:
           ENG: |
             
@@ -586,7 +586,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC12.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado tem telemóvel?</span><br></p>
+            <p><span class="Qnum">HC12.&nbsp;</span><span class="Qtxt">Algum membro deste agregado familiar tem telemóvel?</span></p>
         helpText:
           ENG: |
             
@@ -594,12 +594,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC12A.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado tem um smartphone?</span><br></p>
+            <p><span class="Qnum">HC12A.&nbsp;</span><span class="Qtxt">Algum membro do seu agregado familiar possui smartphone?</span></p>
   - name: MICS7HH.HC13
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC13.&nbsp;</span><span class="Qtxt">O seu agregado tem acesso à internet em casa?</span><br></p>
+            <p><span class="Qnum">HC13.&nbsp;</span><span class="Qtxt">Tem acesso à Internet em casa?</span></p>
         helpText:
           ENG: |
             
@@ -613,7 +613,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC14.&nbsp;</span><span class="Qtxt">O(A) senhor(a) ou alguém que vive neste agregado é proprietário desta habitação?</span></p><p><span class="Itxt">Se 'Não', pergunte:&nbsp;</span><span class="Qtxt">Arrenda esta habitação a alguém que não vive neste agregado?</span></p><p><span class="Itxt">Se 'Arrendada a outra pessoa', registe '2'. Para outras respostas, registe '6' e especifique.</span></p>
+            <p><span class="Qnum">HC14.&nbsp;</span><span class="Qtxt">O/a senhor/a, ou algum outro membro que vive neste agregado é proprietário deste alojamento?</span></p><p><span class="Itxt">Se 'Não', pergunte:&nbsp;</span><span class="Qtxt">Arrenda esta habitação a alguém que não vive neste agregado?</span></p><p><span class="Itxt">Se 'Arrendada a outra pessoa', registe '2'. Para outras respostas, registe '6' e especifique.</span></p>
         helpText:
           ENG: |
             
@@ -621,7 +621,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC15.&nbsp;</span><span class="Qtxt">Algum membro deste agregado possui terra que possa ser usada para agricultura?</span><br></p>
+            <p><span class="Qnum">HC15.&nbsp;</span><span class="Qtxt">Algum membro deste agregado familiar possui terras que possam ser utilizadas para a agricultura?</span></p>
         helpText:
           ENG: |
             
@@ -629,7 +629,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC16.&nbsp;</span><span class="Qtxt">Quantos&nbsp;<span class="QtxtC">hectares&nbsp;</span>de terra agrícola possuem os membros deste agregado?</span></p><p><span class="Itxt">Se for menos de 1, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'</span></p><p><span class="Itxt">Se Não sabe, registe '98'</span></p>
+            <p><span class="Qnum">HC16.&nbsp;</span><span class="Qtxt">Quantos hectares de terras agrícolas os membros do seu agregado familiar possuem?</span></p><p><span class="Itxt">Se for menos de 1, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'</span></p><p><span class="Itxt">Se Não sabe, registe '98'</span></p>
         helpText:
           ENG: |
             
@@ -637,7 +637,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC17.&nbsp;</span><span class="Qtxt">Este agregado possui gado, rebanhos, outros animais de quinta ou aves de capoeira?</span><br></p>
+            <p><span class="Qnum">HC17.&nbsp;</span><span class="Qtxt">Este agregado familiar possui gado, rebanhos, outros animais de criação ou aves de capoeira?</span></p>
         helpText:
           ENG: |
             
@@ -645,7 +645,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC18.&nbsp;</span><span class="Qtxt">Quantos dos seguintes animais tem este agregado?</span></p><p><span class="Qnum">[A]&nbsp;</span><span class="Qtxt">Vacas leiteiras ou touros?</span></p><p><span class="Itxt">Se nenhum, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'.</span></p><p><span class="Itxt">Se desconhecido, registe '98'.</span></p>
+            <p><span class="Qnum">HC18.&nbsp;</span><span class="Qtxt">Quantos animais abaixo discriminados o seu agregado familiar possui?</span></p><p><span class="Qtxt">[A] Vacas leiteiras ou bois?</span></p><p><span class="Itxt">Se nenhum, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'.</span></p><p><span class="Itxt">Se desconhecido, registe '98'.</span></p>
         helpText:
           ENG: |
             
@@ -661,7 +661,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC18.&nbsp;</span><span class="Qtxt">Quantos dos seguintes animais tem este agregado?</span></p><p><span class="Qnum">[C]&nbsp;</span><span class="Qtxt">Cavalos, burros ou mulas?</span></p><p><span class="Itxt">Se nenhum, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'.</span></p><p><span class="Itxt">Se desconhecido, registe '98'.</span></p>
+            <p><span class="Qnum">HC18.&nbsp;</span><span class="Qtxt">Quantos animais abaixo discriminados o seu agregado familiar possui?</span></p><p><span class="Qtxt">[C] Cavalos, burros ou mulas?</span></p><p><span class="Itxt">Se nenhum, registe '00'.</span></p><p><span class="Itxt">Se 95 ou mais, registe '95'.</span></p><p><span class="Itxt">Se desconhecido, registe '98'.</span></p>
         helpText:
           ENG: |
             
@@ -706,7 +706,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HC19.&nbsp;</span><span class="Qtxt">Algum membro deste agregado tem conta num banco ou noutra instituição financeira?</span><br></p>
+            <p><span class="Qnum">HC19.&nbsp;</span><span class="Qtxt">Algum membro deste agregado familiar tem uma conta bancaria?</span></p>
         helpText:
           ENG: |
             
@@ -714,12 +714,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p class="MsoNormal"><b><span lang="EN-GB" style="font-size: 18pt; line-height: 150%;">HC20</span></b><span lang="EN-GB" style="font-size:10.0pt;line-height:150%;mso-bidi-font-weight:bold"><span style="font-size: 18pt;">. Algum membro deste agregado usa </span><u><span style="font-size: 18pt;">um telemóvel</span></u><span style="font-size: 18pt;"> para fazer transações financeiras, como enviar ou receber dinheiro, pagar contas, comprar bens ou serviços, ou receber salários, através do seu banco ou de um serviço móvel, como </span><span style="color: red; font-size: 18pt;">inserir serviços móveis, p.ex., M-PESA</span><span style="font-size: 18pt;">?</span></span><span lang="EN-GB"><o:p></o:p></span></p><p></p>
+            <p><span class="Qnum">HC20. </span><span class="Qtxt">Algum membro deste agregado familiar utiliza um telemóvel para efetuar transações financeiras, tais como enviar ou receber dinheiro, pagar contas, comprar bens ou serviços ou receber salários, seja através do seu banco, seja através de um serviço móvel, como São Wallet, BGF Mobile, BISTP KUA NON?</span></p><p></p>
   - name: MICS7HH.EU1
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-family: &quot;Courier New&quot;; font-size: 26px;">EU1.&nbsp;</span><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">O que usa este agregado para cozinhar </span><u style="font-family: &quot;Times New Roman&quot;, serif; font-size: 12pt;"><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">na maior parte do tempo</span></u><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">, incluindo cozinhar alimentos, fazer chá ou café, ferver água para beber?</span></p>
+            <p><span class="Qnum">EU1.&nbsp;</span><span class="Qtxt">Que tipo de fogão o seu agregado familiar utiliza normalmente para cozinhar, incluindo para cozer alimentos, preparar chá ou café, ferver água para beber?</span></p>
         helpText:
           ENG: |
             
@@ -733,7 +733,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-family: &quot;Times New Roman&quot;; font-size: 26px;">EU4.&nbsp;</span><span style="font-family: &quot;Times New Roman&quot;; text-indent: -0.1in; font-size: 26px;">Que tipo de combustível ou fonte de energia é usado neste fogão?</span></p>
+            <p><span class="Qnum">EU4.&nbsp;</span><span class="Qtxt">Que tipo de combustível ou fonte de energia é utilizado neste fogão?</span></p>
             
             <p class="1IntvwqstChar1Char" style="margin-left:.1in;mso-add-space:auto;
             text-indent:-.1in;line-height:115%"><span style="color: rgb(0, 0, 255); font-style: italic;">Se for mais de um, registe a principal fonte de energia deste fogão.</span><br></p>
@@ -784,7 +784,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">TN2. </span><span class="Qtxt">Quantas redes mosquiteiras tem o seu agregado?</span></p>
+            <p><span class="Qnum">TN2. </span><span class="Qtxt">Quantas redes mosquiteiras existem em sua casa?</span></p>
         helpText:
           ENG: |
             
@@ -971,12 +971,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum" style="font-size: 24px;">ST4.&nbsp;</span><span class="Qtxt"><span lang="EN-GB" style="font-size: 24px; line-height: 36px;">A quem, no seu agregado, se destina a assistência</span><span style="font-size: 24px;">?<br></span><span style="color: rgb(0, 0, 255); font-style: italic;">Investigue:&nbsp;</span><span style="font-size: 24px;">Mais alguém?</span><span style="font-size: 24px;"><br></span></span><p></p>
+            <p><span class="Qnum">ST4.&nbsp;</span><span class="Qtxt">A quem se destina a ajuda no vosso agregado familiar?</span></p>
   - name: MICS7HH.ST5
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum" style="font-size: 24px;">ST5.&nbsp;</span><span class="Qtxt"><span lang="EN-GB" style="font-size: 24px; line-height: 36px;">Quem, no seu agregado, está autorizado a receber ou levantar a assistência</span><span style="font-size: 24px;">?<br></span><span style="color: rgb(0, 0, 255); font-style: italic;">Investigue:&nbsp;</span><span style="font-size: 24px;">Mais alguém?</span></span><p></p>
+            <p><span class="Qnum">ST5.&nbsp;</span><span class="Qtxt">Quem, no seio do seu agregado familiar, está autorizado a receber ou a recolher a ajuda prestada? Insistir: Mais alguém?</span></p>
   - name: MICS7HH.ST6U
     conditions:
       - logic: curocc() = 1
@@ -1264,7 +1264,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS1.&nbsp;</span><span class="Qtxt">Qual é a <u>principal</u> fonte de água para beber usada pelos membros do seu agregado?</span></p><p><span class="Itxt">Se não for claro, investigue para identificar o local onde os membros deste agregado vão buscar água para beber com mais frequência (ponto de recolha).</span></p>
+            <p><span class="Qnum">WS1.&nbsp;</span><span class="Qtxt">Qual é a principal fonte de água utilizada para beber pelos membros do seu agregado familiar?</span></p><p><span class="Itxt">Se não for claro, investigue para identificar o local onde os membros deste agregado vão buscar água para beber com mais frequência (ponto de recolha).</span></p>
         helpText:
           ENG: |
             
@@ -1272,7 +1272,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS2. </span><span class="Qtxt">Qual é a <u>principal</u> fonte de água usada pelos membros do seu agregado para outros fins, como cozinhar e lavar as mãos?</span></p>
+            <p><span class="Qnum">WS2. </span><span class="Qtxt">Qual é a principal fonte de água utilizada pelos membros deste agregado familiar para outros fins, como cozinhar ou lavar as mãos?</span></p>
             <p><span class="Itxt">Se não for claro, investigue para identificar o local onde os membros deste agregado vão buscar água para outros fins com mais frequência.</span></p>
         helpText:
           ENG: |
@@ -1281,7 +1281,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS3. </span><span class="Qtxt">Onde se localiza essa fonte de água?</span></p>
+            <p><span class="Qnum">WS3. </span><span class="Qtxt">Onde fica localizada esta fonte?</span></p>
         helpText:
           ENG: |
             
@@ -1289,7 +1289,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS4. </span><span class="Qtxt">Quanto tempo demoram os membros do seu agregado a ir lá, buscar água e voltar?</span></p>
+            <p><span class="Qnum">WS4. </span><span class="Qtxt">Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?</span></p>
             <p><span class="Itxt">Registe o tempo em minutos.</span></p>
             <p><span class="Itxt">Use '000' para 'Os membros não vão buscar'</span></p>
             <p><span class="Itxt">e '998' para 'NS'</span></p>
@@ -1319,7 +1319,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS7. </span><span class="Qtxt">No último mês, houve algum momento em que o seu agregado não teve quantidade suficiente de água para beber?</span></p>
+            <p><span class="Qnum">WS7. </span><span class="Qtxt">Durante o último mês, houve algum momento em que seu agregado não teve água para beber suficiente?</span></p>
         helpText:
           ENG: |
             
@@ -1327,12 +1327,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS7A. </span><span class="Qtxt">Nos últimos 12 meses, houve algum momento em que o seu agregado não teve água suficiente para beber?</span></p>
+            <p><span class="Qnum">WS7A. </span><span class="Qtxt">Nos últimos 12 meses, sua família já ficou sem água potável suficiente?</span></p>
   - name: MICS7HH.WS8
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS8. </span><span class="Qtxt">Da última vez que isso aconteceu, qual foi a principal razão pela qual o seu agregado não conseguiu ter acesso a água para beber em quantidade suficiente?</span></p>
+            <p><span class="Qnum">WS8. </span><span class="Qtxt">Qual foi a razão principal, por não ter conseguido água suficiente quando precisava</span></p>
         helpText:
           ENG: |
             
@@ -1340,7 +1340,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS9. </span><span class="Qtxt">O(A) senhor(a) ou algum outro membro deste agregado faz alguma coisa à água para a tornar mais segura para beber?</span></p>
+            <p><span class="Qnum">WS9. </span><span class="Qtxt">O/a senhor/a ou algum outro membro deste agregado, faz alguma coisa com a água para torná-la mais saudável para beber?</span></p>
         helpText:
           ENG: |
             
@@ -1348,7 +1348,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS10. </span><span class="Qtxt">O que faz habitualmente para tornar a água mais segura para beber?</span></p>
+            <p><span class="Qnum">WS10. </span><span class="Qtxt">O que costuma fazer à água para a tornar mais saudável para beber?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Mais alguma coisa?</span></p>
             <p><span class="Itxt">Registe todos os métodos mencionados.</span></p>
         helpText:
@@ -1384,12 +1384,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><b><span lang="EN-GB" style="font-size: 18pt; line-height: 150%; font-family: &quot;Courier New&quot;;">WS10E</span></b><span lang="EN-GB" style="font-size: 18pt; line-height: 150%; font-family: &quot;Courier New&quot;;">. Quanto tempo demoram os membros do seu agregado a ir lá, buscar água e voltar?</span></p><p><span class="Itxt" style="font-family: &quot;Courier New&quot;;">Use '000' para 'Os membros não vão buscar'</span></p><p><span class="Itxt" style="font-family: &quot;Courier New&quot;;">e '998' para 'NS'</span></p><p><span lang="EN-GB" style="font-size: 18pt; line-height: 150%; font-family: &quot;Times New Roman&quot;;"><br></span></p><p></p><p></p>
+            <p><span class="Qnum">WS10E. </span><span class="Qtxt">Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?</span></p><p><span class="Itxt" style="font-family: &quot;Courier New&quot;;">Use '000' para 'Os membros não vão buscar'</span></p><p><span class="Itxt" style="font-family: &quot;Courier New&quot;;">e '998' para 'NS'</span></p><p><span lang="EN-GB" style="font-size: 18pt; line-height: 150%; font-family: &quot;Times New Roman&quot;;"><br></span></p><p></p><p></p>
   - name: MICS7HH.WS11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS11.&nbsp;</span><span class="Qtxt">Que tipo de instalação sanitária usam habitualmente os membros do seu agregado?</span></p><p><span class="Itxt">Se 'Autoclismo' ou 'Descarga manual', investigue:&nbsp;</span><span class="Qtxt">Para onde é feita a descarga?</span></p><p><span class="Itxt">Se não for possível determinar, peça autorização para observar a instalação.</span></p>
+            <p><span class="Qnum">WS11.&nbsp;</span><span class="Qtxt">Que tipo de instalação sanitaria os membros deste agregado familiar utilizam habitualmente?</span></p><p><span class="Itxt">Se 'Autoclismo' ou 'Descarga manual', investigue:&nbsp;</span><span class="Qtxt">Para onde é feita a descarga?</span></p><p><span class="Itxt">Se não for possível determinar, peça autorização para observar a instalação.</span></p>
         helpText:
           ENG: |
             
@@ -1451,7 +1451,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS13. </span><span class="Qtxt">Da última vez que foi esvaziada, para onde foi despejado o conteúdo?</span></p>
+            <p><span class="Qnum">WS13. </span><span class="Qtxt">A última vez que a instalação sanitária foi esvaziada, para onde foi o conteúdo?</span></p>
         helpText:
           ENG: |
             
@@ -1467,7 +1467,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS15.&nbsp;</span><span class="Qtxt">Partilha esta instalação com outras pessoas que não são membros do seu agregado?</span><br></p>
+            <p><span class="Qnum">WS15.&nbsp;</span><span class="Qtxt">Partilha estas instalações sanitárias com pessoas que não fazem parte do seu agregado familiar?</span></p>
         helpText:
           ENG: |
             
@@ -1475,7 +1475,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS16. </span><span class="Qtxt">Partilha esta instalação apenas com membros de outros agregados que conhece, ou a instalação está aberta ao uso do público em geral?</span></p>
+            <p><span class="Qnum">WS16. </span><span class="Qtxt">Partilha esta instalação sanitária com pessoas que são membros de outros agregados familiares que conhece ou trata-se de instalações sanitárias públicas abertas a todos?</span></p>
         helpText:
           ENG: |
             
@@ -1483,7 +1483,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">WS17. </span><span class="Qtxt">Quantos agregados no total usam esta instalação sanitária, incluindo o seu?</span></p>
+            <p><span class="Qnum">WS17. </span><span class="Qtxt">Quantos agregados familiares no total, incluindo o seu, partilham estas instalações sanitárias?</span></p>
         helpText:
           ENG: |
             
@@ -1491,7 +1491,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HW1. </span><span class="Qtxt">Gostaríamos de saber onde os membros deste agregado lavam as mãos.</span></p>
+            <p><span class="Qnum">HW1. </span><span class="Qtxt">Gostaríamos de saber onde os membros deste agregado familiar lavam as mãos. Poderia mostrar-me por favor onde os membros da sua família habitualmente lavam as mãos?</span></p>
             <p><span class="Qtxt">Pode mostrar-me onde os membros do seu agregado lavam as mãos <u>com mais frequência</u>?</span></p><p><span class="Qtxt"><span style="color: rgb(0, 0, 255); font-style: italic;">Se o inquirido indicar que não há um local fixo para lavar as mãos, investigue:&nbsp;</span>O que usam os membros do seu agregado <u>com mais frequência</u> para lavar as mãos?<br></span></p>
             <p><span class="Itxt">Registe o resultado e a observação.</span></p>
         helpText:
@@ -1510,7 +1510,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HW3.&nbsp;</span><span class="Itxt">Observe a presença de sabão, detergente, <font color="#ff0000">ou cinza/lama/areia</font> no local de lavagem das mãos.</span></p><p><span class="Itxt">Registe tudo o que se aplica.</span></p>
+            <p><span class="Inum">HW3.&nbsp;</span><span class="Itxt">Verificar se há sabão, detergente ou cinzas//areia no local onde se lavam as mãos.</span></p>
         helpText:
           ENG: |
             
@@ -1518,7 +1518,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum" style="font-size: 24px;">HW4A. </span><span class="Qtxt"><span lang="EN-GB" style="font-size: 24px; line-height: 36px;">Tem banheira ou chuveiro na sua habitação, quintal ou terreno</span><span style="font-size: 24px;">?</span></span><p></p>
+            <p><span class="Qnum">HW4A. </span><span class="Qtxt">Existe banheira ou um chuveiro no seu alojamento, no seu quintal ou no seu terreno?</span></p>
   - name: MICS7HH.HW5A
     conditions:
       - questionText:
@@ -1539,7 +1539,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HH15. </span><span class="Itxt">Língua da Entrevista.</span></p>
+            <p><span class="Inum">HH15. </span><span class="Itxt">Língua do inquérito.</span></p>
         helpText:
           ENG: |
             
@@ -1547,7 +1547,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HH16. </span><span class="Itxt">Língua materna do Inquirido.</span></p>
+            <p><span class="Inum">HH16. </span><span class="Itxt">Língua materna do(a) inquirido(a).</span></p>
         helpText:
           ENG: |
             
@@ -1555,7 +1555,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HH17. </span><span class="Itxt">Foi usado um tradutor em alguma parte deste questionário?</span></p>
+            <p><span class="Inum">HH17. </span><span class="Itxt">Precisou de um tradutor para alguma parte deste questionário?</span></p>
         helpText:
           ENG: |
             
@@ -1583,7 +1583,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HH44. </span><span class="Qtxt">No âmbito do inquérito, estamos também a avaliar a qualidade da água para beber. Gostaríamos de fazer um teste simples à sua água para beber. Um colega virá recolher as amostras de água. Podemos fazer esse teste?</span></p>
+            <p><span class="Qnum">HH44. </span><span class="Qtxt">Como parte deste inquerito, também estamos examinando a qualidade da sua água potável. Gostaríamos de realizar um teste simples em sua água potável. Um colega virá mais tarde para recolher amostras de água. Podemos realizar este teste?</span></p>
             <p><span class="Itxt">Se o inquirido pedir para conhecer os resultados, explique que os resultados não serão partilhados com cada agregado, mas serão disponibilizados às autoridades locais.</span></p>
         helpText:
           ENG: |
@@ -1615,7 +1615,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">HH44G.&nbsp;</span><span class="Itxt">Peça e registe o número de telefone.</span></p><p><br></p><p></p>
+            <p><span class="Inum">HH44G.&nbsp;</span><span class="Itxt">Peça e anote o número de telefone.</span></p>
   - name: MICS7HH.HH44H
     conditions:
       - questionText:
@@ -1625,7 +1625,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">HH44I.&nbsp;</span>Lembre-se: pode partilhar o número do seu agregado, mas, por favor, não partilhe números de telefone pessoais que pertençam a outros membros do seu agregado ou a pessoas de fora do seu agregado. Tem outro número de telefone, pessoal ou partilhado, através do qual possa ser contactado(a)?</p><div><br></div><p></p>
+            <p><span class="Qnum">HH44I.&nbsp;</span><span class="Qtxt">Lembre-se de que pode partilhar o número de telefone da sua residência, mas não deve fornecer números de telefone pessoais pertencentes a outros membros da sua residência ou a pessoas externas à sua residência. Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?</span></p><div><br></div><p></p>
   - name: MICS7HH.HH46
     conditions:
       - questionText:

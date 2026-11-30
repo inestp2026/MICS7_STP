@@ -20,7 +20,7 @@ Name=FS
 [IdItems]
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Número AE Selecionada|Cluster number
 Name=FS1
 Start=1
 Len=5
@@ -44,7 +44,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número de linha da criança|Child's line number
+Label=Nome e número da linha da criança: NOME|Child's line number
 Name=FS3
 Start=14
 Len=2
@@ -52,7 +52,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de linha da criança
+Label=Nome e número da linha da criança: NOME
 Name=FS3_VST
 Value=1:50
 
@@ -77,7 +77,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da mãe / pessoa responsável|Mother / Caregiver's line number
+Label=Nome e número de linha da mãe/encarregado/a: NOME|Mother / Caregiver's line number
 Name=FS4
 Start=56
 Len=2
@@ -85,12 +85,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de linha da mãe / pessoa responsável
+Label=Nome e número de linha da mãe/encarregado/a: NOME
 Name=FS4_VST
 Value=1:50 90
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número de inquiridor/a: NOME|Interviewer number
 Name=FS5
 Start=58
 Len=3
@@ -98,7 +98,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do supervisor|Supervisor number
+Label=Nome e número do/a chefe de equipa: NOME|Supervisor number
 Name=FS6
 Start=61
 Len=3
@@ -106,7 +106,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Data da entrevista|Date of Interview
+Label=Dia /Mês/ Ano do inquérito|Date of Interview
 Name=FS7
 Start=64
 Len=8
@@ -166,11 +166,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Respondente de outro questionário
 Name=FS9_VST
-Value=1;SIM, JÁ ENTREVISTADO|YES, INTERVIEWED ALREADY
+Value=1;SIM, JÁ FOI ENTREVISTADO|YES, INTERVIEWED ALREADY
 Value=2;NÃO, PRIMEIRA ENTREVISTA|NO, FIRST INTERVIEW
 
 [Item]
-Label=Consentimento|Consent
+Label=Mais uma vez, todas as informações que obteremos permanecerão estritamente confidenciais e anônimas. Caso não queira responder uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?|Consent
 Name=FS10
 Start=73
 Len=1
@@ -178,7 +178,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento
+Label=Mais uma vez, todas as informações que obteremos permanecerão estritamente confidenciais e anônimas. Caso não queira responder uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?
 Name=FS10_VST
 Value=1;SIM|YES
 Value=2;NÃO / NÃO PERGUNTADO|NO / NOT ASKED
@@ -285,9 +285,9 @@ ZeroFill=Yes
 [ValueSet]
 Label=Língua do questionário
 Name=FS12_VST
-Value=1;INGLÊS|ENGLISH
-Value=2;LÍNGUA 2|LANGUAGE 2
-Value=3;LÍNGUA 3|LANGUAGE 3
+Value=1;PORTUGUÊS|ENGLISH
+Value=2;CRIOLO FORRO|LANGUAGE 2
+Value=3;ANGOLAR|LANGUAGE 3
 
 [Item]
 Label=Língua da entrevista|Language of the interview
@@ -300,13 +300,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Língua da entrevista
 Name=FS13_VST
-Value=1;INGLÊS|ENGLISH
-Value=2;LÍNGUA 2|LANGUAGE 2
-Value=3;LÍNGUA 3|LANGUAGE 3
+Value=1;PORTUGUÊS|ENGLISH
+Value=2;CRIOLO FORRO|LANGUAGE 2
+Value=3;ANGOLAR|LANGUAGE 3
 Value=6;OUTRA LÍNGUA|OTHER LANGUAGE
 
 [Item]
-Label=Língua materna do respondente|Native language of the respondent
+Label=Língua materna do(a) respondente.|Native language of the respondent
 Name=FS14
 Start=86
 Len=1
@@ -314,15 +314,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua materna do respondente
+Label=Língua materna do(a) respondente.
 Name=FS14_VST
-Value=1;INGLÊS|ENGLISH
-Value=2;LÍNGUA 2|LANGUAGE 2
-Value=3;LÍNGUA 3|LANGUAGE 3
+Value=1;PORTUGUÊS|ENGLISH
+Value=2;CRIOLO FORRO|LANGUAGE 2
+Value=3;ANGOLAR|LANGUAGE 3
 Value=6;OUTRA LÍNGUA|OTHER LANGUAGE
 
 [Item]
-Label=Foi utilizado um tradutor|Translator used
+Label=Foi utilizado um tradutor em alguma parte deste questionário?|Translator used
 Name=FS15
 Start=87
 Len=1
@@ -330,14 +330,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Foi utilizado um tradutor
+Label=Foi utilizado um tradutor em alguma parte deste questionário?
 Name=FS15_VST
 Value=1;SIM, QUESTIONÁRIO COMPLETO|YES, ENTIRE QUESTIONNAIRE
-Value=2;SIM, PARTE DO QUESTIONÁRIO|YES, PART OF QUESTIONNAIRE
+Value=2;SIM, CERTAS PARTES DO QUESTIONÁRIO|YES, PART OF QUESTIONNAIRE
 Value=3;NÃO, NÃO UTILIZADO|NO, NOT USED
 
 [Item]
-Label=Foi entrevistado para algum questionário individual|Has been interviewed for any individual questionnaires
+Label=Este inquirido já foi questionado através de um questionário individual?|Has been interviewed for any individual questionnaires
 Name=FS15C
 Start=88
 Len=1
@@ -345,13 +345,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Foi entrevistado para algum questionário individual
+Label=Este inquirido já foi questionado através de um questionário individual?
 Name=FS15C_VS1
-Value=1;SIM, JÁ ENTREVISTADO|YES, ALREADY INTERVIEWED
-Value=2;NÃO, AINDA NÃO ENTREVISTADO|NO, NOT ALREADY INTERVIEWED
+Value=1;SIM, JÁ INTERROGADO|YES, ALREADY INTERVIEWED
+Value=2;NÃO, AINDA NÃO FOI INTERROGADO|NO, NOT ALREADY INTERVIEWED
 
 [Item]
-Label=Consentimento para inquérito telefónico|Consent for phone survey
+Label=A sua participação não terá qualquer custo. O seu número de telefone e todas as informações que nos fornecer durante estas entrevistas telefónicas não serão partilhadas com ninguém fora da nossa equipa. Deseja participar?|Consent for phone survey
 Name=FS15EF
 Start=89
 Len=1
@@ -359,13 +359,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento para inquérito telefónico
+Label=A sua participação não terá qualquer custo. O seu número de telefone e todas as informações que nos fornecer durante estas entrevistas telefónicas não serão partilhadas com ninguém fora da nossa equipa. Deseja participar?
 Name=FS15EF_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Possui número de telefone pessoal ou do agregado familiar|Have personal phone number or phone number for the household
+Label=Você me disse que não há telefone na sua casa. Só para confirmar, você tem um número de telefone pessoal ou há um número de telefone para a casa?|Have personal phone number or phone number for the household
 Name=FS15GH
 Start=90
 Len=1
@@ -373,13 +373,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Possui número de telefone pessoal ou do agregado familiar
+Label=Você me disse que não há telefone na sua casa. Só para confirmar, você tem um número de telefone pessoal ou há um número de telefone para a casa?
 Name=FS15GH_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Nota sobre a partilha do número de telefone do agregado familiar|Note on sharing phone number for the household
+Label=Pode fornecer o número de telefone da sua residência, mas não forneça nenhum número de telefone pessoal pertencente a outros membros da sua residência ou a pessoas externas à sua residência. Indique-me o número de telefone para o qual devo ligar.|Note on sharing phone number for the household
 Name=FS15I
 Start=91
 Len=1
@@ -387,7 +387,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nota sobre a partilha do número de telefone do agregado familiar
+Label=Pode fornecer o número de telefone da sua residência, mas não forneça nenhum número de telefone pessoal pertencente a outros membros da sua residência ou a pessoas externas à sua residência. Indique-me o número de telefone para o qual devo ligar.
 Name=FS15I_VS1
 Value=1;CONTINUAR|CONTINUE
 
@@ -432,13 +432,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Mãe/pai biológico da criança
 Name=CB0A_VS1
-Value=1;MÃE BIOLÓGICA|BIOLOGICAL MOTHER
-Value=2;PAI BIOLÓGICO|BIOLOGICAL FATHER
-Value=3;A CRIANÇA É A INQUIRIDA|CHILD IS RESPONDENT
+Value=1;MÃE BIOLÓGICA(HL20 = HL14)|BIOLOGICAL MOTHER
+Value=2;PAI BIOLÓGICO (HL20 = HL18)|BIOLOGICAL FATHER
+Value=3;O RESPONDENTE É A CRIANÇA (HL20 = 90)|CHILD IS RESPONDENT
 Value=6;OUTRO|OTHER
 
 [Item]
-Label=Relação de parentesco da pessoa responsável com a criança|Relationship of caregiver to child
+Label=Qual é a sua relação de parentesco com (nome)?|Relationship of caregiver to child
 Name=CB0B
 Start=17
 Len=2
@@ -446,18 +446,18 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Relação de parentesco da pessoa responsável com a criança
+Label=Qual é a sua relação de parentesco com (nome)?
 Name=CB0B_VS1
 Value=1;AVÔ / AVÓ|GRANDPARENT
 Value=2;TIA/TIO|AUNT/UNCLE
 Value=3;IRMÃO/IRMÃ|BROTHER/SISTER
-Value=6;OUTRO FAMILIAR DA CRIANÇA|OTHER RELATIVE OF CHILD
-Value=11;MADRASTA/PADRASTO|STEPMOTHER/FATHER
-Value=12;MEIA-IRMÃ/MEIO-IRMÃO|STEPSISTER/BROTHER
-Value=16;OUTRO FAMILIAR DO PADRASTO/MADRASTA|OTHER RELATIVE OF STEPPARENT
-Value=21;PAI/MÃE DE ACOLHIMENTO FORMAL / ADOTIVO(A)|FORMAL FOSTER/ADOPTED PARENT
+Value=6;OUTRO PARENTE DA CRIANÇA|OTHER RELATIVE OF CHILD
+Value=11;SOGRA / SOGRO|STEPMOTHER/FATHER
+Value=12;CUNHADA / CUNHADO|STEPSISTER/BROTHER
+Value=16;OUTRO MEMBRO DA FAMÍLIA DO PADRASTO|OTHER RELATIVE OF STEPPARENT
+Value=21;PAIS DE ACOLHIMENTO / ADOTADO OFICIALMENTE|FORMAL FOSTER/ADOPTED PARENT
 Value=31;AMIGO|FRIEND
-Value=96;OUTRO|OTHER
+Value=96;OUTROS|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -481,7 +481,7 @@ ZeroFill=Yes
 Label=Dia de nascimento da criança
 Name=CB2D_VS1
 Value=1:31
-Value=98;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NS O DIA|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -508,6 +508,7 @@ Value=9;SETEMBRO|SEPTEMBER
 Value=10;OUTUBRO|OCTOBER
 Value=11;NOVEMBRO|NOVEMBER
 Value=12;DEZEMBRO|DECEMBER
+Value=98;DATA DE NASCIMENTO: NS O DIA
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -522,6 +523,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Ano de nascimento da criança
 Name=CB2Y_VST
+Value=98;DATA DE NASCIMENTO: NS O DIA
 Value=2007;2007
 Value=2008;2008
 Value=2009;2009
@@ -539,7 +541,7 @@ Value=2020;2020
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade da criança|Age of child
+Label=Quantos anos tem o/a (nome)?|Age of child
 Name=CB3
 Start=27
 Len=2
@@ -547,7 +549,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade da criança
+Label=Quantos anos tem o/a (nome)?
 Name=CB3_VST
 Value=5;5 anos|5 years old
 Value=6;6 anos|6 years old
@@ -564,7 +566,7 @@ Value=16;16 anos|16 years old
 Value=17;17 anos|17 years old
 
 [Item]
-Label=Alguma vez frequentou um programa de educação pré-escolar|Ever attended early childhood education programme
+Label=O(a) (nome) já participou de algum instituição pré-escolar?|Ever attended early childhood education programme
 Name=CB5
 Start=29
 Len=1
@@ -572,7 +574,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez frequentou um programa de educação pré-escolar
+Label=O(a) (nome) já participou de algum instituição pré-escolar?
 Name=CB5_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -587,7 +589,7 @@ Required=No
 RecordLen=44
 
 [Item]
-Label=Trabalhou ou ajudou numa horta na última semana|Worked or helped on garden in past week
+Label=O/A (nome) trabalhou no lote/quintal/gleba/jardim do agregado ou cuidou dos animais? Por exemplo, cultivou ou colheu produtos agrícolas, alimentou animais, levou-os a pastar ou ordenhou-os?|Worked or helped on garden in past week
 Name=CL1A
 Start=16
 Len=1
@@ -595,14 +597,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Trabalhou ou ajudou numa horta na última semana
+Label=O/A (nome) trabalhou no lote/quintal/gleba/jardim do agregado ou cuidou dos animais? Por exemplo, cultivou ou colheu produtos agrícolas, alimentou animais, levou-os a pastar ou ordenhou-os?
 Name=CL1A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ajudou num negócio familiar na última semana|Helped in family business in past week
+Label=(Nome) ajudou nos negócios do agregado ou de outros parentes, com ou sem pagamento, ou trabalhou no seu próprio negócio?|Helped in family business in past week
 Name=CL1B
 Start=17
 Len=1
@@ -610,14 +612,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ajudou num negócio familiar na última semana
+Label=(Nome) ajudou nos negócios do agregado ou de outros parentes, com ou sem pagamento, ou trabalhou no seu próprio negócio?
 Name=CL1B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Produziu ou vendeu artigos na última semana|Produced or sold articles in past week
+Label=(Nome) produziu ou vendeu produtos, artesanatos, roupas, comida ou produtos agrícolas?|Produced or sold articles in past week
 Name=CL1C
 Start=18
 Len=1
@@ -625,14 +627,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Produziu ou vendeu artigos na última semana
+Label=(Nome) produziu ou vendeu produtos, artesanatos, roupas, comida ou produtos agrícolas?
 Name=CL1C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Realizou outra atividade para obter rendimento na última semana|Engaged in any other activity for income in past week
+Label=Desde (último dia da semana), (nome) exerceu qualquer outra atividade em troca de pagamento em dinheiro ou em espécie, mesmo que fosse por apenas uma hora?|Engaged in any other activity for income in past week
 Name=CL1X
 Start=19
 Len=1
@@ -640,14 +642,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Realizou outra atividade para obter rendimento na última semana
+Label=Desde (último dia da semana), (nome) exerceu qualquer outra atividade em troca de pagamento em dinheiro ou em espécie, mesmo que fosse por apenas uma hora?
 Name=CL1X_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Horas trabalhadas na última semana|Hours worked in past week
+Label=Desde (último dia da semana), aproximadamente quantas horas no total (nome) trabalhou nessa(s) atividade(s)?|Hours worked in past week
 Name=CL3
 Start=20
 Len=2
@@ -655,13 +657,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Horas trabalhadas na última semana
+Label=Desde (último dia da semana), aproximadamente quantas horas no total (nome) trabalhou nessa(s) atividade(s)?
 Name=CL3_VST
 Value=0:80
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As atividades exigiram transportar cargas pesadas|Activities required carrying heavy loads
+Label=Essa(s) atividade(s) exige(m) o transporte de cargas pesadas?|Activities required carrying heavy loads
 Name=CL4
 Start=22
 Len=1
@@ -669,14 +671,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As atividades exigiram transportar cargas pesadas
+Label=Essa(s) atividade(s) exige(m) o transporte de cargas pesadas?
 Name=CL4_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As atividades exigiram trabalhar com ferramentas perigosas ou maquinaria pesada|Activities required working with dangerous tools or heavy machinery
+Label=Essa(s) atividade(s) requer(em) o manuseio de ferramentas perigosas, como facas e outras ferramentas semelhantes, ou a operação de máquinas pesadas?|Activities required working with dangerous tools or heavy machinery
 Name=CL5
 Start=23
 Len=1
@@ -684,14 +686,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As atividades exigiram trabalhar com ferramentas perigosas ou maquinaria pesada
+Label=Essa(s) atividade(s) requer(em) o manuseio de ferramentas perigosas, como facas e outras ferramentas semelhantes, ou a operação de máquinas pesadas?
 Name=CL5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: exposição a poeiras, fumos ou gases|Description of work:  exposed to dust, fumes, or gas
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto a poeira/fumaça ou gases?|Description of work:  exposed to dust, fumes, or gas
 Name=CL6A
 Start=24
 Len=1
@@ -699,14 +701,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: exposição a poeiras, fumos ou gases
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto a poeira/fumaça ou gases?
 Name=CL6A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: exposição a temperaturas extremas ou humidade|Description of work:  exposed to extreme temperatures or humidity
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto a frio, calor ou humidade extremos?|Description of work:  exposed to extreme temperatures or humidity
 Name=CL6B
 Start=25
 Len=1
@@ -714,14 +716,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: exposição a temperaturas extremas ou humidade
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto a frio, calor ou humidade extremos?
 Name=CL6B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: exposição a ruído intenso ou vibrações|Description of work:  exposed to loud noise or vibration
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto(a) a ruídos altos ou vibrações?|Description of work:  exposed to loud noise or vibration
 Name=CL6C
 Start=26
 Len=1
@@ -729,14 +731,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: exposição a ruído intenso ou vibrações
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto(a) a ruídos altos ou vibrações?
 Name=CL6C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: necessidade de trabalhar em altura|Description of work:  required to work at heights
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela tem que trabalhar em altura?|Description of work:  required to work at heights
 Name=CL6D
 Start=27
 Len=1
@@ -744,14 +746,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: necessidade de trabalhar em altura
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela tem que trabalhar em altura?
 Name=CL6D_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: necessidade de trabalhar com produtos químicos|Description of work:  required to work with chemicals
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto(a) a produtos químicos, como pesticidas, colas ou similares, ou explosivos em seu trabalho?|Description of work:  required to work with chemicals
 Name=CL6E
 Start=28
 Len=1
@@ -759,14 +761,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: necessidade de trabalhar com produtos químicos
+Label=Como descreveria o ambiente de trabalho de (nome)?: Ele/ela está exposto(a) a produtos químicos, como pesticidas, colas ou similares, ou explosivos em seu trabalho?
 Name=CL6E_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Descrição do trabalho: exposição a outros fatores prejudiciais à saúde ou segurança|Description of work:  exposed to other bad for health/safety
+Label=Como descreveria o ambiente de trabalho de (nome)?: O/A (nome) está exposto a outras coisas ou sujeito a processos ou condições prejudiciais à sua saúde ou segurança?|Description of work:  exposed to other bad for health/safety
 Name=CL6X
 Start=29
 Len=1
@@ -774,14 +776,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Descrição do trabalho: exposição a outros fatores prejudiciais à saúde ou segurança
+Label=Como descreveria o ambiente de trabalho de (nome)?: O/A (nome) está exposto a outras coisas ou sujeito a processos ou condições prejudiciais à sua saúde ou segurança?
 Name=CL6X_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Foi buscar água na última semana|Fetched water in past week
+Label=Desde (último dia da semana), o/a (nome) apanhou água para a casa?|Fetched water in past week
 Name=CL7
 Start=30
 Len=1
@@ -789,14 +791,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Foi buscar água na última semana
+Label=Desde (último dia da semana), o/a (nome) apanhou água para a casa?
 Name=CL7_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Horas despendidas a buscar água na última semana|Hours spent fetching water  in past week
+Label=No total, desde (último dia da semana), quantas horas o/a (nome) gastou para apanhar água para a casa?|Hours spent fetching water  in past week
 Name=CL8
 Start=31
 Len=2
@@ -804,13 +806,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Horas despendidas a buscar água na última semana
+Label=No total, desde (último dia da semana), quantas horas o/a (nome) gastou para apanhar água para a casa?
 Name=CL8_VST
 Value=0:80
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Recolheu lenha na última semana|Collected firewood  in past week
+Label=Desde (último dia da semana), o/a (nome) apanhou lenha para a casa?|Collected firewood  in past week
 Name=CL9
 Start=33
 Len=1
@@ -818,14 +820,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Recolheu lenha na última semana
+Label=Desde (último dia da semana), o/a (nome) apanhou lenha para a casa?
 Name=CL9_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Horas despendidas a recolher lenha na última semana|Hours spent collecting firewood  in past week
+Label=No total, desde (último dia da semana), quantas horas o/a (nome) apanhou lenha para a casa?|Hours spent collecting firewood  in past week
 Name=CL10
 Start=34
 Len=2
@@ -833,13 +835,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Horas despendidas a recolher lenha na última semana
+Label=No total, desde (último dia da semana), quantas horas o/a (nome) apanhou lenha para a casa?
 Name=CL10_VST
 Value=0:80
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: compras|Household chores in past week:  shopping
+Label=Fez compras para o agregado?|Household chores in past week:  shopping
 Name=CL11A
 Start=36
 Len=1
@@ -847,14 +849,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: compras
+Label=Fez compras para o agregado?
 Name=CL11A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: cozinhar|Household chores in past week:  cooking
+Label=Cozinhou?|Household chores in past week:  cooking
 Name=CL11B
 Start=37
 Len=1
@@ -862,14 +864,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: cozinhar
+Label=Cozinhou?
 Name=CL11B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: lavar a loiça ou limpar a casa|Household chores in past week:  washing dishes  or cleaning around the house
+Label=Lavou louça ou limpou a casa?|Household chores in past week:  washing dishes  or cleaning around the house
 Name=CL11C
 Start=38
 Len=1
@@ -877,14 +879,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: lavar a loiça ou limpar a casa
+Label=Lavou louça ou limpou a casa?
 Name=CL11C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: lavar roupa|Household chores in past week:  washing clothes
+Label=Lavou roupas?|Household chores in past week:  washing clothes
 Name=CL11D
 Start=39
 Len=1
@@ -892,14 +894,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: lavar roupa
+Label=Lavou roupas?
 Name=CL11D_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: cuidar de crianças|Household chores in past week:  caring for children
+Label=Cuidou de crianças?|Household chores in past week:  caring for children
 Name=CL11E
 Start=40
 Len=1
@@ -907,14 +909,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: cuidar de crianças
+Label=Cuidou de crianças?
 Name=CL11E_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: cuidar de idosos ou doentes|Household chores in past week:  caring for old or sick
+Label=Cuidou de idosos ou doentes?|Household chores in past week:  caring for old or sick
 Name=CL11F
 Start=41
 Len=1
@@ -922,14 +924,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: cuidar de idosos ou doentes
+Label=Cuidou de idosos ou doentes?
 Name=CL11F_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tarefas domésticas na última semana: outras tarefas domésticas|Household chores in past week:  other household tasks
+Label=Outras tarefas domésticas?|Household chores in past week:  other household tasks
 Name=CL11X
 Start=42
 Len=1
@@ -937,14 +939,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tarefas domésticas na última semana: outras tarefas domésticas
+Label=Outras tarefas domésticas?
 Name=CL11X_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de horas dedicadas na última semana|Number of hours engaged in past week
+Label=Desde (último dia da semana), aproximadamente quantas horas no total o/a (nome) trabalhou nesta(s) atividade(s)?|Number of hours engaged in past week
 Name=CL13
 Start=43
 Len=2
@@ -952,7 +954,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de horas dedicadas na última semana
+Label=Desde (último dia da semana), aproximadamente quantas horas no total o/a (nome) trabalhou nesta(s) atividade(s)?
 Name=CL13_VST
 Value=0:80
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -965,7 +967,7 @@ Required=No
 RecordLen=29
 
 [Item]
-Label=Retirou privilégios à criança|Took away privileges from child
+Label=Retirou privilégios, interditou qualquer coisa|Took away privileges from child
 Name=FCD2A
 Start=16
 Len=1
@@ -973,14 +975,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Retirou privilégios à criança
+Label=Retirou privilégios, interditou qualquer coisa
 Name=FCD2A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Explicou à criança por que motivo o comportamento estava errado|Explained to child why behaviour was wrong
+Label=Explicou para o/a (nome) porquê que o seu comportamento não é aceitável.|Explained to child why behaviour was wrong
 Name=FCD2B
 Start=17
 Len=1
@@ -988,14 +990,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Explicou à criança por que motivo o comportamento estava errado
+Label=Explicou para o/a (nome) porquê que o seu comportamento não é aceitável.
 Name=FCD2B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Abanou a criança|Shook child
+Label=Sacudiu-o/a|Shook child
 Name=FCD2C
 Start=18
 Len=1
@@ -1003,14 +1005,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Abanou a criança
+Label=Sacudiu-o/a
 Name=FCD2C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gritou com a criança|Shouted, yelled or screamed at child
+Label=Berrou ou gritou com ele/ela|Shouted, yelled or screamed at child
 Name=FCD2D
 Start=19
 Len=1
@@ -1018,14 +1020,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Gritou com a criança
+Label=Berrou ou gritou com ele/ela
 Name=FCD2D_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Deu à criança outra atividade para fazer|Gave child something else to do
+Label=Atribuiu-lhe outra tarefa para distrai-lo/a.|Gave child something else to do
 Name=FCD2E
 Start=20
 Len=1
@@ -1033,14 +1035,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Deu à criança outra atividade para fazer
+Label=Atribuiu-lhe outra tarefa para distrai-lo/a.
 Name=FCD2E_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Deu palmadas ou bateu nas nádegas da criança com a mão|Spanked, hit or slapped child on bottom with bare hand
+Label=Deu palmadas, bateu no rabo com as mãos|Spanked, hit or slapped child on bottom with bare hand
 Name=FCD2F
 Start=21
 Len=1
@@ -1048,14 +1050,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Deu palmadas ou bateu nas nádegas da criança com a mão
+Label=Deu palmadas, bateu no rabo com as mãos
 Name=FCD2F_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu nas nádegas ou noutra parte do corpo da criança com cinto, escova, pau, etc.|Hit child on the bottom or elsewhere with belt, brush, stick, etc.
+Label=Bateu-lhe no rabo ou em outra parte do corpo com um cinto, chicote, varapau, ou outro objeto duro.|Hit child on the bottom or elsewhere with belt, brush, stick, etc.
 Name=FCD2G
 Start=22
 Len=1
@@ -1063,14 +1065,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Bateu nas nádegas ou noutra parte do corpo da criança com cinto, escova, pau, etc.
+Label=Bateu-lhe no rabo ou em outra parte do corpo com um cinto, chicote, varapau, ou outro objeto duro.
 Name=FCD2G_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Chamou à criança burra, preguiçosa ou outro nome ofensivo|Called child dumb, lazy or another name
+Label=Chamou-lhe de palerma, preguiçoso ou de um outro nome parecido|Called child dumb, lazy or another name
 Name=FCD2H
 Start=23
 Len=1
@@ -1078,14 +1080,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Chamou à criança burra, preguiçosa ou outro nome ofensivo
+Label=Chamou-lhe de palerma, preguiçoso ou de um outro nome parecido
 Name=FCD2H_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu ou deu bofetadas na cara, cabeça ou orelhas da criança|Hit or slapped child on the face, head or ears
+Label=Bateu-lhe ou deu-lhe chapada no rosto, cabeça ou orelhas.|Hit or slapped child on the face, head or ears
 Name=FCD2I
 Start=24
 Len=1
@@ -1093,14 +1095,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Bateu ou deu bofetadas na cara, cabeça ou orelhas da criança
+Label=Bateu-lhe ou deu-lhe chapada no rosto, cabeça ou orelhas.
 Name=FCD2I_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu ou deu palmadas na mão, braço ou perna da criança|Hit or slapped child on the hand, arm or leg
+Label=Bateu-lhe nas mãos, braços ou pernas.|Hit or slapped child on the hand, arm or leg
 Name=FCD2J
 Start=25
 Len=1
@@ -1108,14 +1110,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Bateu ou deu palmadas na mão, braço ou perna da criança
+Label=Bateu-lhe nas mãos, braços ou pernas.
 Name=FCD2J_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Espancou a criança com toda a força|Beat child up as hard as one could
+Label=Bateu repetitivamente e tão forte quão possível.|Beat child up as hard as one could
 Name=FCD2K
 Start=26
 Len=1
@@ -1123,7 +1125,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Espancou a criança com toda a força
+Label=Bateu repetitivamente e tão forte quão possível.
 Name=FCD2K_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1158,7 +1160,7 @@ Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=É necessário castigar fisicamente a criança para a educar corretamente|Child needs to be physically punished to be brought up properly
+Label=Acredita que, para educar ou educar devidamente uma criança, é necessário que ela seja castigada fisicamente?|Child needs to be physically punished to be brought up properly
 Name=FCD5
 Start=29
 Len=1
@@ -1166,7 +1168,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=É necessário castigar fisicamente a criança para a educar corretamente
+Label=Acredita que, para educar ou educar devidamente uma criança, é necessário que ela seja castigada fisicamente?
 Name=FCD5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1181,7 +1183,7 @@ Required=No
 RecordLen=37
 
 [Item]
-Label=A criança usa óculos ou lentes de contacto|Child wear glasses or contact lenses
+Label=Gostaria de fazer algumas perguntas sobre as dificuldades que (nome) pode enfrentar.|Child wear glasses or contact lenses
 Name=FCF1
 Start=16
 Len=1
@@ -1189,14 +1191,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança usa óculos ou lentes de contacto
+Label=Gostaria de fazer algumas perguntas sobre as dificuldades que (nome) pode enfrentar.
 Name=FCF1_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança usa aparelho auditivo|Child uses hearing aid
+Label=O/A (nome) usa aparelho auditivo?|Child uses hearing aid
 Name=FCF2
 Start=17
 Len=1
@@ -1204,14 +1206,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança usa aparelho auditivo
+Label=O/A (nome) usa aparelho auditivo?
 Name=FCF2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança utiliza algum equipamento ou recebe ajuda para andar|Child uses any equipment or receive assistance for walking
+Label=O/A (nome) usa algum equipamento ou recebe assistêscia para andar?|Child uses any equipment or receive assistance for walking
 Name=FCF3
 Start=18
 Len=1
@@ -1219,14 +1221,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança utiliza algum equipamento ou recebe ajuda para andar
+Label=O/A (nome) usa algum equipamento ou recebe assistêscia para andar?
 Name=FCF3_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em ver|Child has difficulty seeing
+Label=Para cada pergunta deve dizer que o/a (nome) tem 1) nenhuma dificuldade, 2) algumas dificuldades, 3) muitas dificuldades ou 4) se ele / ela não pode fazer todas as atividades.|Child has difficulty seeing
 Name=FCF6
 Start=19
 Len=1
@@ -1234,7 +1236,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em ver
+Label=Para cada pergunta deve dizer que o/a (nome) tem 1) nenhuma dificuldade, 2) algumas dificuldades, 3) muitas dificuldades ou 4) se ele / ela não pode fazer todas as atividades.
 Name=FCF6_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
 Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
@@ -1260,7 +1262,7 @@ Value=4;NÃO CONSEGUE OUVIR DE TODO|CANNOT HEAR AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sem equipamento ou ajuda, a criança tem dificuldade em andar 100 jardas (cerca de 91 metros)|Without using equipment or assistance child has difficulty walking 100 yards
+Label=Sem equipamento nem assistência, (nome) tem dificuldade em andar 100 metros em terreno plano?|Without using equipment or assistance child has difficulty walking 100 yards
 Name=FCF10
 Start=21
 Len=1
@@ -1268,15 +1270,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sem equipamento ou ajuda, a criança tem dificuldade em andar 100 jardas (cerca de 91 metros)
+Label=Sem equipamento nem assistência, (nome) tem dificuldade em andar 100 metros em terreno plano?
 Name=FCF10_VST
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 100 M/JARDAS DE TODO|CANNOT WALK 100 M/Y AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 100 M|CANNOT WALK 100 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sem equipamento ou ajuda, a criança tem dificuldade em andar 500 jardas (cerca de 457 metros)|Without using equipment or assistance child has difficulty walking 500 yards
+Label=Sem equipamento nem assistência, (nome) tem dificuldade em andar 500 metros em terreno plano?|Without using equipment or assistance child has difficulty walking 500 yards
 Name=FCF11
 Start=22
 Len=1
@@ -1284,15 +1286,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sem equipamento ou ajuda, a criança tem dificuldade em andar 500 jardas (cerca de 457 metros)
+Label=Sem equipamento nem assistência, (nome) tem dificuldade em andar 500 metros em terreno plano?
 Name=FCF11_VST
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 500 M/JARDAS DE TODO|CANNOT WALK 500 M/Y AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 500 M|CANNOT WALK 500 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Com equipamento ou ajuda, a criança tem dificuldade em andar 100 jardas (cerca de 91 metros)|When using equipment or assistance child has difficulty walking 100 yards
+Label=Com equipamento ou assistência, (nome) tem dificuldade em andar 100 metros em terreno plano?|When using equipment or assistance child has difficulty walking 100 yards
 Name=FCF12
 Start=23
 Len=1
@@ -1300,16 +1302,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Com equipamento ou ajuda, a criança tem dificuldade em andar 100 jardas (cerca de 91 metros)
+Label=Com equipamento ou assistência, (nome) tem dificuldade em andar 100 metros em terreno plano?
 Name=FCF12_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 100 M/JARDAS DE TODO|CANNOT WALK 100 M/Y AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 100 M|CANNOT WALK 100 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Com equipamento ou ajuda, a criança tem dificuldade em andar 500 jardas (cerca de 457 metros)|When using equipment or assistance child has difficulty walking 500 yards
+Label=Com seu equipamento ou assistência o/a (nome) tem dificuldade em andar uma distância de 500 metros em terreno plano?|When using equipment or assistance child has difficulty walking 500 yards
 Name=FCF13
 Start=24
 Len=1
@@ -1317,16 +1319,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Com equipamento ou ajuda, a criança tem dificuldade em andar 500 jardas (cerca de 457 metros)
+Label=Com seu equipamento ou assistência o/a (nome) tem dificuldade em andar uma distância de 500 metros em terreno plano?
 Name=FCF13_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 500 M/JARDAS DE TODO|CANNOT WALK 500 M/Y AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 500 M|CANNOT WALK 500 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar 100 jardas (cerca de 91 metros)|Compared with children of the same age, child has difficulty walking 100 yards
+Label=Comparando com uma criança da mesma idade, o/a (nome) tem dificuldade em andar uma distância de 100 metros em terreno plano?|Compared with children of the same age, child has difficulty walking 100 yards
 Name=FCF14
 Start=25
 Len=1
@@ -1334,16 +1336,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar 100 jardas (cerca de 91 metros)
+Label=Comparando com uma criança da mesma idade, o/a (nome) tem dificuldade em andar uma distância de 100 metros em terreno plano?
 Name=FCF14_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 100 M/JARDAS DE TODO|CANNOT WALK 100 M/Y AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 100 M|CANNOT WALK 100 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar 500 jardas (cerca de 457 metros)|Compared with children of the same age, child has difficulty walking 500 yards
+Label=Comparando com uma criança da mesma idade, (nome) tem dificuldade em andar uma distância de 500 metros em terreno plano?|Compared with children of the same age, child has difficulty walking 500 yards
 Name=FCF15
 Start=26
 Len=1
@@ -1351,16 +1353,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar 500 jardas (cerca de 457 metros)
+Label=Comparando com uma criança da mesma idade, (nome) tem dificuldade em andar uma distância de 500 metros em terreno plano?
 Name=FCF15_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR 500 M/JARDAS DE TODO|CANNOT WALK 500 M/Y AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR 500 M|CANNOT WALK 500 M/Y AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em cuidar de si própria, por exemplo, alimentar-se ou vestir-se|Child has difficulty with self-care such as feeding or dressing
+Label=(Nome) tem dificuldade de cuidar de si mesmo como por exemplo alimentar ou vestir sozinho?|Child has difficulty with self-care such as feeding or dressing
 Name=FCF16
 Start=27
 Len=1
@@ -1368,16 +1370,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em cuidar de si própria, por exemplo, alimentar-se ou vestir-se
+Label=(Nome) tem dificuldade de cuidar de si mesmo como por exemplo alimentar ou vestir sozinho?
 Name=FCF16_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE CUIDAR DE SI DE TODO|CANNOT CARE FOR SELF AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE CUIDAR DE SI MESMO|CANNOT CARE FOR SELF AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em fazer-se compreender pelas pessoas do agregado familiar|Child has difficulty being understood by people inside of this household
+Label=Quando (nome) fala, ele/ela tem dificuldade em ser compreendido(a) pelas pessoas que vivem nessa casa?|Child has difficulty being understood by people inside of this household
 Name=FCF17
 Start=28
 Len=1
@@ -1385,16 +1387,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em fazer-se compreender pelas pessoas do agregado familiar
+Label=Quando (nome) fala, ele/ela tem dificuldade em ser compreendido(a) pelas pessoas que vivem nessa casa?
 Name=FCF17_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE SER COMPREENDIDO DE TODO|CANNOT BE UNDERSTOOD AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ENTENDER TUDO|CANNOT BE UNDERSTOOD AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em fazer-se compreender por pessoas fora do agregado familiar|Child has difficulty being understood by people outside of this household
+Label=Quando (nome) fala, ele/ela tem dificuldade em ser compreendido(a) pelas pessoas que vivem fora desta casa?|Child has difficulty being understood by people outside of this household
 Name=FCF18
 Start=29
 Len=1
@@ -1402,16 +1404,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em fazer-se compreender por pessoas fora do agregado familiar
+Label=Quando (nome) fala, ele/ela tem dificuldade em ser compreendido(a) pelas pessoas que vivem fora desta casa?
 Name=FCF18_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE SER COMPREENDIDO DE TODO|CANNOT BE UNDERSTOOD AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ENTENDER TUDO|CANNOT BE UNDERSTOOD AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em aprender|Compared with children of the same age, child has difficulty learning things
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em aprender coisas?|Compared with children of the same age, child has difficulty learning things
 Name=FCF19
 Start=30
 Len=1
@@ -1419,16 +1421,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em aprender
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em aprender coisas?
 Name=FCF19_VST
-Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE APRENDER COISAS DE TODO|CANNOT LEARN THINGS AT ALL
+Value=1;SEM DIFICULDADE|NO DIFFICULTY
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE APRENDER TUDO|CANNOT LEARN THINGS AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em recordar-se de coisas|Compared with children of the same age, child has difficulty remembering things
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em lembrar-se das coisas?|Compared with children of the same age, child has difficulty remembering things
 Name=FCF20
 Start=31
 Len=1
@@ -1436,16 +1438,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em recordar-se de coisas
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em lembrar-se das coisas?
 Name=FCF20_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE LEMBRAR-SE DE COISAS DE TODO|CANNOT REMEMBER THINGS AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE LEMBRAR TUDO|CANNOT REMEMBER THINGS AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em concentrar-se numa atividade de que gosta|Child has difficulty concentrating on an activity that he/she enjoys
+Label=(Nome) Tem dificuldade em se concentrar em uma atividade que ele gosta de fazer?|Child has difficulty concentrating on an activity that he/she enjoys
 Name=FCF21
 Start=32
 Len=1
@@ -1453,16 +1455,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em concentrar-se numa atividade de que gosta
+Label=(Nome) Tem dificuldade em se concentrar em uma atividade que ele gosta de fazer?
 Name=FCF21_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE CONCENTRAR-SE DE TODO|CANNOT CONCENTRATE AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE CONCENTRAR EM TUDO|CANNOT CONCENTRATE AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em aceitar alterações na sua rotina|Child has difficulty accepting changes in his/her routine
+Label=(Nome) tem dificuldade em aceitar mudanças na sua rotina?|Child has difficulty accepting changes in his/her routine
 Name=FCF22
 Start=33
 Len=1
@@ -1470,16 +1472,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em aceitar alterações na sua rotina
+Label=(Nome) tem dificuldade em aceitar mudanças na sua rotina?
 Name=FCF22_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ACEITAR MUDANÇAS DE TODO|CANNOT ACCEPT CHANGES AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO ACEITA TODAS AS MUDANÇAS|CANNOT ACCEPT CHANGES AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em controlar o seu comportamento|Compared with children of the same age, child have difficulty controlling his/her behaviour
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em controlar o seu comportamento?|Compared with children of the same age, child have difficulty controlling his/her behaviour
 Name=FCF23
 Start=34
 Len=1
@@ -1487,16 +1489,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em controlar o seu comportamento
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade em controlar o seu comportamento?
 Name=FCF23_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE CONTROLAR O COMPORTAMENTO DE TODO|CANNOT CONTROL BEHAVIOUR AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;COMPORTAMENTO|CANNOT CONTROL BEHAVIOUR AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em fazer amigos|Child has difficulty making friends
+Label=O (nome) tem dificuldade em fazer amigos?|Child has difficulty making friends
 Name=FCF24
 Start=35
 Len=1
@@ -1504,16 +1506,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança tem dificuldade em fazer amigos
+Label=O (nome) tem dificuldade em fazer amigos?
 Name=FCF24_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE FAZER AMIGOS DE TODO|CANNOT MAKE FRIENDS AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE FAZER AMIZADE|CANNOT MAKE FRIENDS AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Com que frequência a criança parece muito ansiosa, nervosa ou preocupada|How often child seems very anxious, nervous or worried
+Label=Vou lê-las após cada pergunta. Gostaria de saber com que frequência (nome) parece muito ansioso, nervoso ou preocupado. Diria: todos os dias, uma vez semanaspor semana, uma vez por mês, algumas vezes por ano ou nunca?|How often child seems very anxious, nervous or worried
 Name=FCF25
 Start=36
 Len=1
@@ -1521,17 +1523,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Com que frequência a criança parece muito ansiosa, nervosa ou preocupada
+Label=Vou lê-las após cada pergunta. Gostaria de saber com que frequência (nome) parece muito ansioso, nervoso ou preocupado. Diria: todos os dias, uma vez semanaspor semana, uma vez por mês, algumas vezes por ano ou nunca?
 Name=FCF25_VST
-Value=1;DIARIAMENTE|DAILY
-Value=2;SEMANALMENTE|WEEKLY
-Value=3;MENSALMENTE|MONTHLY
+Value=1;TODOS OS DIAS|DAILY
+Value=2;UMA VEZ POR SEMANA|WEEKLY
+Value=3;UMA VEZ POR MÊS|MONTHLY
 Value=4;ALGUMAS VEZES POR ANO|A FEW TIMES A YEAR
 Value=5;NUNCA|NEVER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Com que frequência a criança parece muito triste ou deprimida|How often child seems very sad or depressed
+Label=Também gostaria de saber se (nome) parece frequentemente muito triste ou deprimido(a). Diria: Isso acontece todos os dias, uma vez por semana, uma vez por mês, algumas vezes por ano ou nunca?|How often child seems very sad or depressed
 Name=FCF26
 Start=37
 Len=1
@@ -1539,11 +1541,11 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Com que frequência a criança parece muito triste ou deprimida
+Label=Também gostaria de saber se (nome) parece frequentemente muito triste ou deprimido(a). Diria: Isso acontece todos os dias, uma vez por semana, uma vez por mês, algumas vezes por ano ou nunca?
 Name=FCF26_VST
-Value=1;DIARIAMENTE|DAILY
-Value=2;SEMANALMENTE|WEEKLY
-Value=3;MENSALMENTE|MONTHLY
+Value=1;TODOS OS DIAS|DAILY
+Value=2;UMA VEZ POR SEMANA|WEEKLY
+Value=3;UMA VEZ POR MÊS|MONTHLY
 Value=4;ALGUMAS VEZES POR ANO|A FEW TIMES A YEAR
 Value=5;NUNCA|NEVER
 Value=9;SEM RESPOSTA|NO RESPONSE
@@ -1556,7 +1558,7 @@ Required=No
 RecordLen=27
 
 [Item]
-Label=Introdução|Introduction
+Label=Pode indicar tudo o que (nome) fez. Isso pode incluir tarefas de natureza ativa, como estudar ou comer, ou atividades passivas, como relaxar ou refletir.|Introduction
 Name=FTU3
 Start=16
 Len=1
@@ -1564,12 +1566,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução
+Label=Pode indicar tudo o que (nome) fez. Isso pode incluir tarefas de natureza ativa, como estudar ou comer, ou atividades passivas, como relaxar ou refletir.
 Name=FTU3_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Hora a que acordou ontem|Time woke up yesterday
+Label=A que horas (nome) acordou ontem?|Time woke up yesterday
 Name=FTU4
 Start=17
 Len=5
@@ -1590,7 +1592,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Hora a que acordou ontem - Horas
 Name=FTU4H_VS1
-Value=0:23 ''
+Value=0:23
 
 [Item]
 Label=Hora a que acordou ontem - Decimal|Time woke up yesterday - Decimal
@@ -1612,10 +1614,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Hora a que acordou ontem - Minutos
 Name=FTU4M_VS1
-Value=0:59 ''
+Value=0:59
 
 [Item]
-Label=Hora a que foi dormir ontem|Time went to sleep yesterday
+Label=A que horas (nome) foi dormir ontem à noite?|Time went to sleep yesterday
 Name=FTU5
 Start=22
 Len=5
@@ -1636,7 +1638,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Hora a que foi dormir ontem - Horas
 Name=FTU5H_VS1
-Value=0:23 ''
+Value=0:23
 
 [Item]
 Label=Hora a que foi dormir ontem - Decimal|Time went to sleep yesterday - Decimal
@@ -1658,10 +1660,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Hora a que foi dormir ontem - Minutos
 Name=FTU5M_VS1
-Value=0:59 ''
+Value=0:59
 
 [Item]
-Label=Fez alguma outra atividade além das mencionadas|Did anything else other than mentioned
+Label=Leia em voz alta a lista de atividades registadas e pergunte: O(a) (nome) fez mais alguma coisa que ainda não tenha mencionado?|Did anything else other than mentioned
 Name=FTU18
 Start=27
 Len=1
@@ -1669,7 +1671,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Fez alguma outra atividade além das mencionadas
+Label=Leia em voz alta a lista de atividades registadas e pergunte: O(a) (nome) fez mais alguma coisa que ainda não tenha mencionado?
 Name=FTU18_VS1
 Value=0;Mostrar a lista de atividades para as ler|Show list of activities to read them
 Value=1;SIM|YES
@@ -1684,7 +1686,7 @@ MaxRecords=100
 RecordLen=83
 
 [Item]
-Label=Ordem da atividade|Activity order
+Label=Ordem das atividades|Activity order
 Name=FTU6
 Start=16
 Len=3
@@ -1692,7 +1694,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Código da atividade|Activity code
+Label=O que fez (nome) (primeiro/depois)?|Activity code
 Name=FTU7
 Start=19
 Len=3
@@ -1700,7 +1702,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Código da atividade
+Label=O que fez (nome) (primeiro/depois)?
 Name=FTU7_VS1
 Value=10;DORMIR|SLEEPING
 Value=20;COMER E BEBER|EATING AND DRINKING
@@ -1731,7 +1733,7 @@ Len=30
 DataType=Alpha
 
 [Item]
-Label=Hora de início da atividade|Activity start time
+Label=A que horas é que esta atividade começou?|Activity start time
 Name=FTU8
 Start=52
 Len=5
@@ -1741,9 +1743,9 @@ DecimalChar=Yes
 ZeroFill=Yes
 
 [ValueSet]
-Label=Hora de início da atividade
+Label=A que horas é que esta atividade começou?
 Name=FTU8_VS1
-Value=0:'23.00' ''
+Value=0:'23.00'
 
 [Item]
 Label=Início da atividade - Horas|Activity start time - Hour
@@ -1757,7 +1759,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Início da atividade - Horas
 Name=FTU8H_VS1
-Value=0:23 ''
+Value=0:23
 
 [Item]
 Label=Início da atividade - Decimal|Activity start time - Decimal
@@ -1779,7 +1781,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Início da atividade - Minutos
 Name=FTU8M_VS1
-Value=0:59 ''
+Value=0:59
 
 [Item]
 Label=Duração e hora de fim|Duration and End Time
@@ -1796,7 +1798,7 @@ Value=1;DURAÇÃO|DURATION
 Value=2;HORA DE FIM|END TIME
 
 [Item]
-Label=Duração da atividade|Duration of activity
+Label=Durante quanto tempo (nome) praticou essa atividade?|Duration of activity
 Name=FTU9
 Start=58
 Len=5
@@ -1817,7 +1819,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Duração da atividade - Horas
 Name=FTU9H_VS1
-Value=0:23 ''
+Value=0:23
 
 [Item]
 Label=Duração da atividade - Decimal|Duration of activity - Decimal
@@ -1839,10 +1841,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Duração da atividade - Minutos
 Name=FTU9M_VS1
-Value=0:59 ''
+Value=0:59
 
 [Item]
-Label=Hora de fim da atividade|Activity end time
+Label=A que horas terminou essa atividade?|Activity end time
 Name=FTU10
 Start=63
 Len=5
@@ -1863,7 +1865,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Fim da atividade - Horas
 Name=FTU10H_VS1
-Value=0:23 ''
+Value=0:23
 
 [Item]
 Label=Fim da atividade - Decimal|Activity end time - Decimal
@@ -1885,10 +1887,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Fim da atividade - Minutos
 Name=FTU10M_VS1
-Value=0:59 ''
+Value=0:59
 
 [Item]
-Label=Brincou ou jogou online|Played online
+Label=O (nome) joga online/na Internet?|Played online
 Name=FTU12
 Start=68
 Len=1
@@ -1896,25 +1898,25 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Brincou ou jogou online
+Label=O (nome) joga online/na Internet?
 Name=FTU12_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Com quem brincou ou jogou|Played with whom
+Label=Com quem (nome) joga? a sozinho(a) (online/offline) b com amigos presencialmente (online/offline) c com amigos e amigas no internet d com outras pessoas online|Played with whom
 Name=FTU13
 Start=69
 Len=5
 DataType=Alpha
 
 [ValueSet]
-Label=Com quem brincou ou jogou
+Label=Com quem (nome) joga? a sozinho(a) (online/offline) b com amigos presencialmente (online/offline) c com amigos e amigas no internet d com outras pessoas online
 Name=FTU13_VS1
-Value='A    ';SOZINHO (ONLINE / OFFLINE)|ALONE (ONLINE / OFFLINE)
+Value='A    ';SOZINHO(A) (ONLINE / OFFLINE)|ALONE (ONLINE / OFFLINE)
 Value='B    ';COM AMIGOS PRESENCIALMENTE (ONLINE / OFFLINE)|WITH FRIENDS IN PERSON (ONLINE / OFFLINE)
-Value='C    ';COM AMIGOS ONLINE|WITH FRIENDS ONLINE
+Value='C    ';COM AMIGOS E AMIGAS NO INTERNET|WITH FRIENDS ONLINE
 Value='D    ';COM OUTRAS PESSOAS ONLINE|WITH OTHERS ONLINE
 Value='?    ';SEM RESPOSTA|NO RESPONSE
 
@@ -1989,7 +1991,7 @@ Value=' '
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Viu conteúdos online|Watched online
+Label=O(a) (nome) assistiu a isso online/na Internet?|Watched online
 Name=FTU14
 Start=74
 Len=1
@@ -1997,14 +1999,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Viu conteúdos online
+Label=O(a) (nome) assistiu a isso online/na Internet?
 Name=FTU14_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Consultou notícias online|Got the news online
+Label=O(a) (nome) tomou conhecimento destas informações online/na Internet?|Got the news online
 Name=FTU15
 Start=75
 Len=1
@@ -2012,14 +2014,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consultou notícias online
+Label=O(a) (nome) tomou conhecimento destas informações online/na Internet?
 Name=FTU15_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participou em atividades cívicas online|Engaged in the civic activities online
+Label=O(a) (nome) já praticou esta atividade online ou na Internet?|Engaged in the civic activities online
 Name=FTU16
 Start=76
 Len=1
@@ -2027,27 +2029,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Participou em atividades cívicas online
+Label=O(a) (nome) já praticou esta atividade online ou na Internet?
 Name=FTU16_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Modalidade de realização das aulas|How lessons delivered
+Label=Insista: Mais alguma coisa?|How lessons delivered
 Name=FTU17
 Start=77
 Len=7
 DataType=Alpha
 
 [ValueSet]
-Label=Modalidade de realização das aulas
+Label=Insista: Mais alguma coisa?
 Name=FTU17_VS1
-Value='A      ';ESTUDO AUTÓNOMO COM MATERIAIS FORNECIDOS PELA ESCOLA / PROFESSORES|SELF-STUDY WITH MATERIALS PROVIDED BY SCHOOL / TEACHERS
-Value='B      ';AULA VIA RÁDIO|RADIO-BASED LESSON
-Value='C      ';AULA VIA TELEVISÃO|TV-BASED LESSON
-Value='D      ';AULA VIA INTERNET|INTERNET-BASED LESSON
-Value='E      ';AULA PRESENCIAL (EM CASA DA CRIANÇA OU FORA DA ESCOLA)|FACE-TO-FACE LESSON (AT CHILD’S HOME OR OUTSIDE SCHOOL)
+Value='A      ';AUTOAPRENDIZAGEM COM MATERIAL FORNECIDO PELA ESCOLA / PELOS PROFESSORES|SELF-STUDY WITH MATERIALS PROVIDED BY SCHOOL / TEACHERS
+Value='B      ';AULA NA RÁDIO|RADIO-BASED LESSON
+Value='C      ';AULAS NA TELEVISÃO|TV-BASED LESSON
+Value='D      ';AULAS NA INTERNET|INTERNET-BASED LESSON
+Value='E      ';AULAS PRESENCIAIS (NA CASA DA CRIANÇA OU FORA DA ESCOLA|FACE-TO-FACE LESSON (AT CHILD’S HOME OR OUTSIDE SCHOOL)
 Value='X      ';OUTRO|OTHER
 Value='?      ';SEM RESPOSTA|NO RESPONSE
 
@@ -2157,7 +2159,7 @@ Required=No
 RecordLen=24
 
 [Item]
-Label=Número de livros disponíveis para a criança ler em casa, excluindo manuais escolares e livros religiosos|Number of books for child to read at home except school textbooks or holy books
+Label=Excluindo os livros escolares e os livros religiosos, quantos livros tem que o(a) (nome) pode ler em casa?|Number of books for child to read at home except school textbooks or holy books
 Name=PR3
 Start=16
 Len=2
@@ -2165,7 +2167,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de livros disponíveis para a criança ler em casa, excluindo manuais escolares e livros religiosos
+Label=Excluindo os livros escolares e os livros religiosos, quantos livros tem que o(a) (nome) pode ler em casa?
 Name=PR3_VST
 Value=0;NENHUM|NONE
 Value=1;UM|ONE
@@ -2177,11 +2179,11 @@ Value=6;SEIS|SIX
 Value=7;SETE|SEVEN
 Value=8;OITO|EIGHT
 Value=9;NOVE|NINE
-Value=10;DEZ OU MAIS LIVROS|TEN OR MORE BOOKS
+Value=10;10 OU MAIS LIVROS|TEN OR MORE BOOKS
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança já teve trabalhos de casa|Child ever had homework
+Label=O(a) (nome) tem trabalhos/deveres de casa para fazer?|Child ever had homework
 Name=PR5
 Start=18
 Len=1
@@ -2189,7 +2191,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança já teve trabalhos de casa
+Label=O(a) (nome) tem trabalhos/deveres de casa para fazer?
 Name=PR5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2197,7 +2199,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguém ajuda a criança nos trabalhos de casa|Anyone helps child with homework
+Label=Alguém ajuda (nome) a fazer deveres da escola?|Anyone helps child with homework
 Name=PR6
 Start=19
 Len=1
@@ -2205,7 +2207,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguém ajuda a criança nos trabalhos de casa
+Label=Alguém ajuda (nome) a fazer deveres da escola?
 Name=PR6_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2213,7 +2215,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 12 meses - Recebeu a ficha de avaliação escolar da criança|In the last 12 months - received student report card for child
+Label=Nos últimos 12 meses, recebeu, ou outro adulto do seu agregado familiar recebeu, um relatório escolar relativo a (nome)?|In the last 12 months - received student report card for child
 Name=PR7
 Start=20
 Len=1
@@ -2221,7 +2223,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 12 meses - Recebeu a ficha de avaliação escolar da criança
+Label=Nos últimos 12 meses, recebeu, ou outro adulto do seu agregado familiar recebeu, um relatório escolar relativo a (nome)?
 Name=PR7_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2229,7 +2231,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 12 meses - Conversou com os professores sobre o progresso escolar da criança|In the last 12 months - discussed child's progress with child's teachers
+Label=Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado familiar falou com os professores do(a) (nome) sobre o seu progresso?|In the last 12 months - discussed child's progress with child's teachers
 Name=PR8
 Start=21
 Len=1
@@ -2237,7 +2239,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 12 meses - Conversou com os professores sobre o progresso escolar da criança
+Label=Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado familiar falou com os professores do(a) (nome) sobre o seu progresso?
 Name=PR8_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2245,7 +2247,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A escola da criança tem um órgão de gestão em que os pais podem participar|Child's school has a School Governing Body in which parents can participate
+Label=A escola de (nome) dispõe de um órgão de direção no qual os pais possam participar, como, por exemplo, uma associação de pais de alunos ou um comité de gestão da escola?|Child's school has a School Governing Body in which parents can participate
 Name=PR9
 Start=22
 Len=1
@@ -2253,7 +2255,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A escola da criança tem um órgão de gestão em que os pais podem participar
+Label=A escola de (nome) dispõe de um órgão de direção no qual os pais possam participar, como, por exemplo, uma associação de pais de alunos ou um comité de gestão da escola?
 Name=PR9_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2261,7 +2263,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 12 meses - Participou numa reunião convocada pelo órgão de gestão da escola|In the last 12 months - attended meeting called by school governing body
+Label=Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado familiar participou numa reunião convocada pelo conselho de administração desta escola?|In the last 12 months - attended meeting called by school governing body
 Name=PR10
 Start=23
 Len=1
@@ -2269,7 +2271,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 12 meses - Participou numa reunião convocada pelo órgão de gestão da escola
+Label=Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado familiar participou numa reunião convocada pelo conselho de administração desta escola?
 Name=PR10_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2277,7 +2279,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A escola da criança publica relatórios de desempenho escolar|Child's school publishes school report cards
+Label=A escola de (nome) publica relatórios de desempenho escolar?|Child's school publishes school report cards
 Name=PR11
 Start=24
 Len=1
@@ -2285,7 +2287,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A escola da criança publica relatórios de desempenho escolar
+Label=A escola de (nome) publica relatórios de desempenho escolar?
 Name=PR11_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2300,7 +2302,7 @@ Required=No
 RecordLen=260
 
 [Item]
-Label=Consentimento da mãe / pessoa responsável|Consent from mother / caregiver
+Label=Nenhuma informação relativa ao seu filho/à sua filha será tornada pública. Os resultados não serão comunicados a ninguém, nem mesmo a outros pais ou à escola.|Consent from mother / caregiver
 Name=FL1
 Start=16
 Len=1
@@ -2308,7 +2310,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento da mãe / pessoa responsável
+Label=Nenhuma informação relativa ao seu filho/à sua filha será tornada pública. Os resultados não serão comunicados a ninguém, nem mesmo a outros pais ou à escola.
 Name=FL1_VST
 Value=1;SIM, CONSENTIMENTO DADO|YES, CONSENT IS GIVEN
 Value=2;NÃO, CONSENTIMENTO NÃO DADO|NO, CONSENT IS NOT GIVEN
@@ -2350,7 +2352,7 @@ Name=FL2M_VST
 Value=0:59
 
 [Item]
-Label=Consentimento da criança|Consent from child
+Label=Eu chamo-me (seu nome). Gostaria de conversar um pouco contigo, sobre si mesmo. Podes falar-me um pouco sobre si?|Consent from child
 Name=FL3
 Start=21
 Len=1
@@ -2358,20 +2360,20 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento da criança
+Label=Eu chamo-me (seu nome). Gostaria de conversar um pouco contigo, sobre si mesmo. Podes falar-me um pouco sobre si?
 Name=FL3_VST
 Value=1;SIM|YES
 Value=2;NÃO / NÃO PERGUNTADO|NO / NOT ASKED
 
 [Item]
-Label=Antes de iniciar as atividades de leitura e numeracia, assinale cada caixa|Before starting reading and number activities, tick each box
+Label=Antes de iniciar as actividades de leitura e cálculo, marca cada caixa para mostrar que|Before starting reading and number activities, tick each box
 Name=FL4
 Start=22
 Len=3
 DataType=Alpha
 
 [ValueSet]
-Label=Antes de iniciar as atividades de leitura e numeracia, assinale cada caixa
+Label=Antes de iniciar as actividades de leitura e cálculo, marca cada caixa para mostrar que
 Name=FL4_VST
 Value='A  ';Não está a sós com a criança, a menos que ela esteja, pelo menos, à vista de um adulto que a criança conheça|You are not alone with the child unless he/she is at least visible to an adult known to the child
 Value='B  ';Conversou com a criança e criou uma relação de confiança, por exemplo, usando um quebra-gelo|You have engaged the child in conversation and built rapport, e.g. using  and icebreaker
@@ -2421,7 +2423,7 @@ Value='C' ' ';A criança está sentada confortavelmente, consegue usar o livro d
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança lê livros em casa|Child read books at home
+Label=Primeiramente, vamos falar sobre a leitura.: Lês livros em casa?|Child read books at home
 Name=FL6A
 Start=25
 Len=1
@@ -2429,14 +2431,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança lê livros em casa
+Label=Primeiramente, vamos falar sobre a leitura.: Lês livros em casa?
 Name=FL6A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguém lê livros à criança em casa|Someone read books to child at home
+Label=Primeiramente, vamos falar sobre a leitura.: Alguém lhe faz leitura em casa?|Someone read books to child at home
 Name=FL6B
 Start=26
 Len=1
@@ -2444,14 +2446,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguém lê livros à criança em casa
+Label=Primeiramente, vamos falar sobre a leitura.: Alguém lhe faz leitura em casa?
 Name=FL6B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Língua que a criança fala habitualmente em casa|Language child speaks most of the time at home
+Label=Qual língua falas com mais frequência em casa?|Language child speaks most of the time at home
 Name=FL7
 Start=27
 Len=2
@@ -2459,18 +2461,21 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua que a criança fala habitualmente em casa
+Label=Qual língua falas com mais frequência em casa?
 Name=FL7_VST
-Value=11;TESTE DE LEITURA DISPONÍVEL: INGLÊS|READING TEST AVAILABLE: ENGLISH
+Value=11;PORTUGUÊS|READING TEST AVAILABLE: ENGLISH
 Value=12;TESTE DE LEITURA DISPONÍVEL: FRANCÊS|READING TEST AVAILABLE: FRENCH
 Value=13;TESTE DE LEITURA DISPONÍVEL: ESPANHOL|READING TEST AVAILABLE: SPANISH
-Value=21;TESTE DE LEITURA NÃO DISPONÍVEL: LÍNGUA|READING TEST NOT AVAILABLE: LANGUAGE
-Value=96;OUTRO|OTHER
+Value=21;CRIOLO FORRO|READING TEST NOT AVAILABLE: LANGUAGE
+Value=22;ANGULAR
+Value=23;LUNGUIE
+Value=24;CRIOLO DE CABO-VERDE
+Value=96;OUTRA|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Língua que os professores utilizam habitualmente nas aulas|Language teachers use most of the time when teaching child in class
+Label=Qual é a língua que os teus professores falam com mais frequência na sala quando estão a dar aulas?|Language teachers use most of the time when teaching child in class
 Name=FL9
 Start=29
 Len=2
@@ -2478,13 +2483,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua que os professores utilizam habitualmente nas aulas
+Label=Qual é a língua que os teus professores falam com mais frequência na sala quando estão a dar aulas?
 Name=FL9_VS1
-Value=11;TESTE DE LEITURA DISPONÍVEL: INGLÊS|READING TEST AVAILABLE: ENGLISH
+Value=11;PORTUGUÊS|READING TEST AVAILABLE: ENGLISH
 Value=12;TESTE DE LEITURA DISPONÍVEL: FRANCÊS|READING TEST AVAILABLE: FRENCH
 Value=13;TESTE DE LEITURA DISPONÍVEL: ESPANHOL|READING TEST AVAILABLE: SPANISH
-Value=21;TESTE DE LEITURA NÃO DISPONÍVEL: LÍNGUA|READING TEST NOT AVAILABLE: LANGUAGE
-Value=96;OUTRO|OTHER
+Value=21;CRIOLO FORRO|READING TEST NOT AVAILABLE: LANGUAGE
+Value=22;ANGULAR
+Value=23;LUNGUIE
+Value=24;CRIOLO DE CABO-VERDE
+Value=96;OUTRA|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -2504,7 +2512,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gostaria de ler uma história|Like to read story
+Label=Tenho pequenas histórias em português. Queres experimentar ler uma delas?|Like to read story
 Name=FL10C
 Start=32
 Len=2
@@ -2512,16 +2520,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Gostaria de ler uma história
+Label=Tenho pequenas histórias em português. Queres experimentar ler uma delas?
 Name=FL10C_VS1
-Value=11;INGLÊS|ENGLISH
+Value=11;PORTUGUÊS|ENGLISH
 Value=12;FRANCÊS|FRENCH
 Value=13;ESPANHOL|SPANISH
-Value=95;NÃO QUER TENTAR|DOES NOT WANT TO TRY
+Value=95;NÃO QUER EXPERIMENTAR|DOES NOT WANT TO TRY
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Entrega do livro à criança - Introdução do manual|Giving the Child book - Manual introduction
+Label=Dar à criança o LIVRO DE LEITURA E DE CÁLCULO na língua registada para o teste: Utilizar a resposta a FL10C se estiver disponível. Senão, utilizar a resposta a FL9A/B se estiver disponível. Senão, utilizar a resposta a FL7.|Giving the Child book - Manual introduction
 Name=FL13
 Start=34
 Len=1
@@ -2529,12 +2537,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Entrega do livro à criança - Introdução do manual
+Label=Dar à criança o LIVRO DE LEITURA E DE CÁLCULO na língua registada para o teste: Utilizar a resposta a FL10C se estiver disponível. Senão, utilizar a resposta a FL9A/B se estiver disponível. Senão, utilizar a resposta a FL7.
 Name=FL13_VST
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=A criança leu corretamente todas as palavras do exercício de treino|Child read every word in the practice correctly
+Label=A criança leu todas as palavras da frase da prática correctamente?|Child read every word in the practice correctly
 Name=FL14
 Start=35
 Len=1
@@ -2542,14 +2550,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança leu corretamente todas as palavras do exercício de treino
+Label=A criança leu todas as palavras da frase da prática correctamente?
 Name=FL14_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Leitura concluída:|Reading done:
+Label=Uma vez terminada a leitura, perguntar: Quantos anos tem Tino?|Reading done:
 Name=FL15
 Start=36
 Len=1
@@ -2557,15 +2565,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Leitura concluída:
+Label=Uma vez terminada a leitura, perguntar: Quantos anos tem Tino?
 Name=FL15_VST
 Value=1;CORRETO|CORRECT
 Value=2;OUTRAS RESPOSTAS|OTHER ANSWERS
-Value=3;SEM RESPOSTA APÓS 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
+Value=3;NÃO RESPONDE DEPOIS DE 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=FL16. Dizer:|FL16. Say:
+Label=Digo|FL16. Say:
 Name=FL16
 Start=37
 Len=1
@@ -2573,12 +2581,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL16. Dizer:
+Label=Digo
 Name=FL16_VST
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Outra pergunta:|Another question:
+Label=Aqui está uma outra pergunta|Another question:
 Name=FL17
 Start=38
 Len=1
@@ -2586,15 +2594,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outra pergunta:
+Label=Aqui está uma outra pergunta
 Name=FL17_VST
 Value=1;CORRETO|CORRECT
 Value=2;OUTRAS RESPOSTAS|OTHER ANSWERS
-Value=3;SEM RESPOSTA APÓS 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
+Value=3;NÃO RESPONDE DEPOIS DE 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=FL18. Dizer|FL18. Say
+Label=Diga: Tina é mais velha que Tino. Tina tem 6 anos e Tino tem 5.|FL18. Say
 Name=FL18
 Start=39
 Len=1
@@ -2602,12 +2610,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL18. Dizer
+Label=Diga: Tina é mais velha que Tino. Tina tem 6 anos e Tino tem 5.
 Name=FL18_VST
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=FL19. INTRODUÇÃO|FL19. INTRO
+Label=Dá à criança o LIVRO DE LEITURA E DE CÁLCULO na língua registada para o teste: Utiliza a resposta à FL10C se estiver disponível. Senão, utiliza a resposta à FL9A / B se estiver disponível. Senão, utiliza a resposta a FL7.|FL19. INTRO
 Name=FL19INTRO
 Start=40
 Len=1
@@ -2615,7 +2623,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL19. INTRODUÇÃO
+Label=Dá à criança o LIVRO DE LEITURA E DE CÁLCULO na língua registada para o teste: Utiliza a resposta à FL10C se estiver disponível. Senão, utiliza a resposta à FL9A / B se estiver disponível. Senão, utiliza a resposta a FL7.
 Name=FL19INTRO_VST
 Value=1;CONTINUAR|CONTINUE
 
@@ -2629,9 +2637,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 1
 Name=FL19W1_VST
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 2|Word2
@@ -2643,9 +2651,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 2
 Name=FL19W2_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 3|Word3
@@ -2657,9 +2665,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 3
 Name=FL19W3_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 4|Word4
@@ -2671,9 +2679,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 4
 Name=FL19W4_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 5|Word5
@@ -2685,9 +2693,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 5
 Name=FL19W5_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 6|Word6
@@ -2699,9 +2707,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 6
 Name=FL19W6_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 7|Word7
@@ -2713,9 +2721,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 7
 Name=FL19W7_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 8|Word8
@@ -2727,9 +2735,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 8
 Name=FL19W8_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 9|Word9
@@ -2741,9 +2749,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 9
 Name=FL19W9_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 10|Word10
@@ -2755,9 +2763,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 10
 Name=FL19W10_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 11|Word11
@@ -2769,9 +2777,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 11
 Name=FL19W11_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 12|Word12
@@ -2783,9 +2791,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 12
 Name=FL19W12_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 13|Word13
@@ -2797,9 +2805,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 13
 Name=FL19W13_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 14|Word14
@@ -2811,9 +2819,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 14
 Name=FL19W14_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 15|Word15
@@ -2825,9 +2833,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 15
 Name=FL19W15_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 16|Word16
@@ -2839,9 +2847,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 16
 Name=FL19W16_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 17|Word17
@@ -2853,9 +2861,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 17
 Name=FL19W17_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 18|Word18
@@ -2867,9 +2875,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 18
 Name=FL19W18_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 19|Word19
@@ -2881,9 +2889,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 19
 Name=FL19W19_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 20|Word20
@@ -2895,9 +2903,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 20
 Name=FL19W20_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 21|Word21
@@ -2909,9 +2917,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 21
 Name=FL19W21_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 22|Word22
@@ -2923,9 +2931,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 22
 Name=FL19W22_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 23|Word23
@@ -2937,9 +2945,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 23
 Name=FL19W23_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 24|Word24
@@ -2951,9 +2959,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 24
 Name=FL19W24_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 25|Word25
@@ -2965,9 +2973,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 25
 Name=FL19W25_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 26|Word26
@@ -2979,9 +2987,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 26
 Name=FL19W26_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 27|Word27
@@ -2993,9 +3001,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 27
 Name=FL19W27_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 28|Word28
@@ -3007,9 +3015,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 28
 Name=FL19W28_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 29|Word29
@@ -3021,9 +3029,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 29
 Name=FL19W29_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 30|Word30
@@ -3035,9 +3043,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 30
 Name=FL19W30_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 31|Word31
@@ -3049,9 +3057,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 31
 Name=FL19W31_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 32|Word32
@@ -3063,9 +3071,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 32
 Name=FL19W32_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 33|Word33
@@ -3077,9 +3085,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 33
 Name=FL19W33_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 34|Word34
@@ -3091,9 +3099,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 34
 Name=FL19W34_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 35|Word35
@@ -3105,9 +3113,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 35
 Name=FL19W35_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 36|Word36
@@ -3119,9 +3127,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 36
 Name=FL19W36_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 37|Word37
@@ -3133,9 +3141,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 37
 Name=FL19W37_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 38|Word38
@@ -3147,9 +3155,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 38
 Name=FL19W38_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 39|Word39
@@ -3161,9 +3169,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 39
 Name=FL19W39_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 40|Word40
@@ -3175,9 +3183,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 40
 Name=FL19W40_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 41|Word41
@@ -3189,9 +3197,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 41
 Name=FL19W41_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 42|Word42
@@ -3203,9 +3211,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 42
 Name=FL19W42_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 43|Word43
@@ -3217,9 +3225,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 43
 Name=FL19W43_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 44|Word44
@@ -3231,9 +3239,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 44
 Name=FL19W44_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 45|Word45
@@ -3245,9 +3253,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 45
 Name=FL19W45_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 46|Word46
@@ -3259,9 +3267,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 46
 Name=FL19W46_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 47|Word47
@@ -3273,9 +3281,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 47
 Name=FL19W47_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 48|Word48
@@ -3287,9 +3295,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 48
 Name=FL19W48_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 49|Word49
@@ -3301,9 +3309,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 49
 Name=FL19W49_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 50|Word50
@@ -3315,9 +3323,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 50
 Name=FL19W50_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 51|Word51
@@ -3329,9 +3337,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 51
 Name=FL19W51_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 52|Word52
@@ -3343,9 +3351,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 52
 Name=FL19W52_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 53|Word53
@@ -3357,9 +3365,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 53
 Name=FL19W53_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 54|Word54
@@ -3371,9 +3379,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 54
 Name=FL19W54_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 55|Word55
@@ -3385,9 +3393,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 55
 Name=FL19W55_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 56|Word56
@@ -3399,9 +3407,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 56
 Name=FL19W56_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 57|Word57
@@ -3413,9 +3421,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 57
 Name=FL19W57_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 58|Word58
@@ -3427,9 +3435,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 58
 Name=FL19W58_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 59|Word59
@@ -3441,9 +3449,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 59
 Name=FL19W59_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 60|Word60
@@ -3455,9 +3463,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 60
 Name=FL19W60_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 61|Word61
@@ -3469,9 +3477,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 61
 Name=FL19W61_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 62|Word62
@@ -3483,9 +3491,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 62
 Name=FL19W62_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 63|Word63
@@ -3497,9 +3505,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 63
 Name=FL19W63_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 64|Word64
@@ -3511,9 +3519,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 64
 Name=FL19W64_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 65|Word65
@@ -3525,9 +3533,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 65
 Name=FL19W65_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 66|Word66
@@ -3539,9 +3547,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 66
 Name=FL19W66_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 67|Word67
@@ -3553,9 +3561,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 67
 Name=FL19W67_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 68|Word68
@@ -3567,9 +3575,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 68
 Name=FL19W68_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 69|Word69
@@ -3581,9 +3589,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 69
 Name=FL19W69_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 70|Word70
@@ -3595,9 +3603,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 70
 Name=FL19W70_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 71|Word71
@@ -3609,9 +3617,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 71
 Name=FL19W71_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 72|Word72
@@ -3623,9 +3631,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 72
 Name=FL19W72_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 73|Word73
@@ -3637,9 +3645,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 73
 Name=FL19W73_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 74|Word74
@@ -3651,9 +3659,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 74
 Name=FL19W74_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 75|Word75
@@ -3665,9 +3673,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 75
 Name=FL19W75_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 76|Word76
@@ -3679,9 +3687,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 76
 Name=FL19W76_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 77|Word77
@@ -3693,9 +3701,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 77
 Name=FL19W77_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 78|Word78
@@ -3707,9 +3715,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 78
 Name=FL19W78_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 79|Word79
@@ -3721,9 +3729,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 79
 Name=FL19W79_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 80|Word80
@@ -3735,9 +3743,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 80
 Name=FL19W80_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 81|Word81
@@ -3749,9 +3757,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 81
 Name=FL19W81_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 82|Word82
@@ -3763,9 +3771,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 82
 Name=FL19W82_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 83|Word83
@@ -3777,9 +3785,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 83
 Name=FL19W83_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 84|Word84
@@ -3791,9 +3799,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 84
 Name=FL19W84_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 85|Word85
@@ -3805,9 +3813,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 85
 Name=FL19W85_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 86|Word86
@@ -3819,9 +3827,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 86
 Name=FL19W86_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=FL19. FIM|FL19. END
@@ -3865,7 +3873,7 @@ Value=0:86
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 1|Story comprehension: 1
+Label=Em que turma está Moisés?|Story comprehension: 1
 Name=FL21BA
 Start=132
 Len=1
@@ -3873,15 +3881,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 1
+Label=Em que turma está Moisés?
 Name=FL21BA_VS1
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 2|Story comprehension: 2
+Label=O que Moisés viu a caminho de casa?|Story comprehension: 2
 Name=FL21BB
 Start=133
 Len=1
@@ -3889,15 +3897,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 2
+Label=O que Moisés viu a caminho de casa?
 Name=FL21BB_VS1
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 3|Story comprehension: 3
+Label=Por que é que Moisés começou a chorar?|Story comprehension: 3
 Name=FL21BC
 Start=134
 Len=1
@@ -3905,15 +3913,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 3
+Label=Por que é que Moisés começou a chorar?
 Name=FL21BC_VS1
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 4|Story comprehension: 4
+Label=Onde é que Moisés caiu?|Story comprehension: 4
 Name=FL21BD
 Start=135
 Len=1
@@ -3921,15 +3929,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 4
+Label=Onde é que Moisés caiu?
 Name=FL21BD_VS1
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 5|Story comprehension: 5
+Label=Por que Moises ficou muito contente?|Story comprehension: 5
 Name=FL21BE
 Start=136
 Len=1
@@ -3937,15 +3945,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 5
+Label=Por que Moises ficou muito contente?
 Name=FL21BE_VS1
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gostaria de ler uma história noutra língua|Like to read story in other language
+Label=Tenho outra história em (listar as línguas ainda não experimentadas). Gostaria de tentar ler/ler uma delas? A criança não deve escolher a mesma língua que já tentou.|Like to read story in other language
 Name=FL21D
 Start=137
 Len=2
@@ -3953,16 +3961,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Gostaria de ler uma história noutra língua
+Label=Tenho outra história em (listar as línguas ainda não experimentadas). Gostaria de tentar ler/ler uma delas? A criança não deve escolher a mesma língua que já tentou.
 Name=FL21D_VS1
-Value=11;INGLÊS|ENGLISH
-Value=12;FRANCÊS|FRENCH
+Value=11;FRANCÊS|ENGLISH
+Value=12;INGLÊS|FRENCH
 Value=13;ESPANHOL|SPANISH
-Value=95;NÃO QUER TENTAR|DOES NOT WANT TO TRY
+Value=95;NÃO QUER EXPERIMENTAR|DOES NOT WANT TO TRY
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Entrega do livro à criança - Introdução do manual|Giving the Child book - Manual introduction
+Label=Entregar à criança o LIVRO DE LEITURA E CÁLCULO na língua registada no FL21D.|Giving the Child book - Manual introduction
 Name=FL21G
 Start=139
 Len=1
@@ -3970,12 +3978,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Entrega do livro à criança - Introdução do manual
+Label=Entregar à criança o LIVRO DE LEITURA E CÁLCULO na língua registada no FL21D.
 Name=FL21G_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=A criança leu corretamente todas as palavras do exercício de treino|Child read every word in the practice correctly
+Label=A criança leu corretamente cada palavra do exercício?|Child read every word in the practice correctly
 Name=FL21H
 Start=140
 Len=1
@@ -3983,14 +3991,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança leu corretamente todas as palavras do exercício de treino
+Label=A criança leu corretamente cada palavra do exercício?
 Name=FL21H_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Leitura concluída:|Reading done:
+Label=Depois de terminar a leitura, perguntar|Reading done:
 Name=FL21I
 Start=141
 Len=1
@@ -3998,15 +4006,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Leitura concluída:
+Label=Depois de terminar a leitura, perguntar
 Name=FL21I_VS1
 Value=1;CORRETO|CORRECT
 Value=2;OUTRAS RESPOSTAS|OTHER ANSWERS
-Value=3;SEM RESPOSTA APÓS 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
+Value=3;NÃO RESPONDE DEPOIS DE 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=FL21J. Dizer:|FL21J. Say:
+Label=Diga|FL21J. Say:
 Name=FL21J
 Start=142
 Len=1
@@ -4014,12 +4022,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL21J. Dizer:
+Label=Diga
 Name=FL21J_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Outra pergunta:|Another question:
+Label=Aqui está outra questão|Another question:
 Name=FL21K
 Start=143
 Len=1
@@ -4027,15 +4035,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outra pergunta:
+Label=Aqui está outra questão
 Name=FL21K_VS1
 Value=1;CORRETO|CORRECT
 Value=2;OUTRAS RESPOSTAS|OTHER ANSWERS
-Value=3;SEM RESPOSTA APÓS 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
+Value=3;NÃO TEM RESPOSTA DEPOIS DE 5 SEGUNDOS|NO ANSWER AFTER 5 SECONDS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=FL21. Dizer:|FL21. Say:
+Label=Diga: Ana tem mais ovos do que João. Ana tem 3 ovos e João tem 2.|FL21. Say:
 Name=FL21L
 Start=144
 Len=1
@@ -4043,12 +4051,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL21. Dizer:
+Label=Diga: Ana tem mais ovos do que João. Ana tem 3 ovos e João tem 2.
 Name=FL21L_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=FL21O. INTRODUÇÃO|FL21O. INTRO
+Label=Entregar à criança o LIVRO DE LEITURA|FL21O. INTRO
 Name=FL21OINTRO
 Start=145
 Len=1
@@ -4056,7 +4064,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=FL21O. INTRODUÇÃO
+Label=Entregar à criança o LIVRO DE LEITURA
 Name=FL21OINTRO_VS1
 Value=1;CONTINUAR|CONTINUE
 
@@ -4070,9 +4078,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 1
 Name=FL21OW1_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 2|Word2
@@ -4084,9 +4092,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 2
 Name=FL21OW2_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 3|Word3
@@ -4098,9 +4106,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 3
 Name=FL21OW3_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 4|Word4
@@ -4112,9 +4120,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 4
 Name=FL21OW4_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 5|Word5
@@ -4126,9 +4134,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 5
 Name=FL21OW5_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 6|Word6
@@ -4140,9 +4148,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 6
 Name=FL21OW6_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 7|Word7
@@ -4154,9 +4162,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 7
 Name=FL21OW7_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 8|Word8
@@ -4168,9 +4176,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 8
 Name=FL21OW8_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 9|Word9
@@ -4182,9 +4190,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 9
 Name=FL21OW9_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 10|Word10
@@ -4196,9 +4204,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 10
 Name=FL21OW10_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 11|Word11
@@ -4210,9 +4218,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 11
 Name=FL21OW11_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 12|Word12
@@ -4224,9 +4232,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 12
 Name=FL21OW12_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 13|Word13
@@ -4238,9 +4246,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 13
 Name=FL21OW13_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 14|Word14
@@ -4252,9 +4260,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 14
 Name=FL21OW14_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 15|Word15
@@ -4266,9 +4274,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 15
 Name=FL21OW15_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 16|Word16
@@ -4280,9 +4288,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 16
 Name=FL21OW16_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 17|Word17
@@ -4294,9 +4302,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 17
 Name=FL21OW17_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 18|Word18
@@ -4308,9 +4316,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 18
 Name=FL21OW18_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 19|Word19
@@ -4322,9 +4330,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 19
 Name=FL21OW19_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 20|Word20
@@ -4336,9 +4344,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 20
 Name=FL21OW20_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 21|Word21
@@ -4350,9 +4358,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 21
 Name=FL21OW21_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 22|Word22
@@ -4364,9 +4372,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 22
 Name=FL21OW22_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 23|Word23
@@ -4378,9 +4386,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 23
 Name=FL21OW23_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 24|Word24
@@ -4392,9 +4400,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 24
 Name=FL21OW24_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 25|Word25
@@ -4406,9 +4414,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 25
 Name=FL21OW25_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 26|Word26
@@ -4420,9 +4428,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 26
 Name=FL21OW26_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 27|Word27
@@ -4434,9 +4442,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 27
 Name=FL21OW27_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 28|Word28
@@ -4448,9 +4456,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 28
 Name=FL21OW28_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 29|Word29
@@ -4462,9 +4470,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 29
 Name=FL21OW29_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 30|Word30
@@ -4476,9 +4484,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 30
 Name=FL21OW30_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 31|Word31
@@ -4490,9 +4498,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 31
 Name=FL21OW31_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 32|Word32
@@ -4504,9 +4512,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 32
 Name=FL21OW32_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 33|Word33
@@ -4518,9 +4526,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 33
 Name=FL21OW33_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 34|Word34
@@ -4532,9 +4540,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 34
 Name=FL21OW34_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 35|Word35
@@ -4546,9 +4554,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 35
 Name=FL21OW35_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 36|Word36
@@ -4560,9 +4568,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 36
 Name=FL21OW36_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 37|Word37
@@ -4574,9 +4582,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 37
 Name=FL21OW37_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 38|Word38
@@ -4588,9 +4596,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 38
 Name=FL21OW38_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 39|Word39
@@ -4602,9 +4610,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 39
 Name=FL21OW39_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 40|Word40
@@ -4616,9 +4624,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 40
 Name=FL21OW40_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 41|Word41
@@ -4630,9 +4638,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 41
 Name=FL21OW41_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 42|Word42
@@ -4644,9 +4652,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 42
 Name=FL21OW42_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 43|Word43
@@ -4658,9 +4666,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 43
 Name=FL21OW43_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 44|Word44
@@ -4672,9 +4680,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 44
 Name=FL21OW44_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 45|Word45
@@ -4686,9 +4694,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 45
 Name=FL21OW45_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 46|Word46
@@ -4700,9 +4708,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 46
 Name=FL21OW46_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 47|Word47
@@ -4714,9 +4722,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 47
 Name=FL21OW47_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 48|Word48
@@ -4728,9 +4736,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 48
 Name=FL21OW48_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 49|Word49
@@ -4742,9 +4750,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 49
 Name=FL21OW49_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 50|Word50
@@ -4756,9 +4764,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 50
 Name=FL21OW50_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 51|Word51
@@ -4770,9 +4778,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 51
 Name=FL21OW51_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 52|Word52
@@ -4784,9 +4792,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 52
 Name=FL21OW52_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 53|Word53
@@ -4798,9 +4806,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 53
 Name=FL21OW53_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 54|Word54
@@ -4812,9 +4820,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 54
 Name=FL21OW54_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 55|Word55
@@ -4826,9 +4834,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 55
 Name=FL21OW55_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 56|Word56
@@ -4840,9 +4848,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 56
 Name=FL21OW56_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 57|Word57
@@ -4854,9 +4862,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 57
 Name=FL21OW57_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 58|Word58
@@ -4868,9 +4876,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 58
 Name=FL21OW58_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 59|Word59
@@ -4882,9 +4890,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 59
 Name=FL21OW59_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 60|Word60
@@ -4896,9 +4904,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 60
 Name=FL21OW60_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 61|Word61
@@ -4910,9 +4918,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 61
 Name=FL21OW61_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 62|Word62
@@ -4924,9 +4932,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 62
 Name=FL21OW62_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 63|Word63
@@ -4938,9 +4946,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 63
 Name=FL21OW63_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 64|Word64
@@ -4952,9 +4960,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 64
 Name=FL21OW64_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 65|Word65
@@ -4966,9 +4974,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 65
 Name=FL21OW65_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 66|Word66
@@ -4980,9 +4988,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 66
 Name=FL21OW66_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 67|Word67
@@ -4994,9 +5002,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 67
 Name=FL21OW67_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=Palavra 68|Word68
@@ -5008,9 +5016,9 @@ DataType=Alpha
 [ValueSet]
 Label=Palavra 68
 Name=FL21OW68_VS1
-Value=' ';CORRETO|CORRECT
-Value=1;INCORRETO|INCORRECT
-Value='!';NÃO ALCANÇADO|NOT REACHED
+Value=1;CORRETO|CORRECT
+Value=2;INCORRETO|INCORRECT
+Value=3;NÃO ALCANÇADO|NOT REACHED
 
 [Item]
 Label=FL21O. FIM|FL21O. END
@@ -5054,7 +5062,7 @@ Value=0:68
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 1|Story comprehension: 1
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: Que idade tem a Maria|Story comprehension: 1
 Name=FL22A
 Start=219
 Len=1
@@ -5062,15 +5070,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 1
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: Que idade tem a Maria
 Name=FL22A_VST
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 2|Story comprehension: 2
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: Quem enviou a Maria ao mercado?|Story comprehension: 2
 Name=FL22B
 Start=220
 Len=1
@@ -5078,15 +5086,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 2
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: Quem enviou a Maria ao mercado?
 Name=FL22B_VST
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 3|Story comprehension: 3
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (O que pediram à Maria para comprar?/)|Story comprehension: 3
 Name=FL22C
 Start=221
 Len=1
@@ -5094,15 +5102,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 3
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (O que pediram à Maria para comprar?/)
 Name=FL22C_VST
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 4|Story comprehension: 4
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (Por que é que a Maria perdeu o dinheiro?)|Story comprehension: 4
 Name=FL22D
 Start=222
 Len=1
@@ -5110,15 +5118,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 4
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (Por que é que a Maria perdeu o dinheiro?)
 Name=FL22D_VST
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Compreensão da história: 5|Story comprehension: 5
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (Por que Maria estava feliz?)|Story comprehension: 5
 Name=FL22E
 Start=223
 Len=1
@@ -5126,11 +5134,11 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Compreensão da história: 5
+Label=Agora vou fazer algumas perguntas sobre o que tu leste.: (Por que Maria estava feliz?)
 Name=FL22E_VST
 Value=1;CORRETO|CORRECT
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM RESPOSTA / DIZ "NÃO SEI"|NO RESPONSE / SAYS "I DON'T KNOW"
+Value=3;NÃO RESPONDE / DIZ « NÃO SABE »|NO RESPONSE / SAYS "I DON'T KNOW"
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5145,7 +5153,7 @@ ZeroFill=Yes
 Label=A criança reconhece o símbolo numérico: 9
 Name=FL23A_VST
 Value=1;CORRETO (9)|CORRECT (9)
-Value=2;INCORRETO|INCORRECT
+Value=2;TENTOU|INCORRECT
 Value=3;SEM TENTATIVA|NO ATTEMPT
 
 [Item]
@@ -5374,7 +5382,7 @@ Value=2;INCORRETO|INCORRECT
 Value=3;SEM TENTATIVA|NO ATTEMPT
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Passar para a primeira folha de exercícios para o reconhecimento de formas. Diga: Aqui estão alguns números. 1, 2,|Manual intro
 Name=FL26
 Start=240
 Len=1
@@ -5382,14 +5390,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Passar para a primeira folha de exercícios para o reconhecimento de formas. Diga: Aqui estão alguns números. 1, 2,
 Name=FL26_VST
 Value=1;CORRETO (3)|CORRECT (3)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Está certo, 3. Vamos fazer outro.|Manual intro
 Name=FL26A
 Start=241
 Len=1
@@ -5397,12 +5405,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Está certo, 3. Vamos fazer outro.
 Name=FL26A_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Não explicar como obter a resposta correta. Basta dizer: O número 3 está aqui. Repita os números comigo (mostrando cada número): 1, 2, 3, 4. O 3 esta aqui. Vamos fazer outro.|Manual intro
 Name=FL26B
 Start=242
 Len=1
@@ -5410,12 +5418,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Não explicar como obter a resposta correta. Basta dizer: O número 3 está aqui. Repita os números comigo (mostrando cada número): 1, 2, 3, 4. O 3 esta aqui. Vamos fazer outro.
 Name=FL26B_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Aqui estão outros números. 5, 10, 15 e|Manual intro
 Name=FL26C
 Start=243
 Len=1
@@ -5423,14 +5431,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Aqui estão outros números. 5, 10, 15 e
 Name=FL26C_VS1
 Value=1;CORRETO (20)|CORRECT (20)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Está correto, 20.|Manual intro
 Name=FL26D
 Start=244
 Len=1
@@ -5438,12 +5446,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Está correto, 20.
 Name=FL26D_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Introdução do manual|Manual intro
+Label=Não explicar como obter a resposta correta. Apenas diga: O número 20 esta aqui. Repita os números comigo. (Mostrar cada número) 5, 10, 15, 20. O 20 esta aqui.|Manual intro
 Name=FL26E
 Start=245
 Len=1
@@ -5451,12 +5459,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução do manual
+Label=Não explicar como obter a resposta correta. Apenas diga: O número 20 esta aqui. Repita os números comigo. (Mostrar cada número) 5, 10, 15, 20. O 20 esta aqui.
 Name=FL26E_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=A criança identifica o número seguinte: 5-6-7-X|Child identifies next number: 5-6-7-X
+Label=Essa foi a minha última pergunta. Gostei muito de conversar contigo. Foi muito gentil da tua parte nos ajudar. Muito obrigado.|Child identifies next number: 5-6-7-X
 Name=FL27A
 Start=246
 Len=1
@@ -5464,7 +5472,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A criança identifica o número seguinte: 5-6-7-X
+Label=Essa foi a minha última pergunta. Gostei muito de conversar contigo. Foi muito gentil da tua parte nos ajudar. Muito obrigado.
 Name=FL27A_VST
 Value=1;CORRETO (8)|CORRECT (8)
 Value=2;INCORRETO|INCORRECT
@@ -5483,7 +5491,7 @@ Label=A criança identifica o número seguinte: 14-15-X-17
 Name=FL27B_VST
 Value=1;CORRETO (16)|CORRECT (16)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
 Label=A criança identifica o número seguinte: 20-X-40-50|Child identifies next number: 20-X-40-50
@@ -5498,7 +5506,7 @@ Label=A criança identifica o número seguinte: 20-X-40-50
 Name=FL27C_VST
 Value=1;CORRETO (30)|CORRECT (30)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
 Label=A criança identifica o número seguinte: 2-4-6-X|Child identifies next number: 2-4-6-X
@@ -5513,7 +5521,7 @@ Label=A criança identifica o número seguinte: 2-4-6-X
 Name=FL27D_VST
 Value=1;CORRETO (8)|CORRECT (8)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
 Label=A criança identifica o número seguinte: 5-8-11-X|Child identifies next number: 5-8-11-X
@@ -5528,7 +5536,7 @@ Label=A criança identifica o número seguinte: 5-8-11-X
 Name=FL27E_VST
 Value=1;CORRETO (14)|CORRECT (14)
 Value=2;INCORRETO|INCORRECT
-Value=3;SEM TENTATIVA|NO ATTEMPT
+Value=3;NÃO TENTOU|NO ATTEMPT
 
 [Item]
 Label=Resultado da entrevista com a criança|Result of interview with child
@@ -5541,13 +5549,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Resultado da entrevista com a criança
 Name=FL28_VST
-Value=1;CONCLUÍDO|COMPLETED
-Value=2;NÃO ESTÁ EM CASA|NOT AT HOME
-Value=3;MÃE / PESSOA RESPONSÁVEL RECUSOU|MOTHER / CAREGIVER REFUSED
-Value=4;A CRIANÇA RECUSOU|CHILD REFUSED
-Value=5;PARCIALMENTE CONCLUÍDO|PARTLY COMPLETED
-Value=6;INCAPACITADO|INCAPACITATED
-Value=96;OUTRO|OTHER
+Value=1;COMPLETA|COMPLETED
+Value=2;AUSENTE|NOT AT HOME
+Value=3;MÃE / ENCARREGADO / A RECUSA|MOTHER / CAREGIVER REFUSED
+Value=4;RECUSA DA CRIANÇA|CHILD REFUSED
+Value=5;PARCIALMENTE PREENCHIDO|PARTLY COMPLETED
+Value=6;PESSOA SEM CAPACIDADE DE RESPONDER|INCAPACITATED
+Value=96;OUTROS|OTHER
 
 [Item]
 Label=História 1 lida pela criança - Língua|Story 1 that child has read - Language
@@ -5608,7 +5616,7 @@ MaxRecords=5
 RecordLen=25
 
 [Item]
-Label=Número de telefone partilhado|Shared phone number
+Label=Solicitar e registar o número de telefone.|Shared phone number
 Name=FS15J
 Start=16
 Len=8
@@ -5616,7 +5624,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Confirmar o número de telefone partilhado|Confirm shared number
+Label=Só para confirmar, o número é (número registado no FS15J)?|Confirm shared number
 Name=FS15K
 Start=24
 Len=1
@@ -5624,13 +5632,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Confirmar o número de telefone partilhado
+Label=Só para confirmar, o número é (número registado no FS15J)?
 Name=FS15K_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Outro número de telefone pessoal ou partilhado através do qual possa ser contactado(a)|Another personal or shared phone number where can be reached
+Label=Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?|Another personal or shared phone number where can be reached
 Name=FS15L
 Start=25
 Len=1
@@ -5638,7 +5646,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outro número de telefone pessoal ou partilhado através do qual possa ser contactado(a)
+Label=Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?
 Name=FS15L_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO

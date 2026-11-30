@@ -20,7 +20,7 @@ Name=HH
 [IdItems]
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Número de AE Selecionada: Nº|Cluster number
 Name=HH1
 Start=1
 Len=5
@@ -28,7 +28,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do agregado familiar|Household number
+Label=Número do agregado familiar: Nº|Household number
 Name=HH2
 Start=6
 Len=2
@@ -58,7 +58,7 @@ RecordTypeValue='0HH'
 RecordLen=250
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número de Inquiridor/a: NOME nº|Interviewer number
 Name=HH3
 Start=16
 Len=3
@@ -66,7 +66,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do supervisor|Supervisor number
+Label=Nome e número de chefe da equipa: NOME Nº|Supervisor number
 Name=HH4
 Start=19
 Len=3
@@ -74,7 +74,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Data da entrevista|Date of interview
+Label=Dia / Mês / Ano do inquérito|Date of interview
 Name=HH5
 Start=22
 Len=8
@@ -124,7 +124,7 @@ Name=HH5Y_VST
 Value=2025:2028
 
 [Item]
-Label=Localização|Location
+Label=Meio de residência|Location
 Name=HH6
 Start=30
 Len=1
@@ -132,13 +132,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Localização
+Label=Meio de residência
 Name=HH6_VST
 Value=1;URBANO|URBAN
 Value=2;RURAL
 
 [Item]
-Label=Região|Region
+Label=Nome e número da região: NOME Nº|Region
 Name=HH7
 Start=31
 Len=1
@@ -146,7 +146,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Região
+Label=Nome e número da região: NOME Nº
 Name=HH7_VST
 Value=1;REGIÃO 1|REGION 1
 Value=2;REGIÃO 2|REGION 2
@@ -155,7 +155,7 @@ Value=4;REGIÃO 4|REGION 4
 Value=5;REGIÃO 5|REGION 5
 
 [Item]
-Label=Agregado familiar selecionado para o questionário dos homens|HH selected for Questionnaire for Men
+Label=O agregado familiar é selecionado para o QUESTIONÁRIO HOMEM?|HH selected for Questionnaire for Men
 Name=HH8
 Start=32
 Len=1
@@ -163,13 +163,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Agregado familiar selecionado para o questionário dos homens
+Label=O agregado familiar é selecionado para o QUESTIONÁRIO HOMEM?
 Name=HH8_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Agregado familiar selecionado para o teste da qualidade da água|HH selected for Water Quality Testing
+Label=O agregado familiar é selecionado para o QUESTIONÁRIO DE CONTROLO DA QUALIDADE DA ÁGUA?|HH selected for Water Quality Testing
 Name=HH9
 Start=33
 Len=1
@@ -177,7 +177,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Agregado familiar selecionado para o teste da qualidade da água
+Label=O agregado familiar é selecionado para o QUESTIONÁRIO DE CONTROLO DA QUALIDADE DA ÁGUA?
 Name=HH9_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -253,7 +253,7 @@ Name=HH11C_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Consentimento|Consent
+Label=Todas informações recolhidas serão tratadas de maneira estritamente confidencial e anônima. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?|Consent
 Name=HH12
 Start=60
 Len=1
@@ -261,13 +261,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento
+Label=Todas informações recolhidas serão tratadas de maneira estritamente confidencial e anônima. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?
 Name=HH12_VST
 Value=1;SIM|YES
 Value=2;NÃO / NÃO PERGUNTADO|NO / NOT ASKED
 
 [Item]
-Label=Resultado da entrevista ao agregado familiar|Result of HH interview
+Label=Resultado da entrevista sobre o QUESTIONÁRIO DOMICÍLIO|Result of HH interview
 Name=HH46
 Start=61
 Len=2
@@ -275,19 +275,19 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Resultado da entrevista ao agregado familiar
+Label=Resultado da entrevista sobre o QUESTIONÁRIO DOMICÍLIO
 Name=HH46_VST
 Value=1;CONCLUÍDO|COMPLETED
 Value=2;NENHUM MEMBRO DO AGREGADO EM CASA OU NENHUM INQUIRIDO COMPETENTE EM CASA NO MOMENTO DA VISITA|NO HOUSEHOLD MEMBER AT HOME OR NO COMPETENT RESPONDENT AT HOME AT TIME OF VISIT
-Value=3;AGREGADO INTEIRO AUSENTE POR UM PERÍODO PROLONGADO|ENTIRE HOUSEHOLD ABSENT FOR EXTENDED PERIOD OF TIME
-Value=4;RECUSOU|REFUSED
-Value=5;ALOJAMENTO DESOCUPADO OU ENDEREÇO NÃO É UM ALOJAMENTO|DWELLING VACANT OR ADDRESS NOT A DWELLING
-Value=6;ALOJAMENTO DESTRUÍDO|DWELLING DESTROYED
-Value=7;ALOJAMENTO NÃO ENCONTRADO|DWELLING NOT FOUND
-Value=96;OUTRO|OTHER
+Value=3;AUSÊNCIA DE TODA A FAMÍLIA POR UM PERÍODO PROLONGADO|ENTIRE HOUSEHOLD ABSENT FOR EXTENDED PERIOD OF TIME
+Value=4;RECUSADO|REFUSED
+Value=5;ACOMODAÇÃO VAZIA OU ENDEREÇO QUE NÃO SEJA UMA ACOMODAÇÃO|DWELLING VACANT OR ADDRESS NOT A DWELLING
+Value=6;ACOMODAÇÃO DESTRUÍDA|DWELLING DESTROYED
+Value=7;ACOMODAÇÃO NÃO ENCONTRADA|DWELLING NOT FOUND
+Value=96;OUTROS|OTHER
 
 [Item]
-Label=Hora de fim da entrevista|Time of end of interview
+Label=Registre a hora|Time of end of interview
 Name=HH13
 Start=63
 Len=4
@@ -333,12 +333,12 @@ ZeroFill=Yes
 [ValueSet]
 Label=Língua do questionário
 Name=HH14_VST
-Value=1;INGLÊS|ENGLISH
+Value=1;PORTUGUES|ENGLISH
 Value=2;LÍNGUA 2|LANGUAGE 2
 Value=3;LÍNGUA 3|LANGUAGE 3
 
 [Item]
-Label=Língua da entrevista|Language of the Interview
+Label=Língua do inquérito.|Language of the Interview
 Name=HH15
 Start=68
 Len=1
@@ -346,15 +346,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua da entrevista
+Label=Língua do inquérito.
 Name=HH15_VST
-Value=1;INGLÊS|ENGLISH
+Value=1;PORTUGUES|ENGLISH
 Value=2;LÍNGUA 2|LANGUAGE 2
 Value=3;LÍNGUA 3|LANGUAGE 3
 Value=6;OUTRA LÍNGUA|OTHER LANGUAGE
 
 [Item]
-Label=Língua materna do respondente|Native language of the Respondent
+Label=Língua materna do(a) inquirido(a).|Native language of the Respondent
 Name=HH16
 Start=69
 Len=1
@@ -362,15 +362,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua materna do respondente
+Label=Língua materna do(a) inquirido(a).
 Name=HH16_VST
-Value=1;INGLÊS|ENGLISH
-Value=2;LÍNGUA 2|LANGUAGE 2
-Value=3;LÍNGUA 3|LANGUAGE 3
+Value=1;PORTUGUÊS|ENGLISH
+Value=2;CRIOLO FORRO|LANGUAGE 2
+Value=3;ANGOLAR|LANGUAGE 3
+Value=4;LING’LE
+Value=5;CRIOLO DE CABO -VERDE
 Value=6;OUTRA LÍNGUA|OTHER LANGUAGE
 
 [Item]
-Label=Utilização de tradutor|Translator used
+Label=Precisou de um tradutor para alguma parte deste questionário?|Translator used
 Name=HH17
 Start=70
 Len=1
@@ -378,11 +380,11 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização de tradutor
+Label=Precisou de um tradutor para alguma parte deste questionário?
 Name=HH17_VST
-Value=1;SIM, QUESTIONÁRIO COMPLETO|YES, ENTIRE QUESTIONNAIRE
-Value=2;SIM, PARTE DO QUESTIONÁRIO|YES, PART OF QUESTIONNAIRE
-Value=3;NÃO, NÃO UTILIZADO|NO, NOT USED
+Value=1;SIM, PARA TODO O QUESTIONÁRIO|YES, ENTIRE QUESTIONNAIRE
+Value=2;SIM, PARA ALGUMAS PARTES DO QUESTIONÁRIO|YES, PART OF QUESTIONNAIRE
+Value=3;NÃO, NÃO É NECESSÁRIO|NO, NOT USED
 
 [Item]
 Label=Número de ordem da criança selecionada|Rank number of the selected child
@@ -455,7 +457,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Lista para verificar o consentimento para entrevistar raparigas dos 15 aos 17 anos|Roster to check the consent for interview girls 15-17
+Label=Conforme mencionado acima, todas as informações obtidas permanecerão estritamente confidenciais e anônimas. Podemos investigar (nome(s) de meninas de 15 à 17 anos) mais tarde?|Roster to check the consent for interview girls 15-17
 Name=HH33X
 Start=81
 Len=1
@@ -464,7 +466,7 @@ Occurrences=50
 ZeroFill=Yes
 
 [ValueSet]
-Label=Lista para verificar o consentimento para entrevistar raparigas dos 15 aos 17 anos
+Label=Conforme mencionado acima, todas as informações obtidas permanecerão estritamente confidenciais e anônimas. Podemos investigar (nome(s) de meninas de 15 à 17 anos) mais tarde?
 Name=HH33X_VST
 Value=1;SIM, PERMISSÃO CONCEDIDA|YES, PERMISSION IS GIVEN
 Value=2;NÃO, PERMISSÃO NÃO CONCEDIDA|NO, PERMISSION IS NOT GIVEN
@@ -485,7 +487,7 @@ Value=2;NÃO para pelo menos uma rapariga dos 15-17 anos e SIM para pelo menos u
 Value=3;NÃO para todas as raparigas dos 15-17 anos|NO for all girls age 15-17
 
 [Item]
-Label=Lista para verificar o consentimento para entrevistar rapazes dos 15 aos 17 anos|Roster to check the consent for interview boys 15-17
+Label=Conforme mencionado acima, todas as informações obtidas permanecerão estritamente confidenciais e anônimas. Podemos investigar (nome(s) de garoto(s) de 15 à 17 anos) mais tarde?|Roster to check the consent for interview boys 15-17
 Name=HH39X
 Start=132
 Len=1
@@ -494,7 +496,7 @@ Occurrences=50
 ZeroFill=Yes
 
 [ValueSet]
-Label=Lista para verificar o consentimento para entrevistar rapazes dos 15 aos 17 anos
+Label=Conforme mencionado acima, todas as informações obtidas permanecerão estritamente confidenciais e anônimas. Podemos investigar (nome(s) de garoto(s) de 15 à 17 anos) mais tarde?
 Name=HH39X_VST
 Value=1;SIM, PERMISSÃO CONCEDIDA|YES, PERMISSION IS GIVEN
 Value=2;NÃO, PERMISSÃO NÃO CONCEDIDA|NO, PERMISSION IS NOT GIVEN
@@ -515,7 +517,7 @@ Value=2;NÃO para pelo menos um rapaz dos 15-17 anos e SIM para pelo menos um ra
 Value=3;NÃO para todos os rapazes dos 15-17 anos|NO for all boys age 15-17
 
 [Item]
-Label=Consentimento para o teste da qualidade da água|Consent for Water Quality Testing
+Label=Como parte deste inquerito, também estamos examinando a qualidade da sua água potável. Gostaríamos de realizar um teste simples em sua água potável. Um colega virá mais tarde para recolher amostras de água. Podemos realizar este teste?|Consent for Water Quality Testing
 Name=HH44
 Start=183
 Len=1
@@ -523,13 +525,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento para o teste da qualidade da água
+Label=Como parte deste inquerito, também estamos examinando a qualidade da sua água potável. Gostaríamos de realizar um teste simples em sua água potável. Um colega virá mais tarde para recolher amostras de água. Podemos realizar este teste?
 Name=HH44_VST
-Value=1;SIM, PERMISSÃO CONCEDIDA|YES, PERMISSION IS GIVEN
-Value=2;NÃO, PERMISSÃO NÃO CONCEDIDA|NO, PERMISSION IS NOT GIVEN
+Value=1;SIM, PERMISSÃO É DADA|YES, PERMISSION IS GIVEN
+Value=2;NÃO, A PERMISSÃO NÃO FOI CONCEDIDA|NO, PERMISSION IS NOT GIVEN
 
 [Item]
-Label=Respondente ao questionário do agregado familiar|Respondent to HH questionnaire
+Label=Nome e número da linha do INQUIRIDO do QUESTIONÁRIO AGREGADO: FAMILIAR NOME|Respondent to HH questionnaire
 Name=HH47
 Start=184
 Len=2
@@ -537,7 +539,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Respondente ao questionário do agregado familiar
+Label=Nome e número da linha do INQUIRIDO do QUESTIONÁRIO AGREGADO: FAMILIAR NOME
 Name=HH47_VST
 Value=1:50
 
@@ -660,14 +662,14 @@ Value=0;ZERO
 Value=1;UM|ONE
 
 [Item]
-Label=Introdução à listagem dos membros do agregado familiar|Introduction HH Listing
+Label=Antes de começar, diga-me por favor o nome de cada pessoa que vive habitualmente no agregado, começando pelo chefe do agregado..|Introduction HH Listing
 Name=INTROHL
 Start=204
 Len=1
 DataType=Alpha
 
 [ValueSet]
-Label=Introdução à listagem dos membros do agregado familiar
+Label=Antes de começar, diga-me por favor o nome de cada pessoa que vive habitualmente no agregado, começando pelo chefe do agregado..
 Name=INTROHL_VST
 Value=1;CONTINUAR|CONTINUE
 
@@ -719,7 +721,7 @@ Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Tem número de telefone pessoal ou do agregado familiar|Have personal phone number or phone number for the household
+Label=Você me disse que não há telefone na sua casa. Só para confirmar, você tem um número de telefone pessoal ou há um número de telefone para a casa?|Have personal phone number or phone number for the household
 Name=HH44DE
 Start=248
 Len=1
@@ -727,7 +729,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tem número de telefone pessoal ou do agregado familiar
+Label=Você me disse que não há telefone na sua casa. Só para confirmar, você tem um número de telefone pessoal ou há um número de telefone para a casa?
 Name=HH44DE_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -789,7 +791,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Relação de parentesco com o chefe do agregado familiar|Relationship to the head
+Label=Qual é a relação de parentesco de (nome) com o (chefe do agregado)?|Relationship to the head
 Name=HX3
 Start=38
 Len=2
@@ -797,7 +799,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Relação de parentesco com o chefe do agregado familiar
+Label=Qual é a relação de parentesco de (nome) com o (chefe do agregado)?
 Name=HX3_VST
 Value=1;CHEFE|HEAD
 Value=2;CÔNJUGE / COMPANHEIRO(A)|SPOUSE / PARTNER
@@ -817,7 +819,7 @@ Value=96;OUTRO (SEM PARENTESCO)|OTHER (NOT RELATED)
 Value=98;NÃO SABE|DK
 
 [Item]
-Label=Sexo|Sex
+Label=(Nome) é do sexo masculino ou feminino?|Sex
 Name=HX4
 Start=40
 Len=1
@@ -825,7 +827,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sexo
+Label=(Nome) é do sexo masculino ou feminino?
 Name=HX4_VST
 Value=1;MASCULINO|MALE
 Value=2;FEMININO|FEMALE
@@ -853,7 +855,7 @@ MaxRecords=50
 RecordLen=68
 
 [Item]
-Label=Número de ordem|Line number
+Label=Número de linha|Line number
 Name=HL1
 Start=16
 Len=2
@@ -861,7 +863,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de ordem
+Label=Número de linha
 Name=HL1_VST
 Value=1:50
 
@@ -923,7 +925,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Mês de nascimento|Month of birth
+Label=Qual é a data do nascimento (nome)?|Month of birth
 Name=HL5M
 Start=41
 Len=2
@@ -932,7 +934,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Mês de nascimento
+Label=Qual é a data do nascimento (nome)?
 Name=HL5M_VST
 Value=1;JANEIRO|JANUARY
 Value=2;FEVEREIRO|FEBRUARY
@@ -966,7 +968,7 @@ Value=9998;NÃO SABE|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade|Age
+Label=Qual é a idade de (nome)?|Age
 Name=HL6
 Start=47
 Len=2
@@ -974,7 +976,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade
+Label=Qual é a idade de (nome)?
 Name=HL6_VST
 Value=0:94
 Value=95;95+
@@ -1036,7 +1038,7 @@ Name=HL10_VST
 Value=0 1:50;NÃO ELEGÍVEL|NOT ELIGIBLE
 
 [Item]
-Label=Membro com idade dos 0 aos 17 anos|Member age 0-17
+Label=Idade 0-17 anos?|Member age 0-17
 Name=HL11
 Start=56
 Len=1
@@ -1044,13 +1046,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Membro com idade dos 0 aos 17 anos
+Label=Idade 0-17 anos?
 Name=HL11_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Mãe biológica está viva|Is natural mother alive
+Label=A mãe biológica de (nome) está viva?|Is natural mother alive
 Name=HL12
 Start=57
 Len=1
@@ -1058,7 +1060,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Mãe biológica está viva
+Label=A mãe biológica de (nome) está viva?
 Name=HL12_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1066,7 +1068,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Mãe biológica vive no agregado familiar|Does natural mother live in HH
+Label=A mãe biológica de (nome) vive neste agregado?|Does natural mother live in HH
 Name=HL13
 Start=58
 Len=1
@@ -1074,7 +1076,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Mãe biológica vive no agregado familiar
+Label=A mãe biológica de (nome) vive neste agregado?
 Name=HL13_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1095,7 +1097,7 @@ Value=1:50
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Onde vive a mãe biológica|Where does natural mother live
+Label=Onde vive a mãe biológica de (nome)?|Where does natural mother live
 Name=HL15
 Start=61
 Len=1
@@ -1103,17 +1105,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Onde vive a mãe biológica
+Label=Onde vive a mãe biológica de (nome)?
 Name=HL15_VST
 Value=1;NO ESTRANGEIRO|ABROAD
-Value=2;NOUTRO AGREGADO NA MESMA REGIÃO|IN ANOTHER HOUSEHOLD IN THE SAME REGION
-Value=3;NOUTRO AGREGADO NOUTRA REGIÃO|IN ANOTHER HOUSEHOLD IN ANOTHER REGION
-Value=4;INSTITUIÇÃO NESTE PAÍS|INSTITUTION IN THIS COUNTRY
+Value=2;NO OUTRO AGREGADO NO MESMO DISTRITO|IN ANOTHER HOUSEHOLD IN THE SAME REGION
+Value=3;NO OUTRO AGREGADO NO OUTRO DISTRITO|IN ANOTHER HOUSEHOLD IN ANOTHER REGION
+Value=4;NUMA INSTITUIÇÃO NO PAÍS|INSTITUTION IN THIS COUNTRY
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pai biológico está vivo|Is natural father alive
+Label=O pai biológico de (nome) está vivo?|Is natural father alive
 Name=HL16
 Start=62
 Len=1
@@ -1121,7 +1123,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pai biológico está vivo
+Label=O pai biológico de (nome) está vivo?
 Name=HL16_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1129,7 +1131,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pai biológico vive no agregado familiar|Does natural father live in HH
+Label=O pai biologico de (nome) vive neste agregado?|Does natural father live in HH
 Name=HL17
 Start=63
 Len=1
@@ -1137,7 +1139,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pai biológico vive no agregado familiar
+Label=O pai biologico de (nome) vive neste agregado?
 Name=HL17_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1158,7 +1160,7 @@ Value=1:50
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Onde vive o pai biológico|Where does natural father live
+Label=Onde vive o pai biológico de (nome)?|Where does natural father live
 Name=HL19
 Start=66
 Len=1
@@ -1166,12 +1168,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Onde vive o pai biológico
+Label=Onde vive o pai biológico de (nome)?
 Name=HL19_VST
 Value=1;NO ESTRANGEIRO|ABROAD
-Value=2;NOUTRO AGREGADO NA MESMA REGIÃO|IN ANOTHER HOUSEHOLD IN THE SAME REGION
-Value=3;NOUTRO AGREGADO NOUTRA REGIÃO|IN ANOTHER HOUSEHOLD IN ANOTHER REGION
-Value=4;INSTITUIÇÃO NESTE PAÍS|INSTITUTION IN THIS COUNTRY
+Value=2;NO OUTRO AGREGADO NAO MESMO DISTRITO|IN ANOTHER HOUSEHOLD IN THE SAME REGION
+Value=3;NO OUTRO AGREGADO NO OUTRO DISTRITO|IN ANOTHER HOUSEHOLD IN ANOTHER REGION
+Value=4;NUMA INSTITUIÇÃO NO PAÍS|INSTITUTION IN THIS COUNTRY
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -1198,7 +1200,7 @@ MaxRecords=50
 RecordLen=66
 
 [Item]
-Label=Número de ordem|Line number
+Label=Número de linha|Line number
 Name=ED1
 Start=16
 Len=2
@@ -1206,7 +1208,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de ordem
+Label=Número de linha
 Name=ED1_VST
 Value=1:50
 
@@ -1240,7 +1242,7 @@ Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Alguma vez frequentou a escola ou um programa de educação pré-escolar|Ever attended school or any Early Childhood Education programme
+Label=(Nome) já frequentou alguma vez uma escola ou uma instituição pré-escolar?|Ever attended school or any Early Childhood Education programme
 Name=ED4
 Start=41
 Len=1
@@ -1248,7 +1250,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez frequentou a escola ou um programa de educação pré-escolar
+Label=(Nome) já frequentou alguma vez uma escola ou uma instituição pré-escolar?
 Name=ED4_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1296,7 +1298,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Concluiu essa classe/ano|Ever completed that grade/year
+Label=O(a) (nome) concluiu esta (classe/ano)?|Ever completed that grade/year
 Name=ED6
 Start=45
 Len=1
@@ -1304,7 +1306,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Concluiu essa classe/ano
+Label=O(a) (nome) concluiu esta (classe/ano)?
 Name=ED6_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1341,7 +1343,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Frequentou a escola no ano letivo atual|Attended school during current school year
+Label=Atualmente (nome) esta a frequentar uma escola ou uma instituição pré-escolar?|Attended school during current school year
 Name=ED9
 Start=48
 Len=1
@@ -1349,7 +1351,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Frequentou a escola no ano letivo atual
+Label=Atualmente (nome) esta a frequentar uma escola ou uma instituição pré-escolar?
 Name=ED9_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1397,7 +1399,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Frequentou escola pública no ano letivo atual|Attended public school during current school year
+Label=(Nome) frequenta uma escola pública?|Attended public school during current school year
 Name=ED11
 Start=52
 Len=1
@@ -1405,7 +1407,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Frequentou escola pública no ano letivo atual
+Label=(Nome) frequenta uma escola pública?
 Name=ED11_VS1
 Value=1;GOVERNO / PÚBLICO|GOVT./ PUBLIC
 Value=2;ORG. RELIGIOSA|RELIGIOUS/ FAITH ORG.
@@ -1415,7 +1417,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Apoio para pagamento das propinas no ano letivo atual|School tuition support in the current school year
+Label=No ano letivo em corrente, (nome) recebeu algum apoio para o pagamento das propinas?|School tuition support in the current school year
 Name=ED12
 Start=53
 Len=1
@@ -1423,7 +1425,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Apoio para pagamento das propinas no ano letivo atual
+Label=No ano letivo em corrente, (nome) recebeu algum apoio para o pagamento das propinas?
 Name=ED12_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1431,7 +1433,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Apoio para propinas foi suficiente para cobrir os custos|School tuition support was sufficient for paying the costs
+Label=Acha que este apoio é suficiente para cobrir os custos das propinas de (nome)?|School tuition support was sufficient for paying the costs
 Name=ED12A
 Start=54
 Len=1
@@ -1439,7 +1441,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Apoio para propinas foi suficiente para cobrir os custos
+Label=Acha que este apoio é suficiente para cobrir os custos das propinas de (nome)?
 Name=ED12A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1447,18 +1449,18 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Entidade que concedeu o apoio para propinas|Tuition support provided
+Label=Quem forneceu o apoio às propinas de (nome)?|Tuition support provided
 Name=ED13
 Start=55
 Len=6
 DataType=Alpha
 
 [ValueSet]
-Label=Entidade que concedeu o apoio para propinas
+Label=Quem forneceu o apoio às propinas de (nome)?
 Name=ED13_VS1
-Value='A     ';GOVERNO / PÚBLICO|GOVT./ PUBLIC
-Value='B     ';ORG. RELIGIOSA|RELIGIOUS/ FAITH ORG.
-Value='C     ';PRIVADO|PRIVATE
+Value='A     ';GOVERNO / INSTITUIÇÃO PÚBLICA|GOVT./ PUBLIC
+Value='B     ';ORGANIZAÇÃO OU GRUPO RELIGIOSO|RELIGIOUS/ FAITH ORG.
+Value='C     ';ORGANIZAÇÃO PRIVADA( POR EXEMPLO, UMA ORGANIZAÇÃO NÃO GOVERNAMENTAL)|PRIVATE
 Value='X     ';OUTRO|OTHER
 Value='Z     ';NÃO SABE|DK
 Value='?     ';SEM RESPOSTA|NO RESPONSE
@@ -1547,7 +1549,7 @@ Name=ED13NR_VS1
 Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Apoio material no ano letivo atual|Material support in the current school year
+Label=No ano letivo corrente, (nome) recebeu algum apoio material ou dinheiro para comprar sapatos, cadernos, blocos de notas, uniformes escolares ou outros materiais escolares?|Material support in the current school year
 Name=ED14
 Start=61
 Len=1
@@ -1555,7 +1557,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Apoio material no ano letivo atual
+Label=No ano letivo corrente, (nome) recebeu algum apoio material ou dinheiro para comprar sapatos, cadernos, blocos de notas, uniformes escolares ou outros materiais escolares?
 Name=ED14_VS1
 Value=1;SIM, APENAS EM DINHEIRO|YES, CASH ONLY
 Value=2;SIM, APENAS EM ESPÉCIE|YES, IN KIND ONLY
@@ -1565,7 +1567,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Apoio material foi suficiente|Material support was sufficient
+Label=Acha que esse apoio é suficiente para os materiais escolares de (nome)?|Material support was sufficient
 Name=ED14A
 Start=62
 Len=1
@@ -1573,7 +1575,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Apoio material foi suficiente
+Label=Acha que esse apoio é suficiente para os materiais escolares de (nome)?
 Name=ED14A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1581,7 +1583,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Frequentou a escola no ano letivo anterior|Attended school during previous school year
+Label=Em algum momento do ano letivo anterior, (nome) frequentou uma escola ou uma escola ou uma instituição pré-escolar?|Attended school during previous school year
 Name=ED15
 Start=63
 Len=1
@@ -1589,7 +1591,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Frequentou a escola no ano letivo anterior
+Label=Em algum momento do ano letivo anterior, (nome) frequentou uma escola ou uma escola ou uma instituição pré-escolar?
 Name=ED15_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1645,7 +1647,7 @@ Required=No
 RecordLen=80
 
 [Item]
-Label=Religião do chefe do agregado familiar|Religion of household head
+Label=Qual é a religião de (nome do chefe do agregado em HL2)?|Religion of household head
 Name=HC1A
 Start=16
 Len=1
@@ -1653,17 +1655,20 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Religião do chefe do agregado familiar
+Label=Qual é a religião de (nome do chefe do agregado em HL2)?
 Name=HC1A_VS1
-Value=1;RELIGIÃO 1|RELIGION 1
-Value=2;RELIGIÃO 2|RELIGION 2
-Value=3;RELIGIÃO 3|RELIGION 3
-Value=6;OUTRA RELIGIÃO|OTHER RELIGION
-Value=7;SEM RELIGIÃO|NO RELIGION
+Value=1;CATÓLICA|RELIGION 1
+Value=2;EVANGELICA / ASSEMBLEIA DE DEUS|RELIGION 2
+Value=3;ADVENTISTA|RELIGION 3
+Value=4;DEUS É AMOR
+Value=5;TESTEMUNHA DE JEOVA
+Value=6;MANÁ|OTHER RELIGION
+Value=7;NOVA APOSTÓLICA|NO RELIGION
+Value=8;UNIVERSAL REINO DE DEUS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Língua do chefe do agregado familiar|Language of household head
+Label=Qual é a língua materna do (nome do chefe do agregado em HL2)?|Language of household head
 Name=HC1B
 Start=17
 Len=1
@@ -1671,12 +1676,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Língua do chefe do agregado familiar
+Label=Qual é a língua materna do (nome do chefe do agregado em HL2)?
 Name=HC1B_VS1
-Value=1;LÍNGUA 1|LANGUAGE 1
-Value=2;LÍNGUA 2|LANGUAGE 2
-Value=3;LÍNGUA 3|LANGUAGE 3
-Value=6;OUTRA LÍNGUA|OTHER LANGUAGE
+Value=1;PORTUGUÊS|LANGUAGE 1
+Value=2;CRIOLO FORRO|LANGUAGE 2
+Value=3;ANGUÉNÉ|LANGUAGE 3
+Value=4;LUNG’LÉ
+Value=5;CRIOLO CABO-VERDIANO
+Value=6;GESTUAL|OTHER LANGUAGE
+Value=7;FRANCÊS
+Value=8;INGLÊS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1697,7 +1706,7 @@ Value=6;OUTRO|OTHER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de divisões utilizadas para dormir|Number of rooms used for sleeping
+Label=Neste agregado familiar, quantos compartimentos são utilizados para dormir?|Number of rooms used for sleeping
 Name=HC3
 Start=19
 Len=2
@@ -1705,13 +1714,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de divisões utilizadas para dormir
+Label=Neste agregado familiar, quantos compartimentos são utilizados para dormir?
 Name=HC3_VST
 Value=1:90
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Material principal do pavimento|Main material of floor
+Label=Material predominante do piso do alojamento.|Main material of floor
 Name=HC4
 Start=21
 Len=2
@@ -1719,21 +1728,22 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Material principal do pavimento
+Label=Material predominante do piso do alojamento.
 Name=HC4_VST
-Value=11;PAVIMENTO NATURAL: TERRA / AREIA|NATURAL FLOOR: EARTH/ SAND
+Value=11;PISO NATURAL: TERRA BATIDA|NATURAL FLOOR: EARTH/ SAND
 Value=12;PAVIMENTO NATURAL: ESTRUME|NATURAL FLOOR: DUNG
-Value=21;PAVIMENTO RUDIMENTAR: TÁBUAS DE MADEIRA|RUDIMENTARY FLOOR: WOOD PLANKS
-Value=22;PAVIMENTO RUDIMENTAR: PALMA / BAMBU|RUDIMENTARY FLOOR: PALM / BAMBOO
-Value=31;PAVIMENTO ACABADO: PARQUÉ OU MADEIRA ENVERNIZADA|FINISHED FLOOR: PARQUET OR POLISHED WOOD
-Value=32;PAVIMENTO ACABADO: VINIL OU TIRAS DE ASFALTO|FINISHED FLOOR: VINYL OR ASPHALT STRIPS
-Value=33;PAVIMENTO ACABADO: MOSAICOS CERÂMICOS|FINISHED FLOOR: CERAMIC TILES
-Value=34;PAVIMENTO ACABADO: CIMENTO|FINISHED FLOOR: CEMENT
-Value=35;PAVIMENTO ACABADO: ALCATIFA|FINISHED FLOOR: CARPET
-Value=96;OUTRO|OTHER
+Value=13;PISO NATURAL: AREIA
+Value=21;PISO RUDIMENTAR: TÁBUAS DE MADEIRA|RUDIMENTARY FLOOR: WOOD PLANKS
+Value=22;PISO RUDIMENTAR: PALMEIRA / BAMBU|RUDIMENTARY FLOOR: PALM / BAMBOO
+Value=31;PISO MELHORADO: TACOS DE MADEIRA OU MADEIRA POLIDA|FINISHED FLOOR: PARQUET OR POLISHED WOOD
+Value=32;TIRAS DE VINIL OU DE ASFALTO|FINISHED FLOOR: VINYL OR ASPHALT STRIPS
+Value=33;MOSAICO|FINISHED FLOOR: CERAMIC TILES
+Value=34;CIMENTO|FINISHED FLOOR: CEMENT
+Value=35;TAPETE|FINISHED FLOOR: CARPET
+Value=96;OUTROS|OTHER
 
 [Item]
-Label=Material principal do telhado|Main material of roof
+Label=Material predominante da cobertura.|Main material of roof
 Name=HC5
 Start=23
 Len=2
@@ -1741,25 +1751,25 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Material principal do telhado
+Label=Material predominante da cobertura.
 Name=HC5_VST
-Value=11;SEM TELHADO|NO ROOF
-Value=12;COBERTURA NATURAL: COLMO / FOLHA DE PALMEIRA|NATURAL ROOFING: THATCH / PALM LEAF
-Value=13;COBERTURA NATURAL: TORRÕES DE TERRA|NATURAL ROOFING: SOD
-Value=21;COBERTURA RUDIMENTAR: ESTEIRA RÚSTICA|RUDIMENTARY ROOFING: RUSTIC MAT
-Value=22;COBERTURA RUDIMENTAR: PALMA / BAMBU|RUDIMENTARY ROOFING: PALM / BAMBOO
+Value=11;SEM TETO|NO ROOF
+Value=12;MATERIAL NATURAL: PALHA / PAVO|NATURAL ROOFING: THATCH / PALM LEAF
+Value=13;MATERIAL NATURAL: ERVAS|NATURAL ROOFING: SOD
+Value=21;COBERTURA RUDIMENTAR: ESTEIRA|RUDIMENTARY ROOFING: RUSTIC MAT
+Value=22;COBERTURA RUDIMENTAR: PALMIERA / BAMBU|RUDIMENTARY ROOFING: PALM / BAMBOO
 Value=23;COBERTURA RUDIMENTAR: TÁBUAS DE MADEIRA|RUDIMENTARY ROOFING: WOOD PLANKS
-Value=24;COBERTURA RUDIMENTAR: CARTÃO|RUDIMENTARY ROOFING: CARDBOARD
-Value=31;COBERTURA ACABADA: METAL / CHAPA DE ZINCO|FINISHED ROOFING: METAL / TIN
-Value=32;COBERTURA ACABADA: MADEIRA|FINISHED ROOFING: WOOD
-Value=33;COBERTURA ACABADA: CALAMINA / FIBROCIMENTO|FINISHED ROOFING: CALAMINE / CEMENT FIBRE
-Value=34;COBERTURA ACABADA: TELHAS CERÂMICAS|FINISHED ROOFING: CERAMIC TILES
-Value=35;COBERTURA ACABADA: CIMENTO|FINISHED ROOFING: CEMENT
-Value=36;COBERTURA ACABADA: TELHAS ASFÁLTICAS|FINISHED ROOFING: ROOFING SHINGLES
+Value=24;COBERTURA RUDIMENTAR: PAPELÃO|RUDIMENTARY ROOFING: CARDBOARD
+Value=31;COBERTURA MELHORADA: CHAPAS DE ZINCO|FINISHED ROOFING: METAL / TIN
+Value=32;COBERTURA MELHORADA: MADEIRA|FINISHED ROOFING: WOOD
+Value=33;COBERTURA MELHORADA: LUSALITE / FIBRA DE CIMENTO|FINISHED ROOFING: CALAMINE / CEMENT FIBRE
+Value=34;COBERTURA MELHORADA: TELHAS CERÂMICAS|FINISHED ROOFING: CERAMIC TILES
+Value=35;COBERTURA MELHORADA: CIMENTO|FINISHED ROOFING: CEMENT
+Value=36;COBERTURA MELHORADA: COBERTURA DE TELHAS|FINISHED ROOFING: ROOFING SHINGLES
 Value=96;OUTRO|OTHER
 
 [Item]
-Label=Material principal das paredes exteriores|Main material of exterior wall
+Label=Material principal das paredes externas do alojamento.|Main material of exterior wall
 Name=HC6
 Start=25
 Len=2
@@ -1767,27 +1777,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Material principal das paredes exteriores
+Label=Material principal das paredes externas do alojamento.
 Name=HC6_VST
 Value=11;SEM PAREDES|NO WALLS
-Value=12;PAREDES NATURAIS: CANA / PALMA / TRONCOS|NATURAL WALLS: CANE / PALM / TRUNKS
-Value=13;PAREDES NATURAIS: TERRA|NATURAL WALLS: DIRT
-Value=21;PAREDES RUDIMENTARES: BAMBU COM LAMA|RUDIMENTARY WALLS: BAMBOO WITH MUD
-Value=22;PAREDES RUDIMENTARES: PEDRA COM LAMA|RUDIMENTARY WALLS: STONE WITH MUD
-Value=23;PAREDES RUDIMENTARES: ADOBE SEM REBOCO|RUDIMENTARY WALLS: UNCOVERED ADOBE
-Value=24;PAREDES RUDIMENTARES: CONTRAPLACADO|RUDIMENTARY WALLS: PLYWOOD
-Value=25;PAREDES RUDIMENTARES: CARTÃO|RUDIMENTARY WALLS: CARDBOARD
-Value=26;PAREDES RUDIMENTARES: MADEIRA REUTILIZADA|RUDIMENTARY WALLS: REUSED WOOD
-Value=31;PAREDES ACABADAS: CIMENTO|FINISHED WALLS: CEMENT
-Value=32;PAREDES ACABADAS: PEDRA COM CAL / CIMENTO|FINISHED WALLS: STONE WITH LIME / CEMENT
-Value=33;PAREDES ACABADAS: TIJOLOS|FINISHED WALLS: BRICKS
-Value=34;PAREDES ACABADAS: BLOCOS DE CIMENTO|FINISHED WALLS: CEMENT BLOCKS
-Value=35;PAREDES ACABADAS: ADOBE REBOCADO|FINISHED WALLS: COVERED ADOBE
-Value=36;PAREDES ACABADAS: TÁBUAS / RIPAS DE MADEIRA|FINISHED WALLS: WOOD PLANKS / SHINGLES
+Value=12;PAREDES NATURAIS: PALMEIRA / TRONCOS|NATURAL WALLS: CANE / PALM / TRUNKS
+Value=13;PAREDES NATURAIS: BARRO|NATURAL WALLS: DIRT
+Value=21;PAREDES RUDIMENTAR: BAMBÚ COM BARRO|RUDIMENTARY WALLS: BAMBOO WITH MUD
+Value=22;PAREDES RUDIMENTAR: PEDRA COM BARRO|RUDIMENTARY WALLS: STONE WITH MUD
+Value=23;PAREDES RUDIMENTAR: ADOBE SEM REVESTIMENTO / BANCO|RUDIMENTARY WALLS: UNCOVERED ADOBE
+Value=24;PAREDES RUDIMENTAR: CONTRAPLACADO|RUDIMENTARY WALLS: PLYWOOD
+Value=25;PAREDES RUDIMENTAR: PAPELÃO|RUDIMENTARY WALLS: CARDBOARD
+Value=26;PAREDES RUDIMENTAR: MADEIRA RECICLADA|RUDIMENTARY WALLS: REUSED WOOD
+Value=31;PAREDES MELHORADAS: CIMENTO|FINISHED WALLS: CEMENT
+Value=32;PAREDES MELHORADAS: PEDRA COM CAL / CIMENTO|FINISHED WALLS: STONE WITH LIME / CEMENT
+Value=33;PAREDES MELHORADAS: TIJOLOS|FINISHED WALLS: BRICKS
+Value=34;PAREDES MELHORADAS: BLOCOS DE CIMENTO|FINISHED WALLS: CEMENT BLOCKS
+Value=35;PAREDES MELHORADAS: ADOBE / BANCO REVESTIDO|FINISHED WALLS: COVERED ADOBE
+Value=36;PAREDES MELHORADAS: TABUAS DE MADEIRA|FINISHED WALLS: WOOD PLANKS / SHINGLES
 Value=96;OUTRO|OTHER
 
 [Item]
-Label=O agregado familiar possui: Telefone fixo|Household have: Fixed telephone line
+Label=Neste agregado familiar tem: Telefone fixo?|Household have: Fixed telephone line
 Name=HC7A
 Start=27
 Len=1
@@ -1795,14 +1805,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Telefone fixo
+Label=Neste agregado familiar tem: Telefone fixo?
 Name=HC7A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui: Rádio|Household have: Radio
+Label=Neste agregado familiar tem: Rádio?|Household have: Radio
 Name=HC7B
 Start=28
 Len=1
@@ -1810,14 +1820,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Rádio
+Label=Neste agregado familiar tem: Rádio?
 Name=HC7B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui: Artigos específicos do país que não utilizam eletricidade|Household have: Country Specific Items That Do Not Run On Electricity
+Label=Neste agregado familiar tem: Mesa de Madeira?|Household have: Country Specific Items That Do Not Run On Electricity
 Name=HC7C
 Start=29
 Len=1
@@ -1825,14 +1835,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Artigos específicos do país que não utilizam eletricidade
+Label=Neste agregado familiar tem: Mesa de Madeira?
 Name=HC7C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar tem eletricidade|Household have electricity
+Label=No seu alojamento tem eletricidade?|Household have electricity
 Name=HC8
 Start=30
 Len=1
@@ -1840,29 +1850,29 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar tem eletricidade
+Label=No seu alojamento tem eletricidade?
 Name=HC8_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Fonte de eletricidade do agregado familiar|Source of electricity for the household
+Label=Qual fonte de eletricidade é utilizada neste agregado familiar?|Source of electricity for the household
 Name=HC8A
 Start=31
 Len=10
 DataType=Alpha
 
 [ValueSet]
-Label=Fonte de eletricidade do agregado familiar
+Label=Qual fonte de eletricidade é utilizada neste agregado familiar?
 Name=HC8A_VS1
-Value='A         ';REDE NACIONAL / INTERLIGADA|NATIONAL / INTERCONNECTED GRID
-Value='B         ';MINIRREDE LOCAL|LOCAL MINI GRID
-Value='C         ';SISTEMA SOLAR DOMÉSTICO|SOLAR HOME SYSTEM
-Value='D         ';LANTERNA SOLAR|SOLAR LANTERN
-Value='E         ';GERADOR ELÉTRICO|ELECTRIC GENERATOR
-Value='F         ';BATERIA RECARREGÁVEL|RECHARGEABLE BATTERY
-Value='G         ';PILHA SECA / LANTERNA|DRY CELL BATTERY / TORCH
+Value='A         ';REDE NACIONAL / INTERCONECTADA|NATIONAL / INTERCONNECTED GRID
+Value='B         ';FORA DA REDE: MINI REDE LOCAL|LOCAL MINI GRID
+Value='C         ';FORA DA REDE: SISTEMA SOLAR DOMÉSTICO|SOLAR HOME SYSTEM
+Value='D         ';FORA DA REDE: LANTERNA SOLAR|SOLAR LANTERN
+Value='E         ';FORA DA REDE: GERADOR ELÉTRICO|ELECTRIC GENERATOR
+Value='F         ';FORA DA REDE: BATERIA RECARREGÁVEL|RECHARGEABLE BATTERY
+Value='G         ';FORA DA REDE: BATERIA SECA / LANTERNA|DRY CELL BATTERY / TORCH
 Value='X         ';OUTRO|OTHER
 Value='Z         ';NÃO SABE|DK
 Value='?         ';SEM RESPOSTA|NO RESPONSE
@@ -2008,7 +2018,7 @@ Value=' '
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Fonte de eletricidade mais utilizada|Most used source of electricity
+Label=Qual é a fonte de eletricidade mais utilizada neste agregado familiar?|Most used source of electricity
 Name=HC8B
 Start=41
 Len=2
@@ -2016,21 +2026,21 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Fonte de eletricidade mais utilizada
+Label=Qual é a fonte de eletricidade mais utilizada neste agregado familiar?
 Name=HC8B_VS1
-Value=11;REDE NACIONAL / INTERLIGADA|NATIONAL / INTERCONNECTED GRID
-Value=21;MINIRREDE LOCAL|LOCAL MINI GRID
-Value=31;SISTEMA SOLAR DOMÉSTICO|SOLAR HOME SYSTEM
-Value=32;LANTERNA SOLAR|SOLAR LANTERN
-Value=41;GERADOR ELÉTRICO|ELECTRIC GENERATOR
-Value=51;BATERIA RECARREGÁVEL|RECHARGEABLE BATTERY
-Value=52;PILHA SECA / LANTERNA|DRY CELL BATTERY / TORCH
+Value=11;REDE NACIONAL / INTERCONECTADA|NATIONAL / INTERCONNECTED GRID
+Value=21;FORA DA REDE: MINI REDE LOCAL|LOCAL MINI GRID
+Value=31;FORA DA REDE: SISTEMA SOLAR DOMÉSTICO|SOLAR HOME SYSTEM
+Value=32;FORA DA REDE: LANTERNA SOLAR|SOLAR LANTERN
+Value=41;FORA DA REDE: GERADOR ELÉTRICO|ELECTRIC GENERATOR
+Value=51;FORA DA REDE: BATERIA RECARREGÁVEL|RECHARGEABLE BATTERY
+Value=52;FORA DA REDE: BATERIA SECA / LANTERNA|DRY CELL BATTERY / TORCH
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui: Televisão|Household have: Television
+Label=Neste agregado familiar tem: Televisão?|Household have: Television
 Name=HC9A
 Start=43
 Len=1
@@ -2038,14 +2048,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Televisão
+Label=Neste agregado familiar tem: Televisão?
 Name=HC9A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui: Frigorífico|Household have: Refrigerator
+Label=Neste agregado familiar tem: Frigorífico?|Household have: Refrigerator
 Name=HC9B
 Start=44
 Len=1
@@ -2053,14 +2063,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Frigorífico
+Label=Neste agregado familiar tem: Frigorífico?
 Name=HC9B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui: Artigos específicos do país que utilizam eletricidade|Household have: Country Specific Items That Run On Electricity
+Label=Neste agregado familiar tem: Ar condicionado?|Household have: Country Specific Items That Run On Electricity
 Name=HC9C
 Start=45
 Len=1
@@ -2068,14 +2078,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui: Artigos específicos do país que utilizam eletricidade
+Label=Neste agregado familiar tem: Ar condicionado?
 Name=HC9C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Relógio de pulso|Any member of household own: Wristwatch
+Label=Algum membro do seu agregado familiar possui: Relogio de Pulso?|Any member of household own: Wristwatch
 Name=HC10A
 Start=46
 Len=1
@@ -2083,14 +2093,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Relógio de pulso
+Label=Algum membro do seu agregado familiar possui: Relogio de Pulso?
 Name=HC10A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Bicicleta|Any member of household own: Bicycle
+Label=Algum membro do seu agregado familiar possui: Bicicleta?|Any member of household own: Bicycle
 Name=HC10B
 Start=47
 Len=1
@@ -2098,14 +2108,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Bicicleta
+Label=Algum membro do seu agregado familiar possui: Bicicleta?
 Name=HC10B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Motociclo ou motorizada|Any member of household own: Motorcycle or scooter
+Label=Algum membro do seu agregado familiar possui: Motorizada?|Any member of household own: Motorcycle or scooter
 Name=HC10C
 Start=48
 Len=1
@@ -2113,14 +2123,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Motociclo ou motorizada
+Label=Algum membro do seu agregado familiar possui: Motorizada?
 Name=HC10C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Carroça de tração animal|Any member of household own: Animal-drawn cart
+Label=Algum membro do seu agregado familiar possui: Carroça puxada por um animal?|Any member of household own: Animal-drawn cart
 Name=HC10D
 Start=49
 Len=1
@@ -2128,14 +2138,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Carroça de tração animal
+Label=Algum membro do seu agregado familiar possui: Carroça puxada por um animal?
 Name=HC10D_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Automóvel, camião ou carrinha|Any member of household own: Car, truck or van
+Label=Algum membro do seu agregado familiar possui: Carro, camião ou um carrinha?|Any member of household own: Car, truck or van
 Name=HC10E
 Start=50
 Len=1
@@ -2143,14 +2153,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Automóvel, camião ou carrinha
+Label=Algum membro do seu agregado familiar possui: Carro, camião ou um carrinha?
 Name=HC10E_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Barco a motor|Any member of household own: Boat with motor
+Label=Algum membro do seu agregado familiar possui: Barco/Canoa a motor?|Any member of household own: Boat with motor
 Name=HC10F
 Start=51
 Len=1
@@ -2158,14 +2168,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Barco a motor
+Label=Algum membro do seu agregado familiar possui: Barco/Canoa a motor?
 Name=HC10F_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui: Artigos específicos do país|Any member of household own: Country Specific Items
+Label=Algum membro do seu agregado familiar possui: Canoa sem motor?|Any member of household own: Country Specific Items
 Name=HC10G
 Start=52
 Len=1
@@ -2173,14 +2183,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui: Artigos específicos do país
+Label=Algum membro do seu agregado familiar possui: Canoa sem motor?
 Name=HC10G_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui computador|Any member have a computer
+Label=Algum membro deste agregado familiar tem computador, computador portátil, tablet?|Any member have a computer
 Name=HC11
 Start=53
 Len=1
@@ -2188,14 +2198,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui computador
+Label=Algum membro deste agregado familiar tem computador, computador portátil, tablet?
 Name=HC11_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui telemóvel|Any member have a mobile telephone
+Label=Algum membro deste agregado familiar tem telemóvel?|Any member have a mobile telephone
 Name=HC12
 Start=54
 Len=1
@@ -2203,14 +2213,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui telemóvel
+Label=Algum membro deste agregado familiar tem telemóvel?
 Name=HC12_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui smartphone|Any member have a smart telephone
+Label=Algum membro do seu agregado familiar possui smartphone?|Any member have a smart telephone
 Name=HC12A
 Start=55
 Len=1
@@ -2218,14 +2228,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui smartphone
+Label=Algum membro do seu agregado familiar possui smartphone?
 Name=HC12A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Acesso à Internet em casa|Internet access at home
+Label=Tem acesso à Internet em casa?|Internet access at home
 Name=HC13
 Start=56
 Len=1
@@ -2233,14 +2243,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Acesso à Internet em casa
+Label=Tem acesso à Internet em casa?
 Name=HC13_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Acesso à Internet através de smartphone|Internet access via smart phone
+Label=O/A senhor /a indicou que um membro do seu agregado familiar possui um smartphone e que não tem acesso à Internet em casa. Só para confirmar, o smartphone consegue aceder à Internet quando é utilizado em casa?|Internet access via smart phone
 Name=HC13B
 Start=57
 Len=1
@@ -2248,15 +2258,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Acesso à Internet através de smartphone
+Label=O/A senhor /a indicou que um membro do seu agregado familiar possui um smartphone e que não tem acesso à Internet em casa. Só para confirmar, o smartphone consegue aceder à Internet quando é utilizado em casa?
 Name=HC13B_VS1
-Value=1;SIM, O SMARTPHONE PODE ACEDER À INTERNET EM CASA|YES, SMART PHONE CAN ACCESS INTERNET AT HOME
-Value=2;NÃO, O SMARTPHONE NÃO PODE ACEDER À INTERNET EM CASA|NO, SMARTPHONE CANNOT ACCESS INTERNET AT HOME
-Value=8;NÃO SABE SE O SMARTPHONE PODE ACEDER À INTERNET EM CASA|DK IF SMARTPHONE CAN ACCESS INTERNET AT HOME
+Value=1;OUI, SIM, O SMARTPHONE PERMITE ACESSO À INTERNET EM CASA|YES, SMART PHONE CAN ACCESS INTERNET AT HOME
+Value=2;NÃO, O SMARTPHONE NÃO PERMITE ACESSO À INTERNET EM CASA|NO, SMARTPHONE CANNOT ACCESS INTERNET AT HOME
+Value=8;NÃO SABE SE O SMARTPHONE TEM ACESSO À INTERNET EM CASA|DK IF SMARTPHONE CAN ACCESS INTERNET AT HOME
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar é proprietário da habitação|Household owns the dwelling
+Label=O/a senhor/a, ou algum outro membro que vive neste agregado é proprietário deste alojamento?|Household owns the dwelling
 Name=HC14
 Start=58
 Len=1
@@ -2264,15 +2274,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar é proprietário da habitação
+Label=O/a senhor/a, ou algum outro membro que vive neste agregado é proprietário deste alojamento?
 Name=HC14_VST
-Value=1;PRÓPRIO|OWN
-Value=2;ARRENDADO|RENT
+Value=1;PROPRIETÁRIO|OWN
+Value=2;INQUILINO|RENT
 Value=6;OUTRO|OTHER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro possui terras para uso agrícola|Any household member own land that can be used for agriculture
+Label=Algum membro deste agregado familiar possui terras que possam ser utilizadas para a agricultura?|Any household member own land that can be used for agriculture
 Name=HC15
 Start=59
 Len=1
@@ -2280,14 +2290,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro possui terras para uso agrícola
+Label=Algum membro deste agregado familiar possui terras que possam ser utilizadas para a agricultura?
 Name=HC15_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Hectares de terras agrícolas pertencentes aos membros do agregado familiar|Hectares of agricultural land members of household owns
+Label=Quantos hectares de terras agrícolas os membros do seu agregado familiar possuem?|Hectares of agricultural land members of household owns
 Name=HC16
 Start=60
 Len=2
@@ -2295,15 +2305,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Hectares de terras agrícolas pertencentes aos membros do agregado familiar
+Label=Quantos hectares de terras agrícolas os membros do seu agregado familiar possuem?
 Name=HC16_VST
 Value=0:94
-Value=95;95+
+Value=95;95 OU MAIS|95+
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui animais|Household own any animals
+Label=Este agregado familiar possui gado, rebanhos, outros animais de criação ou aves de capoeira?|Household own any animals
 Name=HC17
 Start=62
 Len=1
@@ -2311,14 +2321,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui animais
+Label=Este agregado familiar possui gado, rebanhos, outros animais de criação ou aves de capoeira?
 Name=HC17_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Vacas leiteiras ou touros|Milk cows or bulls
+Label=Vacas leiteiras ou bois?|Milk cows or bulls
 Name=HC18A
 Start=63
 Len=2
@@ -2326,7 +2336,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Vacas leiteiras ou touros
+Label=Vacas leiteiras ou bois?
 Name=HC18A_VS1
 Value=0:94
 Value=95;95+
@@ -2334,7 +2344,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outros bovinos|Other cattle
+Label=Outro gado?|Other cattle
 Name=HC18B
 Start=65
 Len=2
@@ -2342,7 +2352,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outros bovinos
+Label=Outro gado?
 Name=HC18B_VS1
 Value=0:94
 Value=95;95+
@@ -2430,7 +2440,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outros animais específicos do país|Country Specific Additions
+Label=Coelho?|Country Specific Additions
 Name=HC18H
 Start=77
 Len=2
@@ -2438,7 +2448,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outros animais específicos do país
+Label=Coelho?
 Name=HC18H_VS1
 Value=0:94
 Value=95;95+
@@ -2446,7 +2456,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro do agregado familiar possui conta bancária|Any household member own bank account
+Label=Algum membro deste agregado familiar tem uma conta bancaria?|Any household member own bank account
 Name=HC19
 Start=79
 Len=1
@@ -2454,14 +2464,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro do agregado familiar possui conta bancária
+Label=Algum membro deste agregado familiar tem uma conta bancaria?
 Name=HC19_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Algum membro realiza transações financeiras por telemóvel|Any household member makes financial transactions via mobile phone
+Label=Algum membro deste agregado familiar utiliza um telemóvel para efetuar transações financeiras, tais como enviar ou receber dinheiro, pagar contas, comprar bens ou serviços ou receber salários, seja através do seu banco, seja através de um serviço móvel,…|Any household member makes financial transactions via mobile phone
 Name=HC20
 Start=80
 Len=1
@@ -2469,7 +2479,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Algum membro realiza transações financeiras por telemóvel
+Label=Algum membro deste agregado familiar utiliza um telemóvel para efetuar transações financeiras, tais como enviar ou receber dinheiro, pagar contas, comprar bens ou serviços ou receber salários, seja através do seu banco, seja através de um serviço móvel,…
 Name=HC20_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2483,7 +2493,7 @@ Required=No
 RecordLen=32
 
 [Item]
-Label=Tipo de fogão mais utilizado para cozinhar|Type of cookstove mainly used for cooking
+Label=Que tipo de fogão o seu agregado familiar utiliza normalmente para cozinhar, incluindo para cozer alimentos, preparar chá ou café, ferver água para beber?|Type of cookstove mainly used for cooking
 Name=EU1
 Start=16
 Len=2
@@ -2491,20 +2501,20 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de fogão mais utilizado para cozinhar
+Label=Que tipo de fogão o seu agregado familiar utiliza normalmente para cozinhar, incluindo para cozer alimentos, preparar chá ou café, ferver água para beber?
 Name=EU1_VS1
 Value=1;FOGÃO SOLAR (ENERGIA TÉRMICA, NÃO PAINÉIS SOLARES)|SOLAR COOKER (THERMAL ENERGY, NOT SOLAR PANELS)
-Value=2;FOGÃO ELÉTRICO|ELECTRIC STOVE
+Value=2;FOGÃO ELECTRICO|ELECTRIC STOVE
 Value=3;FOGÃO A GÁS NATURAL CANALIZADO|PIPED NATURAL GAS STOVE
-Value=4;FOGÃO A BIOGÁS|BIOGAS STOVE
-Value=5;FOGÃO A GÁS DE PETRÓLEO LIQUEFEITO (GPL) / GÁS DE COZINHA|LIQUEFIED PETROLEUM GAS (LPG)/ COOKING GAS STOVE
-Value=6;FOGÃO A COMBUSTÍVEL SÓLIDO DE FABRICO INDUSTRIAL|MANUFACTURED SOLID FUEL STOVE
-Value=7;FOGÃO TRADICIONAL A COMBUSTÍVEL SÓLIDO (NÃO INDUSTRIAL)|TRADITIONAL SOLID FUEL STOVE (NON-MANUFACTURED)
+Value=4;FOGÃO A BIOGAZ|BIOGAS STOVE
+Value=5;FOGÃO A GÁS GPL / GÁS DE COZINHA|LIQUEFIED PETROLEUM GAS (LPG)/ COOKING GAS STOVE
+Value=6;FOGÃO DE PETÓLEO|MANUFACTURED SOLID FUEL STOVE
+Value=7;FOGÃO TRADICIONAL A COMBUSTÍVEL SÓLIDO (NÃO FABRICADO)|TRADITIONAL SOLID FUEL STOVE (NON-MANUFACTURED)
 Value=8;FOGÃO A COMBUSTÍVEL LÍQUIDO|LIQUID FUEL STOVE
-Value=9;BRASEIRO MÓVEL|MOVEABLE FIREPAN
-Value=10;FOGÃO DE TRÊS PEDRAS / FOGO ABERTO|THREE STONE STOVE / OPEN FIRE
+Value=9;FOGAREIRO|MOVEABLE FIREPAN
+Value=10;FOGÃO AR LIVRE|THREE STONE STOVE / OPEN FIRE
 Value=96;OUTRO|OTHER
-Value=97;NÃO SE COZINHA NO AGREGADO|NO FOOD COOKED IN HOUSEHOLD
+Value=97;NÃO SE COZINHAM ALIMENTOS NO AGREGADO FAMILIAR|NO FOOD COOKED IN HOUSEHOLD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2526,7 +2536,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tipo de fonte de energia utilizada para cozinhar|Type of energy source for cookstove
+Label=Que tipo de combustível ou fonte de energia é utilizado neste fogão?|Type of energy source for cookstove
 Name=EU4
 Start=20
 Len=2
@@ -2534,22 +2544,23 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de fonte de energia utilizada para cozinhar
+Label=Que tipo de combustível ou fonte de energia é utilizado neste fogão?
 Name=EU4_VS1
 Value=1;ÁLCOOL / ETANOL|ALCOHOL / ETHANOL
-Value=2;GASOLINA / GASÓLEO (NÃO EM GERADOR)|GASOLINE / DIESEL (NOT IN GENERATOR)
-Value=3;QUEROSENE / PARAFINA|KEROSENE / PARAFFIN
-Value=4;CARVÃO MINERAL / LENHITE NÃO PROCESSADO|COAL / LIGNITE UNPROCESSED
+Value=2;GASOLINA / GASÓLEO|GASOLINE / DIESEL (NOT IN GENERATOR)
+Value=3;PETRÓLEO / PARAFINA|KEROSENE / PARAFFIN
+Value=4;CARVÃO|COAL / LIGNITE UNPROCESSED
 Value=5;BRIQUETES / PELLETS DE CARVÃO MINERAL / LENHITE|COAL / LIGNITE BRIQUETTES / PELLETS
-Value=6;CARVÃO VEGETAL NÃO PROCESSADO|CHARCOAL UNPROCESSED
+Value=6;CARVÃO VEGETAL|CHARCOAL UNPROCESSED
 Value=7;BRIQUETES / PELLETS DE CARVÃO VEGETAL|CHARCOAL BRIQUETTES / PELLETS
 Value=8;LENHA|WOOD
 Value=0;RESÍDUOS AGRÍCOLAS OU DE COLHEITAS / |GRASS / STRAW / SHRUBS / CORN COBS
-Value=10;ESTRUME / DEJETOS ANIMAIS|ANIMAL DUNG / WASTE
-Value=11;PELLETS / BRIQUETES DE BIOMASSA PROCESSADA|PROCESSED BIOMASS PELLETS / BRIQUETTES
-Value=12;APARAS DE MADEIRA|WOODCHIPS
+Value=9;RESÍDUOS / AGRÍCOLAS / ERVA / PALHA / ARBUSTOS /
+Value=10;EXCREMENTOS DE ANIMAIS|ANIMAL DUNG / WASTE
+Value=11;GRANULADOS DE BIOMASSA TRANSFORMADOS / BRIQUETES|PROCESSED BIOMASS PELLETS / BRIQUETTES
+Value=12;LASCAS DE MADEIRA|WOODCHIPS
 Value=13;LIXO / PLÁSTICO|GARBAGE / PLASTIC
-Value=14;SERRADURA|SAWDUST
+Value=14;SERRAGEM DE MADEIRA|SAWDUST
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -2629,7 +2640,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tipo de iluminação do agregado familiar|Type of lighting in household
+Label=O que é usado com mais frequência no seu agregado familiar como energia para iluminação ou como fonte de iluminação?|Type of lighting in household
 Name=EU9
 Start=28
 Len=2
@@ -2637,25 +2648,26 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de iluminação do agregado familiar
+Label=O que é usado com mais frequência no seu agregado familiar como energia para iluminação ou como fonte de iluminação?
 Name=EU9_VS1
-Value=1;ELETRICIDADE (INCLUINDO PAINÉIS SOLARES)|ELECTRICITY (INCLUDING SOLAR PANELS)
-Value=2;LANTERNA SOLAR|SOLAR-POWERED LANTERN OR FLASHLIGHT
+Value=1;ELECTRICIDADE: (INCLUINDO PAINÉIS SOLARES)|ELECTRICITY (INCLUDING SOLAR PANELS)
+Value=2;LANTERNA: OU LANTERNA DE BOLSO SOLAR|SOLAR-POWERED LANTERN OR FLASHLIGHT
 Value=0;LANTERNA RECARREGÁVEL, TELEMÓVEL, |TORCH OR LANTERN
+Value=3;OU LANTERNA RECARREGÁVEL
 Value=4;LANTERNA A PILHAS|BATTERY POWERED FLASHLIGHT, TORCH OR LANTERN
 Value=5;CANDEEIRO A BIOGÁS|BIOGAS LAMP
 Value=6;CANDEEIRO A GPL|LIQUEFIED PETROLEUM GAS (LPG) LAMP
 Value=7;CANDEEIRO A GASOLINA|GASOLINE LAMP
-Value=8;CANDEEIRO A QUEROSENE / PARAFINA|KEROSENE / PARAFFIN LAMP
-Value=9;CANDEEIRO A ÓLEO|OIL LAMP
+Value=8;CANDEEIRO A PETRÓLEO|KEROSENE / PARAFFIN LAMP
+Value=9;CANDEEIRO DE AZEITE DE PALMA|OIL LAMP
 Value=10;VELA|CANDLE
 Value=11;FOGO ABERTO|OPEN FIRE
 Value=96;OUTRO|OTHER
-Value=97;SEM ILUMINAÇÃO NO AGREGADO|NO LIGHTING IN HOUSEHOLD
+Value=97;SEM ILUMINAÇÃO NA CASA|NO LIGHTING IN HOUSEHOLD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O agregado familiar possui redes mosquiteiras|Household has mosquito nets
+Label=Existe no seu alojamento mosquiteiros impreguinados?|Household has mosquito nets
 Name=TN1
 Start=30
 Len=1
@@ -2663,14 +2675,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O agregado familiar possui redes mosquiteiras
+Label=Existe no seu alojamento mosquiteiros impreguinados?
 Name=TN1_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de redes mosquiteiras|Number of mosquito nets
+Label=Quantas redes mosquiteiras existem em sua casa?|Number of mosquito nets
 Name=TN2
 Start=31
 Len=2
@@ -2678,7 +2690,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de redes mosquiteiras
+Label=Quantas redes mosquiteiras existem em sua casa?
 Name=TN2_VS1
 Value=1:10
 
@@ -2704,7 +2716,7 @@ Name=TNLN_VST
 Value=1:10
 
 [Item]
-Label=Rede mosquiteira observada|Mosquito net observed
+Label=Peça ao entrevistado para lhe mostrar todos os mosquiteiros impreguinado do agregado familiar.|Mosquito net observed
 Name=TN3
 Start=18
 Len=1
@@ -2712,13 +2724,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Rede mosquiteira observada
+Label=Peça ao entrevistado para lhe mostrar todos os mosquiteiros impreguinado do agregado familiar.
 Name=TN3_VST
 Value=1;OBSERVADO|OBSERVED
 Value=2;NÃO OBSERVADO|NOT OBSERVED
 
 [Item]
-Label=Há quantos meses foi obtida a rede mosquiteira|Months ago net obtained
+Label=Há quantos meses sua casa possui o mosquiteiro?|Months ago net obtained
 Name=TN4
 Start=19
 Len=2
@@ -2726,15 +2738,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Há quantos meses foi obtida a rede mosquiteira
+Label=Há quantos meses sua casa possui o mosquiteiro?
 Name=TN4_VST
 Value=0:36
-Value=95;HÁ MAIS DE 36 MESES|MORE THAN 36 MONTHS AGO
-Value=98;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
+Value=95;MAIS DE 36 MESES|MORE THAN 36 MONTHS AGO
+Value=98;NS / NÃO TENHO CERTEZA|DK / NOT SURE
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Marca/tipo da rede mosquiteira observada|Brand/type of observed net
+Label=Observe ou pergunte sobre a marca/tipo de mosquiteiro.|Brand/type of observed net
 Name=TN5
 Start=21
 Len=2
@@ -2742,18 +2754,18 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Marca/tipo da rede mosquiteira observada
+Label=Observe ou pergunte sobre a marca/tipo de mosquiteiro.
 Name=TN5_VST
-Value=11;REDES TRATADAS COM INSETICIDA DE LONGA DURAÇÃO (MTILD): MARCA A|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND A
-Value=12;REDES TRATADAS COM INSETICIDA DE LONGA DURAÇÃO (MTILD): MARCA B|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND B
-Value=13;REDES TRATADAS COM INSETICIDA DE LONGA DURAÇÃO (MTILD): MARCA C|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND C
-Value=16;REDES TRATADAS COM INSETICIDA DE LONGA DURAÇÃO (MTILD): OUTRA MARCA / NÃO SABE A MARCA|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): OTHER / DK BRAND
-Value=36;OUTRO TIPO (NÃO MTILD)|OTHER TYPE (NOT LLIN)
-Value=98;NÃO SABE O TIPO|DK TYPE
+Value=11;MOSQUITEIRO IMPREGNADO DE LONGA DURAÇÃO (MILDA): OLYSET (LARANJA)|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND A
+Value=12;MOSQUITEIRO IMPREGNADO DE LONGA DURAÇÃO (MILDA): INTERCEPTOR (VERDE E BRANCA)|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND B
+Value=13;MOSQUITEIRO IMPREGNADO DE LONGA DURAÇÃO (MILDA): PERMANET 2 (BRANCA E AZUL)|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): BRAND C
+Value=16;MOSQUITEIRO IMPREGNADO DE LONGA DURAÇÃO (MILDA): OUTRA MARCA / NS|LONG-LASTING INSECTICIDE TREATED NETS (LLIN): OTHER / DK BRAND
+Value=36;OUTRO TIPO (NÃO MILDA)|OTHER TYPE (NOT LLIN)
+Value=98;NSP MARCA / TIPO|DK TYPE
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Forma de obtenção da rede mosquiteira|Way net was obtained
+Label=Obteve o mosquiteiro pela pulverização intra-domiciliar, durante uma consulta pré-natal ou durante uma consulta de vacinação?|Way net was obtained
 Name=TN10
 Start=23
 Len=2
@@ -2761,17 +2773,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Forma de obtenção da rede mosquiteira
+Label=Obteve o mosquiteiro pela pulverização intra-domiciliar, durante uma consulta pré-natal ou durante uma consulta de vacinação?
 Name=TN10_VST
-Value=1;SIM, NOME DA CAMPANHA|YES, NAME OF CAMPAIGN
-Value=2;SIM, CONSULTA PRÉ-NATAL|YES, ANC
+Value=1;SIM, PULVERIZAÇÃO|YES, NAME OF CAMPAIGN
+Value=2;SIM, CONSULTA DE PRÉ-NATAL|YES, ANC
 Value=3;SIM, VACINAÇÃO|YES, IMMUNIZATION
 Value=4;NÃO|NO
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local de obtenção da rede mosquiteira|Place where net was obtained
+Label=Onde conseguiu mosquiteiro?|Place where net was obtained
 Name=TN12
 Start=25
 Len=2
@@ -2779,22 +2791,24 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local de obtenção da rede mosquiteira
+Label=Onde conseguiu mosquiteiro?
 Name=TN12_VST
 Value=11;UNIDADE DE SAÚDE PÚBLICA|GOVERNMENT HEALTH FACILITY
 Value=12;AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
+Value=13;POSTO DE SAÚDE
+Value=14;PALUDISMO
 Value=21;UNIDADE DE SAÚDE PRIVADA|PRIVATE HEALTH FACILITY
 Value=22;FARMÁCIA|PHARMACY
 Value=31;UNIDADE DE SAÚDE DE ONG|NGO HEALTH FACILITY
 Value=0;LOJA / MERCADO /|STREET
 Value=62;INSTITUIÇÃO RELIGIOSA|RELIGIOUS INSTITUTION
 Value=63;ESCOLA|SCHOOL
-Value=96;OUTRO|OTHER
+Value=96;OUTROS|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoas que dormiram sob a rede mosquiteira na noite anterior|Persons slept under mosquito net last night
+Label=Na noite passada, alguém dormiu debaixo deste mosquiteiro?|Persons slept under mosquito net last night
 Name=TN13
 Start=27
 Len=1
@@ -2802,7 +2816,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pessoas que dormiram sob a rede mosquiteira na noite anterior
+Label=Na noite passada, alguém dormiu debaixo deste mosquiteiro?
 Name=TN13_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2810,7 +2824,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Principal motivo pelo qual a rede não foi utilizada na noite anterior|Main reason this net was not used last night
+Label=Qual é o principal motivo pelo qual este mosquiteiro não foi usado ontem à noite?|Main reason this net was not used last night
 Name=TN14A
 Start=28
 Len=2
@@ -2818,16 +2832,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Principal motivo pelo qual a rede não foi utilizada na noite anterior
+Label=Qual é o principal motivo pelo qual este mosquiteiro não foi usado ontem à noite?
 Name=TN14A_VS1
-Value=1;DEMASIADO CALOR|TOO HOT
-Value=2;NÃO GOSTA DA FORMA / COR / TAMANHO DA REDE|DON’T LIKE NET SHAPE / COLOUR / SIZE
-Value=3;NÃO GOSTA DO CHEIRO|DON’T LIKE SMELL
-Value=4;NÃO CONSEGUE PENDURAR A REDE|UNABLE TO HANG THE NET
-Value=5;DORMIU AO AR LIVRE|SLEPT OUTDOORS
-Value=6;O UTILIZADOR HABITUAL NÃO DORMIU AQUI ONTEM À NOITE|USUAL USER DIDN’T SLEEP HERE LAST NIGHT
+Value=1;MUITO QUENTE|TOO HOT
+Value=2;NÃO GOSTO DO FORMATO / TAMANHO / COR DA REDE MOSQUITEIRA|DON’T LIKE NET SHAPE / COLOUR / SIZE
+Value=3;NÃO GOSTO DO CHEIRO|DON’T LIKE SMELL
+Value=4;NÃO FOI POSSÍVEL PENDURAR O MOSQUITEIRO|UNABLE TO HANG THE NET
+Value=5;DORMIU AO RELENTO|SLEPT OUTDOORS
+Value=6;A PESSOA QUE DORME HABITUALMENTE NÃO DORMIU AQUI ONTEM À NOITE|USUAL USER DIDN’T SLEEP HERE LAST NIGHT
 Value=7;SEM MOSQUITOS / SEM MALÁRIA|NO MOSQUITOES / NO MALARIA
-Value=8;REDE EXTRA / GUARDADA PARA MAIS TARDE|EXTRA NET / SAVING IT FOR LATER
+Value=8;MOSQUITEIRO ADICIONAL|EXTRA NET / SAVING IT FOR LATER
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -2896,7 +2910,7 @@ MaxRecords=5
 RecordLen=220
 
 [Item]
-Label=Conhece o (nome do programa)|Aware of (name of programme)
+Label=Sabes o (nome do programa)?|Aware of (name of programme)
 Name=ST2
 Start=16
 Len=1
@@ -2904,14 +2918,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Conhece o (nome do programa)
+Label=Sabes o (nome do programa)?
 Name=ST2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Recebeu assistência através do (nome do programa)|Received assistance through (name of programme)
+Label=O seu agregado familiar ou algum membro do seu agregado familiar recebeu apoio através de (nome do programa)?|Received assistance through (name of programme)
 Name=ST3
 Start=17
 Len=1
@@ -2919,7 +2933,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Recebeu assistência através do (nome do programa)
+Label=O seu agregado familiar ou algum membro do seu agregado familiar recebeu apoio através de (nome do programa)?
 Name=ST3_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2927,14 +2941,14 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoas a quem se destinava a assistência|Assistance intended for
+Label=A quem se destina a ajuda no vosso agregado familiar?|Assistance intended for
 Name=ST4
 Start=18
 Len=100
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoas a quem se destinava a assistência
+Label=A quem se destina a ajuda no vosso agregado familiar?
 Name=ST4_VS1
 Value='95                                                                                                  ';TODOS OS MEMBROS|ALL MEMBERS
 Value='98                                                                                                  ';NÃO SABE|DK
@@ -3029,16 +3043,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Pessoa autorizada a receber ou levantar a assistência|Person authorised to receive or collect the assistance
+Label=Quem, no seio do seu agregado familiar, está autorizado a receber ou a recolher a ajuda prestada? Insistir: Mais alguém?|Person authorised to receive or collect the assistance
 Name=ST5
 Start=118
 Len=100
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoa autorizada a receber ou levantar a assistência
+Label=Quem, no seio do seu agregado familiar, está autorizado a receber ou a recolher a ajuda prestada? Insistir: Mais alguém?
 Name=ST5_VS1
-Value='0                                                                                                   ';NINGUÉM NESTE AGREGADO|NO ONE IN THIS HOUSEHOLD
+Value='0                                                                                                   ';NINGUÉM NESTE AGREGADO FAMILIAR|NO ONE IN THIS HOUSEHOLD
 Value='95                                                                                                  ';TODOS OS MEMBROS|ALL MEMBERS
 Value='98                                                                                                  ';NÃO SABE|DK
 Value='99                                                                                                  ';SEM RESPOSTA|NO RESPONSE
@@ -3170,7 +3184,7 @@ Required=No
 RecordLen=66
 
 [Item]
-Label=Principal fonte de água para beber|Main source of drinking water
+Label=Qual é a principal fonte de água utilizada para beber pelos membros do seu agregado familiar?|Main source of drinking water
 Name=WS1
 Start=16
 Len=2
@@ -3178,30 +3192,30 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Principal fonte de água para beber
+Label=Qual é a principal fonte de água utilizada para beber pelos membros do seu agregado familiar?
 Name=WS1_VS1
-Value=11;ÁGUA CANALIZADA: DENTRO DO ALOJAMENTO|PIPED WATER: PIPED INTO DWELLING
-Value=12;ÁGUA CANALIZADA: NO QUINTAL / TERRENO|PIPED WATER: PIPED TO YARD / PLOT
-Value=13;ÁGUA CANALIZADA: NO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
-Value=14;ÁGUA CANALIZADA: TORNEIRA PÚBLICA / FONTANÁRIO|PIPED WATER: PUBLIC TAP / STANDPIPE
-Value=21;POÇO TUBULAR / FURO|TUBE WELL / BOREHOLE
-Value=31;POÇO ESCAVADO: POÇO PROTEGIDO|DUG WELL: PROTECTED WELL
-Value=32;POÇO ESCAVADO: POÇO NÃO PROTEGIDO|DUG WELL: UNPROTECTED WELL
-Value=41;NASCENTE: NASCENTE PROTEGIDA|SPRING: PROTECTED SPRING
-Value=42;NASCENTE: NASCENTE NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
+Value=11;ÁGUA DA TORNEIRA: DENTRO DO ALOJAMENTO|PIPED WATER: PIPED INTO DWELLING
+Value=12;ÁGUA DA TORNEIRA: NO QUINTAL|PIPED WATER: PIPED TO YARD / PLOT
+Value=13;ÁGUA DA TORNEIRA: NO QUINTAL DO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
+Value=14;ÁGUA DA TORNEIRA: DO CHAFARIZ PÚBLICO|PIPED WATER: PUBLIC TAP / STANDPIPE
+Value=21;BOMBA / PERFURAÇÃO|TUBE WELL / BOREHOLE
+Value=31;ÁGUA PERFURADA: PROTEGIDA|DUG WELL: PROTECTED WELL
+Value=32;ÁGUA PERFURADA: NÃO PROTEGIDA|DUG WELL: UNPROTECTED WELL
+Value=41;NASCENTE PROTEGIDA|SPRING: PROTECTED SPRING
+Value=42;NASCENTE NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
 Value=51;ÁGUA DA CHUVA|RAINWATER
 Value=61;CAMIÃO-CISTERNA|TANKER-TRUCK
-Value=71;CARRINHO COM PEQUENO TANQUE|CART WITH SMALL TANK
+Value=71;DEPOSITO / TAMBOR|CART WITH SMALL TANK
 Value=72;QUIOSQUE DE ÁGUA|WATER KIOSK
-Value=81;ÁGUA DE SUPERFÍCIE (RIO, BARRAGEM, LAGO, CHARCO, RIBEIRO, CANAL, CANAL DE IRRIGAÇÃO)|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
-Value=91;ÁGUA EMBALADA: ÁGUA ENGARRAFADA|PACKAGED WATER: BOTTLED WATER
-Value=92;ÁGUA EMBALADA: ÁGUA EM SAQUETA|PACKAGED WATER: SACHET WATER
+Value=81;ÁGUA DE SUPERFÍCIE (RIO, BARRAGEM, LAGO, LAGOA, CORRENTE, CANAL, SISTEMA DE IRRIGAÇÃO|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
+Value=91;ÁGUA ENGARRAFADA|PACKAGED WATER: BOTTLED WATER
+Value=92;ÁGUA EM SAQUETA OU SACO|PACKAGED WATER: SACHET WATER
 Value=93;GARRAFÃO / RECARGA DE DISPENSADOR|LARGE BOTTLE / DISPENSER REFILL
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Principal fonte de água para outros fins (se utilizar água engarrafada para beber)|Main source of water used for other purposes (if bottled water used for drinking)
+Label=Qual é a principal fonte de água utilizada pelos membros deste agregado familiar para outros fins, como cozinhar ou lavar as mãos?|Main source of water used for other purposes (if bottled water used for drinking)
 Name=WS2
 Start=18
 Len=2
@@ -3209,27 +3223,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Principal fonte de água para outros fins (se utilizar água engarrafada para beber)
+Label=Qual é a principal fonte de água utilizada pelos membros deste agregado familiar para outros fins, como cozinhar ou lavar as mãos?
 Name=WS2_VS1
-Value=11;ÁGUA CANALIZADA: DENTRO DO ALOJAMENTO|PIPED WATER: PIPED INTO DWELLING
-Value=12;ÁGUA CANALIZADA: NO QUINTAL / TERRENO|PIPED WATER: PIPED TO YARD / PLOT
-Value=13;ÁGUA CANALIZADA: NO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
-Value=14;ÁGUA CANALIZADA: TORNEIRA PÚBLICA / FONTANÁRIO|PIPED WATER: PUBLIC TAP / STANDPIPE
-Value=21;POÇO TUBULAR / FURO|TUBE WELL / BOREHOLE
+Value=11;ÁGUA DA TORNEIRA: DENTRO DO ALOJAMENTO|PIPED WATER: PIPED INTO DWELLING
+Value=12;ÁGUA DA TORNEIRA: NO QUINTAL|PIPED WATER: PIPED TO YARD / PLOT
+Value=13;ÁGUA DA TORNEIRA: NO QUINTAL DO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
+Value=14;ÁGUA DA TORNEIRA: CHAFARIZ PÚBLICO|PIPED WATER: PUBLIC TAP / STANDPIPE
+Value=21;POÇO COM BOMBA / PERFURAÇÃO|TUBE WELL / BOREHOLE
 Value=31;POÇO ESCAVADO: POÇO PROTEGIDO|DUG WELL: PROTECTED WELL
-Value=32;POÇO ESCAVADO: POÇO NÃO PROTEGIDO|DUG WELL: UNPROTECTED WELL
-Value=41;NASCENTE: NASCENTE PROTEGIDA|SPRING: PROTECTED SPRING
-Value=42;NASCENTE: NASCENTE NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
+Value=32;PROTEGIDA|DUG WELL: UNPROTECTED WELL
+Value=41;PROTEGIDA|SPRING: PROTECTED SPRING
+Value=42;NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
 Value=51;ÁGUA DA CHUVA|RAINWATER
-Value=61;CAMIÃO-CISTERNA|TANKER-TRUCK
-Value=71;CARRINHO COM PEQUENO TANQUE|CART WITH SMALL TANK
+Value=61;CAMINHÃO CISTERNA|TANKER-TRUCK
+Value=71;DEPOSITO / TAMBOR|CART WITH SMALL TANK
 Value=72;QUIOSQUE DE ÁGUA|WATER KIOSK
-Value=81;ÁGUA DE SUPERFÍCIE (RIO, BARRAGEM, LAGO, CHARCO, RIBEIRO, CANAL, CANAL DE IRRIGAÇÃO)|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
+Value=81;ÁGUA SUPERFICIAL (RIO, BARRAGEM, LAGO, LAGOA, CORRENTE, CANAL, SISTEMA DE IRRIGAÇÃO)|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Localização da fonte de água|Location of the water source
+Label=Onde fica localizada esta fonte?|Location of the water source
 Name=WS3
 Start=20
 Len=1
@@ -3237,15 +3251,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Localização da fonte de água
+Label=Onde fica localizada esta fonte?
 Name=WS3_VS1
-Value=1;NO PRÓPRIO ALOJAMENTO|IN OWN DWELLING
-Value=2;NO PRÓPRIO QUINTAL / TERRENO|IN OWN YARD / PLOT
-Value=3;NOUTRO LOCAL|ELSEWHERE
+Value=1;NO SEU ALOJAMENTO|IN OWN DWELLING
+Value=2;NO SEU QUINTAL / TERRENO|IN OWN YARD / PLOT
+Value=3;NUM OUTRO LUGAR|ELSEWHERE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tempo (em minutos) para ir buscar água e regressar|Time (in minutes) to get water and come back
+Label=Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?|Time (in minutes) to get water and come back
 Name=WS4
 Start=21
 Len=3
@@ -3253,14 +3267,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tempo (em minutos) para ir buscar água e regressar
+Label=Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?
 Name=WS4_VS1
-Value=0 1:990;OS MEMBROS NÃO RECOLHEM|MEMBERS DO NOT COLLECT
+Value=0 1:990;MEMBROS NÃO APANHAM AGUA|MEMBERS DO NOT COLLECT
 Value=998;NÃO SABE|DK
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoa responsável pela recolha de água|Person collecting water
+Label=Quem no seu agregado habitualmente vai à fonte para apanhar água?|Person collecting water
 Name=WS5
 Start=24
 Len=2
@@ -3268,13 +3282,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pessoa responsável pela recolha de água
+Label=Quem no seu agregado habitualmente vai à fonte para apanhar água?
 Name=WS5_VS1
 Value=1:50
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que a pessoa recolheu água nos últimos sete dias|Number of times person collected water in the last seven days
+Label=Desde último 7 dias de semana, quantas vezes essa pessoa apanhou água?|Number of times person collected water in the last seven days
 Name=WS6
 Start=26
 Len=2
@@ -3282,14 +3296,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de vezes que a pessoa recolheu água nos últimos sete dias
+Label=Desde último 7 dias de semana, quantas vezes essa pessoa apanhou água?
 Name=WS6_VS1
 Value=0:90
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Houve algum período no último mês sem água suficiente|There been any time in the last month without sufficient water
+Label=Durante o último mês, houve algum momento em que seu agregado não teve água para beber suficiente?|There been any time in the last month without sufficient water
 Name=WS7
 Start=28
 Len=1
@@ -3297,15 +3311,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Houve algum período no último mês sem água suficiente
+Label=Durante o último mês, houve algum momento em que seu agregado não teve água para beber suficiente?
 Name=WS7_VS1
 Value=1;SIM, PELO MENOS UMA VEZ|YES, AT LEAST ONCE
-Value=2;NÃO, SEMPRE SUFICIENTE|NO, ALWAYS SUFFICIENT
+Value=2;NÃO, AINDA É SUFICIENTE|NO, ALWAYS SUFFICIENT
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Houve algum período nos últimos 12 meses sem água suficiente|There been any time in the last 12 months without sufficient water
+Label=Nos últimos 12 meses, sua família já ficou sem água potável suficiente?|There been any time in the last 12 months without sufficient water
 Name=WS7A
 Start=29
 Len=1
@@ -3313,15 +3327,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Houve algum período nos últimos 12 meses sem água suficiente
+Label=Nos últimos 12 meses, sua família já ficou sem água potável suficiente?
 Name=WS7A_VS1
 Value=1;SIM, PELO MENOS UMA VEZ|YES, AT LEAST ONCE
-Value=2;NÃO, SEMPRE SUFICIENTE|NO, ALWAYS SUFFICIENT
+Value=2;NÃO, SEMPRE HOUVE SUFICIENTE|NO, ALWAYS SUFFICIENT
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Principal motivo da falta de água suficiente|Main reason without sufficient water
+Label=Qual foi a razão principal, por não ter conseguido água suficiente quando precisava|Main reason without sufficient water
 Name=WS8
 Start=30
 Len=1
@@ -3329,18 +3343,18 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Principal motivo da falta de água suficiente
+Label=Qual foi a razão principal, por não ter conseguido água suficiente quando precisava
 Name=WS8_VS1
-Value=1;FONTE DE ÁGUA NÃO FUNCIONAL|WATER SOURCE NOT FUNCTIONAL
-Value=2;ÁGUA NÃO DISPONÍVEL|WATER NOT AVAILABLE
-Value=3;ÁGUA DEMASIADO CARA|WATER TOO EXPENSIVE
-Value=4;FONTE DE ÁGUA NÃO ACESSÍVEL|WATER SOURCE NOT ACCESSIBLE
+Value=1;FONTE DE ÁGUA NÃO FUNCIONAVA|WATER SOURCE NOT FUNCTIONAL
+Value=2;ÁGUA NÃO ESTAVA DISPONÍVEL|WATER NOT AVAILABLE
+Value=3;ÁGUA MUITO CARA|WATER TOO EXPENSIVE
+Value=4;FONTE DE ÁGUA INACESSÍVEL|WATER SOURCE NOT ACCESSIBLE
 Value=6;OUTRO|OTHER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tratamento da água para a tornar mais segura para beber|Treat water to make safer for drinking
+Label=O/a senhor/a ou algum outro membro deste agregado, faz alguma coisa com a água para torná-la mais saudável para beber?|Treat water to make safer for drinking
 Name=WS9
 Start=31
 Len=1
@@ -3348,7 +3362,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tratamento da água para a tornar mais segura para beber
+Label=O/a senhor/a ou algum outro membro deste agregado, faz alguma coisa com a água para torná-la mais saudável para beber?
 Name=WS9_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3356,21 +3370,21 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tratamento da água|Water treatment
+Label=O que costuma fazer à água para a tornar mais saudável para beber?|Water treatment
 Name=WS10
 Start=32
 Len=9
 DataType=Alpha
 
 [ValueSet]
-Label=Tratamento da água
+Label=O que costuma fazer à água para a tornar mais saudável para beber?
 Name=WS10_VS1
 Value='A        ';FERVER|BOIL
 Value='B        ';ADICIONAR LIXÍVIA / CLORO|ADD BLEACH / CHLORINE
-Value='C        ';COAR ATRAVÉS DE UM PANO|STRAIN IT THROUGH A CLOTH
-Value='D        ';USAR FILTRO DE ÁGUA (CERÂMICA, AREIA, COMPÓSITO, ETC.)|USE WATER FILTER (CERAMIC, SAND, COMPOSITE, ETC.)
-Value='E        ';DESINFEÇÃO SOLAR|SOLAR DISINFECTION
-Value='F        ';DEIXAR REPOUSAR E DECANTAR|LET IT STAND AND SETTLE
+Value='C        ';FILTRAR COM UM PANO|STRAIN IT THROUGH A CLOTH
+Value='D        ';UTILIZE UM FILTRO DE ÁGUA (CERÂMICO, DE AREIA, COMPOSTO, ETC.)|USE WATER FILTER (CERAMIC, SAND, COMPOSITE, ETC.)
+Value='E        ';DESINFECÇÃO SOLAR|SOLAR DISINFECTION
+Value='F        ';DEIXE REPOUSAR|LET IT STAND AND SETTLE
 Value='X        ';OUTRO|OTHER
 Value='Z        ';NÃO SABE|DK
 Value='?        ';SEM RESPOSTA|NO RESPONSE
@@ -3501,7 +3515,7 @@ Name=WS10NR_VS1
 Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Entidade gestora do abastecimento de água|Water supply management entity
+Label=O seu abastecimento de água é gerido pelo seu próprio agregado familiar, por uma organização local ou comunitária, ou por um serviço público ou privado de distribuição de água?|Water supply management entity
 Name=WS10AA
 Start=41
 Len=1
@@ -3509,16 +3523,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Entidade gestora do abastecimento de água
+Label=O seu abastecimento de água é gerido pelo seu próprio agregado familiar, por uma organização local ou comunitária, ou por um serviço público ou privado de distribuição de água?
 Name=WS10AA_VS1
 Value=1;PRÓPRIO AGREGADO|OWN HOUSEHOLD
-Value=2;ORGANIZAÇÃO LOCAL OU COMUNITÁRIA|LOCAL OR COMMUNITY ORGANISATION
-Value=3;UMA EMPRESA PÚBLICA OU PRIVADA DE SERVIÇOS|A PUBLIC OR PRIVATE UTILITY
+Value=2;UMA ORGANIZAÇÃO LOCAL OU COMUNITÁRIA|LOCAL OR COMMUNITY ORGANISATION
+Value=3;UM SERVIÇO PÚBLICO OU PRIVADO|A PUBLIC OR PRIVATE UTILITY
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Regularidade da principal fonte de água para beber na estação das chuvas|Consistency of main drinking water source in wet season
+Label=A sua principal fonte de água para beber é a mesma durante a época de chuva/época de gravana?|Consistency of main drinking water source in wet season
 Name=WS10BB
 Start=42
 Len=1
@@ -3526,7 +3540,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Regularidade da principal fonte de água para beber na estação das chuvas
+Label=A sua principal fonte de água para beber é a mesma durante a época de chuva/época de gravana?
 Name=WS10BB_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3534,7 +3548,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Principal fonte de água para beber na estação das chuvas|Main drinking water source in wet season
+Label=Qual é a sua principal fonte de água potável durante a época de chuva/época de gravana?|Main drinking water source in wet season
 Name=WS10CC
 Start=43
 Len=2
@@ -3542,30 +3556,30 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Principal fonte de água para beber na estação das chuvas
+Label=Qual é a sua principal fonte de água potável durante a época de chuva/época de gravana?
 Name=WS10CC_VS1
-Value=11;ÁGUA CANALIZADA: DENTRO DO ALOJAMENTO|PIPED WATER: PIPED INTO DWELLING
-Value=12;ÁGUA CANALIZADA: NO QUINTAL / TERRENO|PIPED WATER: PIPED TO YARD / PLOT
-Value=13;ÁGUA CANALIZADA: NO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
-Value=14;ÁGUA CANALIZADA: TORNEIRA PÚBLICA / FONTANÁRIO|PIPED WATER: PUBLIC TAP / STANDPIPE
-Value=21;POÇO TUBULAR / FURO|TUBE WELL / BOREHOLE
-Value=31;POÇO ESCAVADO: POÇO PROTEGIDO|DUG WELL: PROTECTED WELL
-Value=32;POÇO ESCAVADO: POÇO NÃO PROTEGIDO|DUG WELL: UNPROTECTED WELL
-Value=41;NASCENTE: NASCENTE PROTEGIDA|SPRING: PROTECTED SPRING
-Value=42;NASCENTE: NASCENTE NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
+Value=11;TORNEIRA: EM HABITAÇÃO|PIPED WATER: PIPED INTO DWELLING
+Value=12;TORNEIRA: NO QUINTAL / JARDIM / TERRENO|PIPED WATER: PIPED TO YARD / PLOT
+Value=13;TORNEIRA: DO VIZINHO|PIPED WATER: PIPED TO NEIGHBOUR
+Value=14;TORNEIRA: CHAFARIZ PÚBLICO|PIPED WATER: PUBLIC TAP / STANDPIPE
+Value=21;POÇO COM BOMBA / PERFURAÇÃO|TUBE WELL / BOREHOLE
+Value=31;PROTEGIDA|DUG WELL: PROTECTED WELL
+Value=32;NÃO PROTEGIDA|DUG WELL: UNPROTECTED WELL
+Value=41;ÁGUA DA NASCENTE: PROTEGIDA|SPRING: PROTECTED SPRING
+Value=42;ÁGUA DA NASCENTE: NÃO PROTEGIDA|SPRING: UNPROTECTED SPRING
 Value=51;ÁGUA DA CHUVA|RAINWATER
-Value=61;CAMIÃO-CISTERNA|TANKER-TRUCK
-Value=71;CARRINHO COM PEQUENO TANQUE|CART WITH SMALL TANK
+Value=61;CAMINHÃO- CISTERNA|TANKER-TRUCK
+Value=71;CARRINHO COM PEQUENO DEPOSITO / TAMBOR|CART WITH SMALL TANK
 Value=72;QUIOSQUE DE ÁGUA|WATER KIOSK
-Value=81;ÁGUA DE SUPERFÍCIE (RIO, BARRAGEM, LAGO, CHARCO, RIBEIRO, CANAL, CANAL DE IRRIGAÇÃO)|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
+Value=81;ÁGUA DE NASCENTE (RIO, BARRAGEM, LAGO, LAGOA, CRRENTE, CANAL, SISTEMA DE IRRIGAÇÃO)|SURFACE WATER (RIVER, DAM, LAKE, POND, STREAM, CANAL, IRRIGATION CHANNEL)
 Value=91;ÁGUA EMBALADA: ÁGUA ENGARRAFADA|PACKAGED WATER: BOTTLED WATER
-Value=92;ÁGUA EMBALADA: ÁGUA EM SAQUETA|PACKAGED WATER: SACHET WATER
+Value=92;ÁGUA EMBALADA: ÁGUA EM SAQUETA / SACO|PACKAGED WATER: SACHET WATER
 Value=93;GARRAFÃO / RECARGA DE DISPENSADOR|LARGE BOTTLE / DISPENSER REFILL
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Localização da fonte de água utilizada na estação das chuvas|Location of the water source that is used during wet season
+Label=Onde fica localizada esta fonte?|Location of the water source that is used during wet season
 Name=WS10DD
 Start=45
 Len=1
@@ -3573,15 +3587,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Localização da fonte de água utilizada na estação das chuvas
+Label=Onde fica localizada esta fonte?
 Name=WS10DD_VS1
-Value=1;NO PRÓPRIO ALOJAMENTO|IN OWN DWELLING
-Value=2;NO PRÓPRIO QUINTAL / TERRENO|IN OWN YARD / PLOT
-Value=3;NOUTRO LOCAL|ELSEWHERE
+Value=1;NO SEU ALOJAMENTO|IN OWN DWELLING
+Value=2;NO SEU QUINTAL / TERRENO|IN OWN YARD / PLOT
+Value=3;NUM OUTRO LUGAR|ELSEWHERE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tempo (em minutos) para ir buscar água e regressar da fonte utilizada na estação das chuvas|Time (in minutes) to get water and come back from the water source that is used during wet season
+Label=Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?|Time (in minutes) to get water and come back from the water source that is used during wet season
 Name=WS10EE
 Start=46
 Len=3
@@ -3589,14 +3603,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tempo (em minutos) para ir buscar água e regressar da fonte utilizada na estação das chuvas
+Label=Quanto tempo demoram os membros deste agregado familiar para ir até à fonte, buscar água e regressar?
 Name=WS10EE_VS1
-Value=0 1:990;OS MEMBROS NÃO RECOLHEM|MEMBERS DO NOT COLLECT
+Value=0 1:990;OS MEMBROS NÃO APANHAM ÁGUA|MEMBERS DO NOT COLLECT
 Value=998;NÃO SABE|DK
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tipo de instalação sanitária|Type of toilet facility
+Label=Que tipo de instalação sanitaria os membros deste agregado familiar utilizam habitualmente?|Type of toilet facility
 Name=WS11
 Start=49
 Len=2
@@ -3604,27 +3618,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de instalação sanitária
+Label=Que tipo de instalação sanitaria os membros deste agregado familiar utilizam habitualmente?
 Name=WS11_VS1
-Value=11;AUTOCLISMO / DESCARGA MANUAL: REDE DE ESGOTOS|FLUSH / POUR FLUSH: PIPED SEWER SYSTEM
-Value=12;AUTOCLISMO / DESCARGA MANUAL: FOSSA SÉTICA|FLUSH / POUR FLUSH: SEPTIC TANK
-Value=13;AUTOCLISMO / DESCARGA MANUAL: FOSSA / POÇO NEGRO|FLUSH / POUR FLUSH: PIT / CESSPOOL
+Value=11;DE ESGOTO|FLUSH / POUR FLUSH: PIPED SEWER SYSTEM
+Value=12;RELACIONADO A FOSSA SÉPTICA|FLUSH / POUR FLUSH: SEPTIC TANK
+Value=13;RELACIONADO A FOSSA ABERTA|FLUSH / POUR FLUSH: PIT / CESSPOOL
 Value=14;AUTOCLISMO / DESCARGA MANUAL: VALA A CÉU ABERTO|FLUSH / POUR FLUSH: OPEN DRAIN
 Value=18;AUTOCLISMO / DESCARGA MANUAL: NÃO SABE PARA ONDE|FLUSH / POUR FLUSH: DK WHERE
-Value=21;LATRINA DE FOSSA: LATRINA MELHORADA VENTILADA (COM LAJE)|PIT LATRINE: VENTILATED IMPROVED PIT LATRINE (WITH SLAB)
-Value=22;LATRINA DE FOSSA: LATRINA DE FOSSA SIMPLES COM LAJE|PIT LATRINE: SINGLE PIT LATRINE WITH SLAB
+Value=21;LATRINA MELHORADA (COM SANITA E FOSSA COBERTA)|PIT LATRINE: VENTILATED IMPROVED PIT LATRINE (WITH SLAB)
+Value=22;LATRINA COM FOSSA SEPTICA (COM FOSSA SEPTICA COBERTA, MAS SEM SANITA)|PIT LATRINE: SINGLE PIT LATRINE WITH SLAB
 Value=24;LATRINA DE FOSSA: LATRINA DE FOSSA DUPLA COM LAJE|PIT LATRINE: TWIN PIT LATRINE WITH SLAB
-Value=23;LATRINA DE FOSSA: LATRINA SEM LAJE / FOSSA ABERTA|PIT LATRINE: PIT LATRINE WITHOUT SLAB / OPEN PIT
+Value=23;LATRINA COM FOSSA SECA / FOSSA ABERTA|PIT LATRINE: PIT LATRINE WITHOUT SLAB / OPEN PIT
 Value=31;SANITA DE COMPOSTAGEM|COMPOSTING TOILET
 Value=32;SANEAMENTO BASEADO EM CONTENTORES|CONTAINER BASED SANITATION
 Value=41;BALDE|BUCKET
 Value=51;SANITA SUSPENSA / LATRINA SUSPENSA|HANGING TOILET / HANGING LATRINE
-Value=95;SEM INSTALAÇÃO / MATO / CAMPO|NO FACILITY / BUSH / FIELD
+Value=95;PRAIA|NO FACILITY / BUSH / FIELD
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tubo de saída de águas residuais líquidas|Outlet pipe for liquid waste
+Label=O seu tipo de instalação sanitária (resposta à WS11) dispõe de um tubo de escoamento para resíduos líquidos?|Outlet pipe for liquid waste
 Name=WS11B
 Start=51
 Len=1
@@ -3632,7 +3646,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tubo de saída de águas residuais líquidas
+Label=O seu tipo de instalação sanitária (resposta à WS11) dispõe de um tubo de escoamento para resíduos líquidos?
 Name=WS11B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3640,7 +3654,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Destino do tubo de saída de águas residuais líquidas|Destination of outlet pipe for liquid waste
+Label=Para onde vai este tubo?|Destination of outlet pipe for liquid waste
 Name=WS11C
 Start=52
 Len=2
@@ -3648,20 +3662,20 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Destino do tubo de saída de águas residuais líquidas
+Label=Para onde vai este tubo?
 Name=WS11C_VS1
-Value=11;PARA UM CAMPO DE INFILTRAÇÃO, POÇO ABSORVENTE|TO A LEACH FIELD, SOAK PIT
-Value=21;PARA UM ESGOTO / CONDUTA FECHADA QUE VAI PARA: UMA ESTAÇÃO DE TRATAMENTO DE ÁGUAS RESIDUAIS (ETAR)|TO A SEWER / CLOSED DRAIN THAT LEADS TO: A WASTEWATER TREATMENT PLANT (WWTP)
-Value=22;PARA UM ESGOTO / CONDUTA FECHADA QUE VAI PARA: UM CURSO DE ÁGUA (NÃO LIGADO A ETAR)|TO A SEWER / CLOSED DRAIN THAT LEADS TO: A WATERBODY (NOT CONNECTED TO WWTP)
-Value=23;PARA UM ESGOTO / CONDUTA FECHADA QUE VAI PARA: NÃO SABE ONDE|TO A SEWER / CLOSED DRAIN THAT LEADS TO: DK WHERE
-Value=31;PARA UMA VALA A CÉU ABERTO|TO AN OPEN DRAIN
-Value=32;PARA UM CURSO DE ÁGUA / SUPERFÍCIE|TO A WATERBODY / SURFACE
+Value=11;PARA UM CAMPO DE INFILTRAÇÃO OU POÇO ABSORVENTE|TO A LEACH FIELD, SOAK PIT
+Value=21;UMA ESTAÇÃO DE TRATAMENTO DE ÁGUAS RESIDUAIS|TO A SEWER / CLOSED DRAIN THAT LEADS TO: A WASTEWATER TREATMENT PLANT (WWTP)
+Value=22;UM LAGO (NÃO LIGADO: À ESTAÇÃO DE TRATAMENTO DE ÁGUAS RESIDUAIS)|TO A SEWER / CLOSED DRAIN THAT LEADS TO: A WATERBODY (NOT CONNECTED TO WWTP)
+Value=23;NÃO SABE|TO A SEWER / CLOSED DRAIN THAT LEADS TO: DK WHERE
+Value=31;PARA UMA DRENAGEM ABERTA|TO AN OPEN DRAIN
+Value=32;PARA A UMA ÁGUA / SUPERFÍCIE|TO A WATERBODY / SURFACE
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ocorrências de libertação de excrementos: Transbordamento|Excreta release events from water source: Overflowed
+Label=Transbordamento?|Excreta release events from water source: Overflowed
 Name=WS11DA
 Start=54
 Len=1
@@ -3669,7 +3683,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ocorrências de libertação de excrementos: Transbordamento
+Label=Transbordamento?
 Name=WS11DA_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3677,7 +3691,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ocorrências de libertação de excrementos: Inundação|Excreta release events from water source: Flooded
+Label=Inundação?|Excreta release events from water source: Flooded
 Name=WS11DB
 Start=55
 Len=1
@@ -3685,7 +3699,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ocorrências de libertação de excrementos: Inundação
+Label=Inundação?
 Name=WS11DB_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3693,7 +3707,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ocorrências de libertação de excrementos: Colapso da estrutura de contenção|Excreta release events from water source: Containment collapsed
+Label=Desmoronamento da barreira de contenção?|Excreta release events from water source: Containment collapsed
 Name=WS11DC
 Start=56
 Len=1
@@ -3701,7 +3715,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ocorrências de libertação de excrementos: Colapso da estrutura de contenção
+Label=Desmoronamento da barreira de contenção?
 Name=WS11DC_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3709,7 +3723,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ocorrências de libertação de excrementos: Outra ocorrência|Excreta release events from water source: Other event
+Label=Outro evento que libera excrementos na superfície e no ambiente?|Excreta release events from water source: Other event
 Name=WS11DD
 Start=57
 Len=1
@@ -3717,7 +3731,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ocorrências de libertação de excrementos: Outra ocorrência
+Label=Outro evento que libera excrementos na superfície e no ambiente?
 Name=WS11DD_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3725,7 +3739,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Fossa ou tanque séptico alguma vez esvaziado|Pit latrine or septic tank ever been emptied
+Label=As instalações sanitárias (resposta à WS11) já foram esvaziadas?|Pit latrine or septic tank ever been emptied
 Name=WS12
 Start=58
 Len=1
@@ -3733,16 +3747,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Fossa ou tanque séptico alguma vez esvaziado
+Label=As instalações sanitárias (resposta à WS11) já foram esvaziadas?
 Name=WS12_VS1
-Value=1;SIM, ESVAZIADA|YES, EMPTIED
-Value=4;NÃO, NUNCA ESVAZIADA|NO, NEVER EMPTIED
-Value=5;NÃO, NÃO ESVAZIADA MAS TAPADA E DEIXADA INTACTA QUANDO CHEIA|NO, NOT EMPTIED BUT COVERED AND LEFT UNDISTURBED WHEN FULL
+Value=1;SIM, ESVAZIADAS|YES, EMPTIED
+Value=4;NÃO, NUNCA ESVAZIADAS|NO, NEVER EMPTIED
+Value=5;NÃO, NÃO SÃO ESVAZIADAS, MAS SÃO COBERTAS E DEIXADAS INTACTAS QUANDO ESTÃO CHEIAS|NO, NOT EMPTIED BUT COVERED AND LEFT UNDISTURBED WHEN FULL
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Entidade responsável pelo último esvaziamento da fossa/tanque|Entity responsible for the last emptying of water source
+Label=A última vez que foram esvaziados, quem os esvaziou (resposta a WS11)?|Entity responsible for the last emptying of water source
 Name=WS12A
 Start=59
 Len=2
@@ -3750,19 +3764,19 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Entidade responsável pelo último esvaziamento da fossa/tanque
+Label=A última vez que foram esvaziados, quem os esvaziou (resposta a WS11)?
 Name=WS12A_VS1
-Value=11;PRESTADOR DE SERVIÇOS: PÚBLICO / MUNICÍPIO / GOVERNO|SERVICE PROVIDER: PUBLIC / MUNICIPALITY / GOVERNMENT
-Value=12;PRESTADOR DE SERVIÇOS: EMPRESA PRIVADA / ONG|SERVICE PROVIDER: PRIVATE COMPANY / NGO
-Value=13;PRESTADOR DE SERVIÇOS: ESVAZIADOR INFORMAL (EX.: SEM LICENÇA)|SERVICE PROVIDER: INFORMAL EMPTIER (E.G., UNLICENSED)
-Value=21;NÃO PRESTADOR DE SERVIÇOS: ESVAZIADA PELO PRÓPRIO|NOT SERVICE PROVIDER: SELF EMPTIED
-Value=22;NÃO PRESTADOR DE SERVIÇOS: VIZINHO, FAMILIAR, AMIGO|NOT SERVICE PROVIDER: NEIGHBOUR, FAMILY MEMBER, FRIEND
+Value=11;PÚBLICO / COMUNIDADE / GOVERNO|SERVICE PROVIDER: PUBLIC / MUNICIPALITY / GOVERNMENT
+Value=12;EMPRESAS PRIVADAS / ONG|SERVICE PROVIDER: PRIVATE COMPANY / NGO
+Value=13;VENDEDOR INFORMAL: (POR EXEMPLO, SEM LICENÇA)|SERVICE PROVIDER: INFORMAL EMPTIER (E.G., UNLICENSED)
+Value=21;AUTO-ESVAZIAMENTO|NOT SERVICE PROVIDER: SELF EMPTIED
+Value=22;VIZINHO, MEMBRO DO AGREGADO FAMILIAR, AMIGO|NOT SERVICE PROVIDER: NEIGHBOUR, FAMILY MEMBER, FRIEND
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde o conteúdo foi descarregado|Place the contents were emptied
+Label=A última vez que a instalação sanitária foi esvaziada, para onde foi o conteúdo?|Place the contents were emptied
 Name=WS13
 Start=61
 Len=1
@@ -3770,19 +3784,20 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local onde o conteúdo foi descarregado
+Label=A última vez que a instalação sanitária foi esvaziada, para onde foi o conteúdo?
 Name=WS13_VS1
-Value=1;REMOVIDO PARA FORA DO LOCAL (PARA TRATAMENTO / DESCONHECIDO)|REMOVED OFF-SITE (TO TREATMENT / UNKNOWN)
+Value=1;RETIRADO DO LOCAL (PARA TRATAMENTO / DESCONHECIDO)|REMOVED OFF-SITE (TO TREATMENT / UNKNOWN)
 Value=0;REMOVIDO PARA UM CURSO DE ÁGUA, ABERTO |GROUND, FIELD OR ELSEWHERE
-Value=3;ENTERRADO NUMA FOSSA TAPADA NO AGREGADO OU PERTO (IN SITU)|BURIED IN A COVERED PIT AT OR NEAR HOUSEHOLD (IN-SITU)
-Value=4;ENTERRADO NUMA FOSSA / VALA TAPADA NOUTRO LOCAL (FORA DO LOCAL)|BURIED IN A COVERED PIT / TRENCH ELSEWHERE (OFF-SITE)
-Value=5;DESPEJADO NUMA FOSSA DESTAPADA|EMPTIED INTO AN UNCOVERED PIT
-Value=6;OUTRO|OTHER
+Value=2;LEVADO PARA UM LAGO, UM TERRENO BALDIO, UM CAMPO OU OUTRO LUGAR
+Value=3;ENTERRADO NUMA VALA COBERTA NO LOCAL DE RESIDÊNCIA OU NAS PROXIMIDADES (NO PROPRIO LOCAL)|BURIED IN A COVERED PIT AT OR NEAR HOUSEHOLD (IN-SITU)
+Value=4;ENTERRADO NUM BURRACO COBERTO / VALA NOUTRO LOCAL (FORA DO LOCAL DE RESIDENCIA)|BURIED IN A COVERED PIT / TRENCH ELSEWHERE (OFF-SITE)
+Value=5;DESPEJADO EM UMA FOSSA SEM COBERTURA|EMPTIED INTO AN UNCOVERED PIT
+Value=6;OUTROS|OTHER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Localização da instalação sanitária|Location of the toilet faciltity
+Label=Onde ficam as instalações sanitárias?|Location of the toilet faciltity
 Name=WS14
 Start=62
 Len=1
@@ -3790,15 +3805,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Localização da instalação sanitária
+Label=Onde ficam as instalações sanitárias?
 Name=WS14_VS1
-Value=1;NO PRÓPRIO ALOJAMENTO|IN OWN DWELLING
-Value=2;NO PRÓPRIO QUINTAL / TERRENO|IN OWN YARD / PLOT
-Value=3;NOUTRO LOCAL|ELSEWHERE
+Value=1;DENTRO DO ALOJAMENTO|IN OWN DWELLING
+Value=2;NO JARDIM / NO QUINTAL|IN OWN YARD / PLOT
+Value=3;OUTROS LOCAIS|ELSEWHERE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Instalação sanitária partilhada|Toilet facility shared
+Label=Partilha estas instalações sanitárias com pessoas que não fazem parte do seu agregado familiar?|Toilet facility shared
 Name=WS15
 Start=63
 Len=1
@@ -3806,14 +3821,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Instalação sanitária partilhada
+Label=Partilha estas instalações sanitárias com pessoas que não fazem parte do seu agregado familiar?
 Name=WS15_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Instalação sanitária partilhada com outros agregados ou com o público em geral|Toilet shared with other household or with general public
+Label=Partilha esta instalação sanitária com pessoas que são membros de outros agregados familiares que conhece ou trata-se de instalações sanitárias públicas abertas a todos?|Toilet shared with other household or with general public
 Name=WS16
 Start=64
 Len=1
@@ -3821,14 +3836,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Instalação sanitária partilhada com outros agregados ou com o público em geral
+Label=Partilha esta instalação sanitária com pessoas que são membros de outros agregados familiares que conhece ou trata-se de instalações sanitárias públicas abertas a todos?
 Name=WS16_VS1
-Value=1;PARTILHADA COM AGREGADOS CONHECIDOS (NÃO PÚBLICA)|SHARED WITH KNOWN HOUSEHOLDS (NOT PUBLIC)
-Value=2;PARTILHADA COM O PÚBLICO EM GERAL|SHARED WITH GENERAL PUBLIC
+Value=1;PARTILHADAS COM AGREGADOS FAMILIARES CONHECIDOS: (NÃO PÚBLICAS)|SHARED WITH KNOWN HOUSEHOLDS (NOT PUBLIC)
+Value=2;INSTALAÇÕES SANITÁRIAS PARTILHADAS (PÚBLICAS)|SHARED WITH GENERAL PUBLIC
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de agregados familiares que utilizam esta instalação sanitária|Households using this toilet facility
+Label=Quantos agregados familiares no total, incluindo o seu, partilham estas instalações sanitárias?|Households using this toilet facility
 Name=WS17
 Start=65
 Len=2
@@ -3836,7 +3851,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de agregados familiares que utilizam esta instalação sanitária
+Label=Quantos agregados familiares no total, incluindo o seu, partilham estas instalações sanitárias?
 Name=WS17_VS1
 Value=2;DOIS|TWO
 Value=3;TRÊS|THREE
@@ -3846,7 +3861,7 @@ Value=6;SEIS|SIX
 Value=7;SETE|SEVEN
 Value=8;OITO|EIGHT
 Value=9;NOVE|NINE
-Value=10;DEZ OU MAIS AGREGADOS|TEN OR MORE HOUSEHOLDS
+Value=10;10 AGREGADOS OU MAIS|TEN OR MORE HOUSEHOLDS
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -3858,7 +3873,7 @@ Required=No
 RecordLen=24
 
 [Item]
-Label=Local onde os membros do agregado familiar lavam habitualmente as mãos|Place where household members most often wash their hands
+Label=Gostaríamos de saber onde os membros deste agregado familiar lavam as mãos. Poderia mostrar-me por favor onde os membros da sua família habitualmente lavam as mãos?|Place where household members most often wash their hands
 Name=HW1
 Start=16
 Len=1
@@ -3866,13 +3881,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local onde os membros do agregado familiar lavam habitualmente as mãos
+Label=Gostaríamos de saber onde os membros deste agregado familiar lavam as mãos. Poderia mostrar-me por favor onde os membros da sua família habitualmente lavam as mãos?
 Name=HW1_VST
-Value=1;OBSERVADO: INSTALAÇÃO FIXA OBSERVADA (LAVATÓRIO / TORNEIRA) NO ALOJAMENTO|OBSERVED: FIXED FACILITY OBSERVED (SINK / TAP) IN DWELLING
-Value=2;OBSERVADO: INSTALAÇÃO FIXA OBSERVADA (LAVATÓRIO / TORNEIRA) NO QUINTAL / TERRENO|OBSERVED: FIXED FACILITY OBSERVED (SINK / TAP) IN YARD /PLOT
-Value=3;OBSERVADO: OBJETO MÓVEL (BALDE / JARRO / CHALEIRA)|OBSERVED: MOBILE OBJECT (BUCKET / JUG / KETTLE)
-Value=4;NÃO OBSERVADO: SEM LOCAL PARA LAVAR AS MÃOS NO ALOJAMENTO / QUINTAL / TERRENO|NOT OBSERVED: NO HANDWASHING PLACE IN DWELLING / YARD / PLOT
-Value=5;NÃO OBSERVADO: SEM PERMISSÃO PARA VER|NOT OBSERVED: NO PERMISSION TO SEE
+Value=1;LOCAL FIXO OBSERVADO (LAVATÓRIO / TORNEIRA): NO ALOJAMENTO|OBSERVED: FIXED FACILITY OBSERVED (SINK / TAP) IN DWELLING
+Value=2;LOCAL FIXO OBSERVADO (LAVATÓRIO / TORNEIRA): NO QUINTAL / NO TERRENO|OBSERVED: FIXED FACILITY OBSERVED (SINK / TAP) IN YARD /PLOT
+Value=3;UTENSÍLIO MÓVEL OBSERVADO (BALDE / BACIA / CANECA / LATA)|OBSERVED: MOBILE OBJECT (BUCKET / JUG / KETTLE)
+Value=4;NO ALOJAMENTO / QUINTAL / TERRENO|NOT OBSERVED: NO HANDWASHING PLACE IN DWELLING / YARD / PLOT
+Value=5;SEM PERMISSÃO PARA VER|NOT OBSERVED: NO PERMISSION TO SEE
 Value=6;OUTRA RAZÃO|OTHER REASON
 
 [Item]
@@ -3886,8 +3901,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Água disponível no local de lavagem das mãos
 Name=HW2_VST
-Value=1;HÁ ÁGUA DISPONÍVEL|WATER IS AVAILABLE
-Value=2;NÃO HÁ ÁGUA DISPONÍVEL|WATER IS NOT AVAILABLE
+Value=1;ÁGUA ESTÀ DISPONÍVEL|WATER IS AVAILABLE
+Value=2;ÁGUA NÃO ESTÁ DISPONÍVEL|WATER IS NOT AVAILABLE
 
 [Item]
 Label=Sabão/outro material disponível no local de lavagem das mãos|Soap/other material present at the place for hand washing
@@ -3899,11 +3914,11 @@ DataType=Alpha
 [ValueSet]
 Label=Sabão/outro material disponível no local de lavagem das mãos
 Name=HW3_VS1
-Value='A    ';SABÃO EM BARRA OU LÍQUIDO|BAR OR LIQUID SOAP
+Value='A    ';SABONETE EM BARRA OU LÍQUIDO|BAR OR LIQUID SOAP
 Value='B    ';DETERGENTE (PÓ / LÍQUIDO / PASTA)|DETERGENT (POWDER / LIQUID / PASTE)
 Value='C    ';CINZA|ASH
-Value='D    ';LAMA / AREIA|MUD / SAND
-Value='Y    ';NENHUM DESTES PRESENTE|NONE OF THESE PRESENT
+Value='D    ';AREIA|MUD / SAND
+Value='Y    ';NENHUM DESSES ELEMENTOS ESTÁ PRESENTE|NONE OF THESE PRESENT
 
 [Item]
 Label=Sabão em barra|Bar soap
@@ -3971,7 +3986,7 @@ Name=HW3Y_VS1
 Value='Y' ' ';NENHUM DESTES PRESENTE|NONE OF THESE PRESENT
 
 [Item]
-Label=A casa ou quintal dispõe de banheira ou chuveiro|House or yard have a bathtub, shower
+Label=Existe banheira ou um chuveiro no seu alojamento, no seu quintal ou no seu terreno?|House or yard have a bathtub, shower
 Name=HW4A
 Start=23
 Len=1
@@ -3979,16 +3994,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A casa ou quintal dispõe de banheira ou chuveiro
+Label=Existe banheira ou um chuveiro no seu alojamento, no seu quintal ou no seu terreno?
 Name=HW4A_VS1
 Value=1;SIM, NO ALOJAMENTO|YES, IN THE DWELLING
-Value=2;SIM, NO QUINTAL OU TERRENO|YES, IN THE YARD OR PLOT
-Value=3;NÃO, NOUTRO LOCAL|NO,  ELSEWHERE
-Value=4;NÃO, NENHUM|NO, NONE
+Value=2;SIM, NO QUINTAL OU NO TERRENO|YES, IN THE YARD OR PLOT
+Value=3;NÃO, EM OUTRO LUGAR|NO,  ELSEWHERE
+Value=4;NÃO, NÃO DISPÕE DE BANHEIRA NEM DE CHUVEIRO|NO, NONE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Água disponível para banho de banheira ou duche|Water available for a bathtub or a shower
+Label=Existe água disponível no local?|Water available for a bathtub or a shower
 Name=HW5A
 Start=24
 Len=1
@@ -3996,7 +4011,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Água disponível para banho de banheira ou duche
+Label=Existe água disponível no local?
 Name=HW5A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4011,14 +4026,14 @@ MaxRecords=5
 RecordLen=25
 
 [Item]
-Label=Número de telefone partilhado|Shared phone number
+Label=Peça e anote o número de telefone.|Shared phone number
 Name=HH44G
 Start=16
 Len=8
 DataType=Numeric
 
 [Item]
-Label=Confirmação do número partilhado|Confirm shared number
+Label=Só para confirmar, o número é ( número registrado em HH44G)?|Confirm shared number
 Name=HH44H
 Start=24
 Len=1
@@ -4026,13 +4041,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Confirmação do número partilhado
+Label=Só para confirmar, o número é ( número registrado em HH44G)?
 Name=HH44H_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Outro número de telefone pessoal ou partilhado através do qual possa ser contactado|Another personal or shared phone number where can be reached
+Label=Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?|Another personal or shared phone number where can be reached
 Name=HH44I
 Start=25
 Len=1
@@ -4040,7 +4055,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outro número de telefone pessoal ou partilhado através do qual possa ser contactado
+Label=Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?
 Name=HH44I_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO

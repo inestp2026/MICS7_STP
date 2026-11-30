@@ -20,7 +20,7 @@ Name=CH
 [IdItems]
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Número AE Selecionada|Cluster number
 Name=UF1
 Start=1
 Len=5
@@ -44,7 +44,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número de linha da criança|Child's line number
+Label=Nome e número de linha da criança: NOMe|Child's line number
 Name=UF3
 Start=14
 Len=2
@@ -77,7 +77,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da mãe/cuidadora|Mother / Caretaker's line number
+Label=Nome e número de linha da mãe / encarregado(a): NOMe|Mother / Caretaker's line number
 Name=UF4
 Start=56
 Len=2
@@ -90,7 +90,7 @@ Name=UF4_VS1
 Value=1:50
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número do inquiridor(a): NOMe|Interviewer number
 Name=UF5
 Start=58
 Len=3
@@ -98,7 +98,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do supervisor|Supervisor number
+Label=Nome e Número do chefe da equipa: NOMe|Supervisor number
 Name=UF6
 Start=61
 Len=3
@@ -106,7 +106,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Data da entrevista|Date of Interview
+Label=Dia/ Mês/ Ano do inquérito|Date of Interview
 Name=UF7
 Start=64
 Len=8
@@ -166,11 +166,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Respondente de outro questionário
 Name=UF9_VS1
-Value=1;SIM, JÁ ENTREVISTADA|YES, INTERVIEWED ALREADY
+Value=1;SIM, JÁ FOI ENTREVISTADO|YES, INTERVIEWED ALREADY
 Value=2;NÃO, PRIMEIRA ENTREVISTA|NO, FIRST INTERVIEW
 
 [Item]
-Label=Consentimento|Consent
+Label=A entrevista durará aproximadamente 20 minutos. Todas as informações que obtivermos permanecerão estritamente confidenciais e anônimas. Caso não queira responder uma pergunta ou não prosseguir com o inquérito, informe-me por favor. Posso começar agora?|Consent
 Name=UF10
 Start=73
 Len=1
@@ -422,7 +422,7 @@ Required=No
 RecordLen=29
 
 [Item]
-Label=Orientação para apresentar documentos relevantes|Advice to bring relevant documents
+Label=Antes de começar a entrevista, poderia fornecer-me, por favor, a certidão de nascimento de (nome), o cartão de vacinação ou qualquer cartão de vacinação emitido por um profissional de saúde privado? Precisamos consultar esses documentos.|Advice to bring relevant documents
 Name=UB0
 Start=16
 Len=1
@@ -445,12 +445,12 @@ ZeroFill=Yes
 [ValueSet]
 Label=Mãe/pai biológico da criança
 Name=UB0A_VS1
-Value=1;MÃE BIOLÓGICA|BIOLOGICAL MOTHER
-Value=2;PAI BIOLÓGICO|BIOLOGICAL FATHER
+Value=1;MÃE BIOLÓGICA (HL20 = HL14)|BIOLOGICAL MOTHER
+Value=2;PAI BIOLÓGICO (HL20 = HL18)|BIOLOGICAL FATHER
 Value=6;OUTRO|OTHER
 
 [Item]
-Label=Relação de parentesco do cuidador com a criança|Relationship of caregiver to child
+Label=Qual é a sua relação de parentesco com (nome)?|Relationship of caregiver to child
 Name=UB0B
 Start=18
 Len=2
@@ -463,13 +463,13 @@ Name=UB0B_VS1
 Value=1;AVÔ / AVÓ|GRANDPARENT
 Value=2;TIA/TIO|AUNT/UNCLE
 Value=3;IRMÃO/IRMÃ|BROTHER/SISTER
-Value=6;OUTRO FAMILIAR DA CRIANÇA|OTHER RELATIVE OF CHILD
-Value=11;MADRASTA/PADRASTO|STEPMOTHER/FATHER
+Value=6;OUTRO MEMBRO DA FAMÍLIA DA CRIANÇA|OTHER RELATIVE OF CHILD
+Value=11;SOGRA / SOGRO|STEPMOTHER/FATHER
 Value=12;MEIA-IRMÃ/MEIO-IRMÃO|STEPSISTER/BROTHER
-Value=16;OUTRO FAMILIAR DO PADRASTO/MADRASTA|OTHER RELATIVE OF STEPPARENT
-Value=21;PAI/MÃE DE ACOLHIMENTO FORMAL / ADOTIVO(A)|FORMAL FOSTER/ADOPTED PARENT
+Value=16;OUTRO MEMBRO DA FAMÍLIA DO PADRASTO|OTHER RELATIVE OF STEPPARENT
+Value=21;PAIS DE ACOLHIMENTO / ADOTIVOS OFICIAIS|FORMAL FOSTER/ADOPTED PARENT
 Value=31;AMIGO|FRIEND
-Value=96;OUTRO|OTHER
+Value=96;OUTROS|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -493,7 +493,7 @@ ZeroFill=Yes
 Label=Dia de nascimento da criança
 Name=UB1D_VST
 Value=1:31
-Value=98;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NÃO SABE O DIA|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -520,6 +520,7 @@ Value=9;SETEMBRO|SEPTEMBER
 Value=10;OUTUBRO|OCTOBER
 Value=11;NOVEMBRO|NOVEMBER
 Value=12;DEZEMBRO|DECEMBER
+Value=98;DATA DE NASCIMENTO: NÃO SABE O DIA
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -534,6 +535,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Ano de nascimento da criança
 Name=UB1Y_VST
+Value=98;DATA DE NASCIMENTO: NÃO SABE O DIA
 Value=2020;2020
 Value=2021;2021
 Value=2022;2022
@@ -543,7 +545,7 @@ Value=2025;2025
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade da criança|Age of child
+Label=Quantos anos tem o/a (nome)?|Age of child
 Name=UB2
 Start=28
 Len=1
@@ -560,7 +562,7 @@ Value=3;3 anos|3 years old
 Value=4;4 anos|4 years old
 
 [Item]
-Label=Frequenta atualmente um programa de educação pré-escolar|Currently attending early childhood education programme
+Label=Já registei que (nome) participou num programa de educação pré-escolar no decorrer deste ano letivo. Será que (ele/ela) está atualmente a seguir esse programa?|Currently attending early childhood education programme
 Name=UB8
 Start=29
 Len=1
@@ -624,8 +626,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Mutualidade de saúde/seguro comunitário
 Name=UIN2A_VS1
-Value='A';MUTUALIDADE DE SAÚDE / SEGURO DE SAÚDE COMUNITÁRIO|MUTUAL HEALTH ORGANIZATION / COMMUNITY-BASED HEALTH INSURANCE
-Value=' '
+Value='A' ' ';MUTUALIDADE DE SAÚDE / SEGURO DE SAÚDE COMUNITÁRIO|MUTUAL HEALTH ORGANIZATION / COMMUNITY-BASED HEALTH INSURANCE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -639,8 +640,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Seguro disponibilizado pela entidade empregadora
 Name=UIN2B_VS1
-Value='B';SEGURO DE SAÚDE ATRAVÉS DO EMPREGADOR|HEALTH INSURANCE THROUGH EMPLOYER
-Value=' '
+Value='B' ' ';SEGURO DE SAÚDE ATRAVÉS DO EMPREGADOR|HEALTH INSURANCE THROUGH EMPLOYER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -654,8 +654,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Segurança social
 Name=UIN2C_VS1
-Value='C';SEGURANÇA SOCIAL|SOCIAL SECURITY
-Value=' '
+Value='C' ' ';SEGURANÇA SOCIAL|SOCIAL SECURITY
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -669,8 +668,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Outro seguro privado contratado
 Name=UIN2D_VS1
-Value='D';OUTRO SEGURO DE SAÚDE COMERCIAL ADQUIRIDO A TÍTULO PRIVADO|OTHER PRIVATELY PURCHASED COMMERCIAL HEALTH INSURANCE
-Value=' '
+Value='D' ' ';OUTRO SEGURO DE SAÚDE COMERCIAL ADQUIRIDO A TÍTULO PRIVADO|OTHER PRIVATELY PURCHASED COMMERCIAL HEALTH INSURANCE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -684,8 +682,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Outro
 Name=UIN2X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -699,8 +696,7 @@ DataType=Alpha
 [ValueSet]
 Label=Tipo de seguro de saúde - Sem resposta
 Name=UIN2NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Record]
 Label=Registo de nascimento|Birth Registration
@@ -710,7 +706,7 @@ Required=No
 RecordLen=18
 
 [Item]
-Label=Tem certidão de nascimento|Has birth certificate
+Label=O(a) (nome) tem Cédula pessoal?|Has birth certificate
 Name=BR1
 Start=16
 Len=1
@@ -727,7 +723,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nascimento registado|Birth registered
+Label=O nascimento de (nome) foi registado no registo civil ou na maternidade?|Birth registered
 Name=BR2
 Start=17
 Len=1
@@ -743,7 +739,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sabe como registar um nascimento|Know how to register birth
+Label=Sabe como fazer para registar o nascimento de (nome)?|Know how to register birth
 Name=BR3
 Start=18
 Len=1
@@ -765,7 +761,7 @@ Required=No
 RecordLen=72
 
 [Item]
-Label=Número de livros infantis ou ilustrados para a criança|Number of children's books or picture books for child
+Label=Quantos livros infantis ou livros de desenho tem para (nome)?|Number of children's books or picture books for child
 Name=EC1
 Start=16
 Len=2
@@ -785,11 +781,11 @@ Value=6;SEIS|SIX
 Value=7;SETE|SEVEN
 Value=8;OITO|EIGHT
 Value=9;NOVE|NINE
-Value=10;DEZ OU MAIS LIVROS|TEN OR MORE BOOKS
+Value=10;10 LIVROS OU MAIS|TEN OR MORE BOOKS
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Brinca com brinquedos feitos em casa|Play with homemade toys
+Label=brinquedos feitos em casa (tais como bonecas, carros ou outros brinquedos)?|Play with homemade toys
 Name=EC2A
 Start=18
 Len=1
@@ -805,7 +801,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Brinca com brinquedos comprados em lojas|Play with toys from shops
+Label=brinquedos de uma loja ou brinquedos de um fabricante?|Play with toys from shops
 Name=EC2B
 Start=19
 Len=1
@@ -821,7 +817,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Brinca com objetos domésticos ou encontrados no exterior|Play with household objects or outside objects
+Label=objetos domésticos (tais como bacias,|Play with household objects or outside objects
 Name=EC2C
 Start=20
 Len=1
@@ -837,7 +833,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de dias em que ficou sozinha durante mais de uma hora|Number of days left alone for more than one hour
+Label=Deixado sozinho/a por mais de uma hora?|Number of days left alone for more than one hour
 Name=EC3A
 Start=21
 Len=1
@@ -859,7 +855,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de dias em que ficou aos cuidados de outra criança menor de 10 anos durante mais de uma hora|Number of days left in the care of another child less than 10 years old for more than one hour
+Label=Deixado aos cuidados de outra criança menor de 10 anos de idade por mais de uma hora?|Number of days left in the care of another child less than 10 years old for more than one hour
 Name=EC3B
 Start=22
 Len=1
@@ -881,7 +877,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, leram-lhe livros ou viram livros ilustrados|In past 3 days, read books or looks at picture book
+Label=Ler livros ou ver livros ilustrados com (nome)?|In past 3 days, read books or looks at picture book
 Name=EC5A
 Start=23
 Len=1
@@ -897,7 +893,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ler livros|Read books
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Read books
 Name=EC5A1
 Start=24
 Len=4
@@ -922,8 +918,7 @@ DataType=Alpha
 [ValueSet]
 Label=Ler livros - Mãe
 Name=EC5A1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -937,8 +932,7 @@ DataType=Alpha
 [ValueSet]
 Label=Ler livros - Pai
 Name=EC5A1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -952,8 +946,7 @@ DataType=Alpha
 [ValueSet]
 Label=Ler livros - Outra pessoa
 Name=EC5A1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -967,11 +960,10 @@ DataType=Alpha
 [ValueSet]
 Label=Ler livros - Sem resposta
 Name=EC5A1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, contaram histórias|In past 3 days, tell stories
+Label=Contar histórias para (nome)?|In past 3 days, tell stories
 Name=EC5B
 Start=28
 Len=1
@@ -987,7 +979,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Contar histórias|Tell stories
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Tell stories
 Name=EC5B1
 Start=29
 Len=4
@@ -1012,8 +1004,7 @@ DataType=Alpha
 [ValueSet]
 Label=Contar histórias - Mãe
 Name=EC5B1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1027,8 +1018,7 @@ DataType=Alpha
 [ValueSet]
 Label=Contar histórias - Pai
 Name=EC5B1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1042,8 +1032,7 @@ DataType=Alpha
 [ValueSet]
 Label=Contar histórias - Outra pessoa
 Name=EC5B1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1057,11 +1046,10 @@ DataType=Alpha
 [ValueSet]
 Label=Contar histórias - Sem resposta
 Name=EC5B1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, cantaram canções|In past 3 days, sang songs
+Label=Cantar canções com (nome) ou para (nome), inclusive canções de embalar|In past 3 days, sang songs
 Name=EC5C
 Start=33
 Len=1
@@ -1077,7 +1065,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Cantar canções|Sang songs
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Sang songs
 Name=EC5C1
 Start=34
 Len=4
@@ -1102,8 +1090,7 @@ DataType=Alpha
 [ValueSet]
 Label=Cantar canções - Mãe
 Name=EC5C1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1117,8 +1104,7 @@ DataType=Alpha
 [ValueSet]
 Label=Cantar canções - Pai
 Name=EC5C1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1132,8 +1118,7 @@ DataType=Alpha
 [ValueSet]
 Label=Cantar canções - Outra pessoa
 Name=EC5C1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1147,11 +1132,10 @@ DataType=Alpha
 [ValueSet]
 Label=Cantar canções - Sem resposta
 Name=EC5C1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, levaram a criança ao exterior|In past 3 days, took outside
+Label=Passear com(nome) fora de casa?|In past 3 days, took outside
 Name=EC5D
 Start=38
 Len=1
@@ -1167,7 +1151,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Levar ao exterior|Took outside
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Took outside
 Name=EC5D1
 Start=39
 Len=4
@@ -1192,8 +1176,7 @@ DataType=Alpha
 [ValueSet]
 Label=Levar ao exterior - Mãe
 Name=EC5D1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1207,8 +1190,7 @@ DataType=Alpha
 [ValueSet]
 Label=Levar ao exterior - Pai
 Name=EC5D1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1222,8 +1204,7 @@ DataType=Alpha
 [ValueSet]
 Label=Levar ao exterior - Outra pessoa
 Name=EC5D1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1237,11 +1218,10 @@ DataType=Alpha
 [ValueSet]
 Label=Levar ao exterior - Sem resposta
 Name=EC5D1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, brincaram com a criança|In past 3 days, played with
+Label=Jogar /brincar com (nome)?|In past 3 days, played with
 Name=EC5E
 Start=43
 Len=1
@@ -1257,7 +1237,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Brincar com a criança|Played with
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Played with
 Name=EC5E1
 Start=44
 Len=4
@@ -1282,8 +1262,7 @@ DataType=Alpha
 [ValueSet]
 Label=Brincar com a criança - Mãe
 Name=EC5E1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1297,8 +1276,7 @@ DataType=Alpha
 [ValueSet]
 Label=Brincar com a criança - Pai
 Name=EC5E1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1312,8 +1290,7 @@ DataType=Alpha
 [ValueSet]
 Label=Brincar com a criança - Outra pessoa
 Name=EC5E1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1327,11 +1304,10 @@ DataType=Alpha
 [ValueSet]
 Label=Brincar com a criança - Sem resposta
 Name=EC5E1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 dias, dedicaram tempo a nomear objetos, contar ou desenhar|In past 3 days, spent time naming, counting, or drawing
+Label=Nomear, contar ou desenhar coisas com (nome) ou para (nome)?|In past 3 days, spent time naming, counting, or drawing
 Name=EC5F
 Start=48
 Len=1
@@ -1347,7 +1323,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nomear objetos/contar|Named/counted
+Label=Quem, no agregado, participou nesta atividade com (nome)?|Named/counted
 Name=EC5F1
 Start=49
 Len=4
@@ -1372,8 +1348,7 @@ DataType=Alpha
 [ValueSet]
 Label=Nomear objetos/contar - Mãe
 Name=EC5F1A_VS1
-Value='A';MÃE|MOTHER
-Value=' '
+Value='A' ' ';MÃE|MOTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1387,8 +1362,7 @@ DataType=Alpha
 [ValueSet]
 Label=Nomear objetos/contar - Pai
 Name=EC5F1B_VS1
-Value='B';PAI|FATHER
-Value=' '
+Value='B' ' ';PAI|FATHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1402,8 +1376,7 @@ DataType=Alpha
 [ValueSet]
 Label=Nomear objetos/contar - Outra pessoa
 Name=EC5F1X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1417,11 +1390,10 @@ DataType=Alpha
 [ValueSet]
 Label=Nomear objetos/contar - Sem resposta
 Name=EC5F1NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança anda numa superfície irregular sem cair|Child walks on an uneven surface without falling
+Label=Portanto, não há problema se o seu filho não for capaz de fazer todas as coisas que vou perguntar. Pode me avisar se tiver dúvidas sobre a resposta à dar. (Nome) consegue andar em superficies irregulares, como estradas esburacadas sem cair?|Child walks on an uneven surface without falling
 Name=EC6
 Start=53
 Len=1
@@ -1437,7 +1409,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança salta levantando os dois pés do chão|Child jumps up with both feet leaving the ground
+Label=(Nome) consegue saltar com os dois pés a deixar o chão?|Child jumps up with both feet leaving the ground
 Name=EC7
 Start=54
 Len=1
@@ -1453,7 +1425,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança veste-se sem ajuda|Child dresses himself/herself without help
+Label=(Nome) consegue vestir-se sozinho(a), ou seja, vestir umas calças e uma camisa sem ajuda?|Child dresses himself/herself without help
 Name=EC8
 Start=55
 Len=1
@@ -1469,7 +1441,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança aperta e desaperta botões sem ajuda|Child fasten and unfasten buttons without help
+Label=(Nome) consegue apertar e desapertar os botões sem ajuda?|Child fasten and unfasten buttons without help
 Name=EC9
 Start=56
 Len=1
@@ -1485,7 +1457,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança diz 10 ou mais palavras|Child says 10 or more words
+Label=(Nome) consegue dizer 10 palavras ou mais, como « mamã» ou « bola »?|Child says 10 or more words
 Name=EC10
 Start=57
 Len=1
@@ -1501,7 +1473,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança fala em frases coerentes de 3 ou mais palavras|Child speaks using sentences of 3 or more words that go together
+Label=(Nome) consegue falar usando frases com 3 ou mais palavras que fazem sentido, como « Quero água » ou « A casa é grande »?|Child speaks using sentences of 3 or more words that go together
 Name=EC11
 Start=58
 Len=1
@@ -1517,7 +1489,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança fala em frases coerentes de 5 ou mais palavras|Child speaks using sentences of 5 or more words that go together
+Label=(Nome) consegue falar usando frases com 5 ou mais palavras que se encaixam, por exemplo, « A casa é muito grande »?|Child speaks using sentences of 5 or more words that go together
 Name=EC12
 Start=59
 Len=1
@@ -1533,7 +1505,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança utiliza corretamente os pronomes «eu», «tu», «ela» ou «ele»|Child correctly uses any of the words 'I', 'you', 'she', or 'he'
+Label=(Nome) consegue usar corretamente as palavras «eu », « tu », « ela » ou « ele », por exemplo, «eu quero água » ou « ele come arroz »?|Child correctly uses any of the words 'I', 'you', 'she', or 'he'
 Name=EC13
 Start=60
 Len=1
@@ -1549,7 +1521,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança identifica corretamente um objeto quando lhe é mostrado|Child consistently names an object when shown
+Label=Se mostrar (nome) um objeto que ele/ela conhece bem, como uma chávena ou um animal, ele/ela consegue identificá-lo sistematicamente?|Child consistently names an object when shown
 Name=EC14
 Start=61
 Len=1
@@ -1565,7 +1537,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança reconhece pelo menos 5 letras do alfabeto|Child recognizes at least 5 letters of the alphabet
+Label=(Nome) consegue reconhecer pelo menos 5 letras do alfabeto?|Child recognizes at least 5 letters of the alphabet
 Name=EC15
 Start=62
 Len=1
@@ -1581,7 +1553,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança escreve o próprio nome|Child writes own name
+Label=(Nome) consegue escrever o (seu) próprio nome?|Child writes own name
 Name=EC16
 Start=63
 Len=1
@@ -1597,7 +1569,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança reconhece todos os números de 1 a 5|Child recognized all numbers from 1 to 5
+Label=(Nome) reconhece todos os números de 1 à 5?|Child recognized all numbers from 1 to 5
 Name=EC17
 Start=64
 Len=1
@@ -1613,7 +1585,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança entrega a quantidade correta de objetos quando lhe é pedido|Child gives correct amount of objects when asked
+Label=Se pedir ao (nome) para lhe dar 3 objetos, por exemplo, 3 pedras ou 3 feijões, ele/ela lhe dará a quantidade certa?|Child gives correct amount of objects when asked
 Name=EC18
 Start=65
 Len=1
@@ -1629,7 +1601,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança conta 10 objetos sem erros|Child counts 10 objects without mistakes
+Label=(Nome) consegue contar 10 objetos, por exemplo, 10 dedos ou 10 blocos, sem se enganar?|Child counts 10 objects without mistakes
 Name=EC19
 Start=66
 Len=1
@@ -1645,7 +1617,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança realiza uma atividade sem pedir ajuda repetidamente nem desistir demasiado cedo|Child does an activity without repeatedly asking for help or giving up too quickly
+Label=(Nome) consegue realizar uma atividade, como pintar ou brincar com blocos de montar, sem pedir ajuda várias vezes ou desiste rapidamente?|Child does an activity without repeatedly asking for help or giving up too quickly
 Name=EC20
 Start=67
 Len=1
@@ -1661,7 +1633,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança pergunta por pessoas conhecidas, além dos pais, quando estão ausentes|Child asks about familiar people other than parents when they are not there
+Label=(Nome) faz perguntas sobre pessoas conhecidas que não sejam os pais quando estes não estão presentes, por exemplo: « Onde está a avó?|Child asks about familiar people other than parents when they are not there
 Name=EC21
 Start=68
 Len=1
@@ -1677,7 +1649,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança oferece ajuda a alguém que parece precisar|Child offers to help someone who seems to need help
+Label=(Nome) oferece ajuda a alguém que parece precisar?|Child offers to help someone who seems to need help
 Name=EC22
 Start=69
 Len=1
@@ -1709,7 +1681,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Frequência com que a criança parece muito triste ou deprimida|How often child seems to be very sad or depressed
+Label=As duas perguntas seguintes têm cinco opções de resposta diferentes. Vou lê-las após cada pergunta. Com que frequência (nome) parece muito triste ou deprimido(a)? Diria: todos os dias, todas as semanas, todos os meses, algumas vezes por ano ou nunca?|How often child seems to be very sad or depressed
 Name=EC24
 Start=71
 Len=1
@@ -1719,16 +1691,16 @@ ZeroFill=Yes
 [ValueSet]
 Label=Frequência com que a criança parece muito triste ou deprimida
 Name=EC24_VS1
-Value=1;DIARIAMENTE|DAILY
-Value=2;SEMANALMENTE|WEEKLY
-Value=3;MENSALMENTE|MONTHLY
-Value=4;ALGUMAS VEZES POR ANO|A FEW TIMES A YEAR
+Value=1;TODOS OS DIAS|DAILY
+Value=2;TODAS AS SEMANAS|WEEKLY
+Value=3;TODOS OS MESES|MONTHLY
+Value=4;VARIAS VEZES AO ANO|A FEW TIMES A YEAR
 Value=5;NUNCA|NEVER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Frequência com que a criança dá pontapés, morde ou bate noutras crianças ou adultos|How much child kicks, bites, or hits other children or adults
+Label=Em comparação com crianças da mesma idade, com que frequência (nome) dá pontapés, morde ou bate noutras crianças ou adultos? Diria: de todo, menos, igual, mais ou muito mais?|How much child kicks, bites, or hits other children or adults
 Name=EC25
 Start=72
 Len=1
@@ -1738,9 +1710,9 @@ ZeroFill=Yes
 [ValueSet]
 Label=Frequência com que a criança dá pontapés, morde ou bate noutras crianças ou adultos
 Name=EC25_VS1
-Value=1;DE TODO|NOT AT ALL
+Value=1;NÃO, DE TODO|NOT AT ALL
 Value=2;MENOS|LESS
-Value=3;O MESMO|THE SAME
+Value=3;IGUAL|THE SAME
 Value=4;MAIS|MORE
 Value=5;MUITO MAIS|A LOT MORE
 Value=8;NÃO SABE|DK
@@ -1754,7 +1726,7 @@ Required=No
 RecordLen=29
 
 [Item]
-Label=Retirou privilégios à criança|Took away privileges
+Label=Retirou-lhe os privilégios, interditou qualquer coisa que (nome) gosta de fazer ou não lhe permitiu sair de casa?|Took away privileges
 Name=UCD2A
 Start=16
 Len=1
@@ -1769,7 +1741,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Explicou por que motivo o comportamento estava errado|Explained why behaviour was wrong
+Label=Explicou ao (nome) porque seu comportamento não é aceitável?|Explained why behaviour was wrong
 Name=UCD2B
 Start=17
 Len=1
@@ -1784,7 +1756,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Abanou a criança|Shook child
+Label=Sacudiu-o/a?|Shook child
 Name=UCD2C
 Start=18
 Len=1
@@ -1799,7 +1771,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gritou com a criança|Shouted, yelled or screamed at child
+Label=Gritou ou berrou com ele/a?|Shouted, yelled or screamed at child
 Name=UCD2D
 Start=19
 Len=1
@@ -1814,7 +1786,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Deu à criança outra atividade para fazer|Gave child something else to do
+Label=Atribuiu-lhe outra tarefa para distrai-lo/a?|Gave child something else to do
 Name=UCD2E
 Start=20
 Len=1
@@ -1829,7 +1801,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Deu palmadas ou bateu nas nádegas da criança com a mão|Spanked, hit or slapped child on bottom with bare hand
+Label=Deu-lhe uma palmada, bateu no rabo com as mãos?|Spanked, hit or slapped child on bottom with bare hand
 Name=UCD2F
 Start=21
 Len=1
@@ -1844,7 +1816,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu na criança com cinto, escova, pau ou outro objeto|Hit child on the bottom or elsewhere with belt, brush, stick, etc.
+Label=Bateu-lhe no rabo ou outra parte do corpo com um cinto, chicote, varapau ou outro objecto duro?|Hit child on the bottom or elsewhere with belt, brush, stick, etc.
 Name=UCD2G
 Start=22
 Len=1
@@ -1859,7 +1831,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Chamou à criança estúpida, preguiçosa ou outro nome ofensivo|Called child dumb, lazy or another name
+Label=Chamou-lhe de palerma, parvo, preguiçoso ou de um outro nome parecido?|Called child dumb, lazy or another name
 Name=UCD2H
 Start=23
 Len=1
@@ -1874,7 +1846,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu ou deu uma bofetada na cara, cabeça ou orelhas da criança|Hit or slapped child on the face, head or ears
+Label=Bateu-lhe ou deu-lhe chapada no rosto, na cabeça ou nas orelhas?|Hit or slapped child on the face, head or ears
 Name=UCD2I
 Start=24
 Len=1
@@ -1889,7 +1861,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bateu ou deu palmadas na mão, braço ou perna da criança|Hit or slapped child on the hand, arm or leg
+Label=Bateu-lhe nas mãos, braços ou pernas?|Hit or slapped child on the hand, arm or leg
 Name=UCD2J
 Start=25
 Len=1
@@ -1904,7 +1876,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Espancou a criança com toda a força|Beat child up as hard as one could
+Label=Bateu repetitivamente e tão forte quão possível?|Beat child up as hard as one could
 Name=UCD2K
 Start=26
 Len=1
@@ -1947,7 +1919,7 @@ Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=É necessário castigar fisicamente a criança para a educar adequadamente|Child needs to be physically punished to be brought up properly
+Label=Acredita que, para educar uma criança devidamente, ela precisa ser castigada fisicamente?|Child needs to be physically punished to be brought up properly
 Name=UCD5
 Start=29
 Len=1
@@ -1970,7 +1942,7 @@ Required=No
 RecordLen=29
 
 [Item]
-Label=A criança usa óculos|Child wear glasses
+Label=Agora eu gostaria de lhe fazer algumas perguntas sobre as dificuldades que sua criança pode ter|Child wear glasses
 Name=UCF2
 Start=16
 Len=1
@@ -1985,7 +1957,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança utiliza aparelho auditivo|Child uses hearing aid
+Label=(Nome) usa aparelho auditivo?|Child uses hearing aid
 Name=UCF3
 Start=17
 Len=1
@@ -2000,7 +1972,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança utiliza equipamento ou recebe ajuda para andar|Child uses any equipment or receive assistance for walking
+Label=O/A (nome) usa cadeira de rodas ou outro equipamento para andar?|Child uses any equipment or receive assistance for walking
 Name=UCF4
 Start=18
 Len=1
@@ -2015,7 +1987,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em ver|Child has difficulty seeing
+Label=Nas perguntas a seguir, peço que responda escolhendo uma das quatro respostas possíveis. Para cada pergunta, diria que (nome) tem: 1) nenhuma dificuldade, 2) algumas dificuldades, 3) muitas dificuldades ou 4) se ele/ela não pode fazer a atividade.|Child has difficulty seeing
 Name=UCF7
 Start=19
 Len=1
@@ -2032,7 +2004,7 @@ Value=4;NÃO CONSEGUE VER DE TODO|CANNOT SEE AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em ouvir sons, como vozes ou música|Child has difficulty hearing sounds like people voices or music
+Label=Ao usar aparelhos auditivos, (nome) tem dificuldade em ouvir sons como a voz ou a música das pessoas?|Child has difficulty hearing sounds like people voices or music
 Name=UCF9
 Start=20
 Len=1
@@ -2043,13 +2015,13 @@ ZeroFill=Yes
 Label=A criança tem dificuldade em ouvir sons, como vozes ou música
 Name=UCF9_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE OUVIR DE TODO|CANNOT HEAR AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE OUVIR NADA|CANNOT HEAR AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em andar sem equipamento ou ajuda|Without using equipment or assistance child has difficulty walking
+Label=Sem o seu equipamento ou assistência, o/a (nome) tem dificuldade para andar?|Without using equipment or assistance child has difficulty walking
 Name=UCF11
 Start=21
 Len=1
@@ -2059,13 +2031,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=A criança tem dificuldade em andar sem equipamento ou ajuda
 Name=UCF11_VST
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR DE TODO|CANNOT WALK AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR|CANNOT WALK AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em andar mesmo com equipamento ou ajuda|When using equipment or assistance child has difficulty walking
+Label=Com seu equipamento ou assistência, (nome) tem dificuldade para andar?|When using equipment or assistance child has difficulty walking
 Name=UCF12
 Start=22
 Len=1
@@ -2076,13 +2048,13 @@ ZeroFill=Yes
 Label=A criança tem dificuldade em andar mesmo com equipamento ou ajuda
 Name=UCF12_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR DE TODO|CANNOT WALK AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR|CANNOT WALK AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar|Compared with children of the same age, child has difficulty walking
+Label=Em comparação com crianças da mesma idade, (nome) tem dificuldade para andar?|Compared with children of the same age, child has difficulty walking
 Name=UCF13
 Start=23
 Len=1
@@ -2093,13 +2065,13 @@ ZeroFill=Yes
 Label=Comparativamente a crianças da mesma idade, tem dificuldade em andar
 Name=UCF13_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE ANDAR DE TODO|CANNOT WALK AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ANDAR|CANNOT WALK AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em apanhar pequenos objetos com a mão|Compared with children of the same age, child has difficulty picking upsmall objects with his/her hand
+Label=Comparado com crianças da mesma idade, (nome) tem dificuldade em pegar pequenos objetos com a mão?|Compared with children of the same age, child has difficulty picking upsmall objects with his/her hand
 Name=UCF14
 Start=24
 Len=1
@@ -2110,13 +2082,13 @@ ZeroFill=Yes
 Label=Comparativamente a crianças da mesma idade, tem dificuldade em apanhar pequenos objetos com a mão
 Name=UCF14_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE APANHAR OBJETOS DE TODO|CANNOT PICK-UP AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE PEGAR NADA|CANNOT PICK-UP AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em compreender o pai, a mãe ou o cuidador|Child has difficulty understanding parent/caregiver
+Label=(Nome) tem dificuldade em entender o que os outros dizem?|Child has difficulty understanding parent/caregiver
 Name=UCF15
 Start=25
 Len=1
@@ -2127,13 +2099,13 @@ ZeroFill=Yes
 Label=A criança tem dificuldade em compreender o pai, a mãe ou o cuidador
 Name=UCF15_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE COMPREENDER DE TODO|CANNOT UNDERSTAND AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE ENTENDER|CANNOT UNDERSTAND AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tem dificuldade em fazer-se compreender pelo pai, mãe ou cuidador quando fala|Child has difficulty being understood by parent/caregiver when speaks
+Label=Quando (nome) fala, o/a senhor/a tem dificuldade em entendê-lo?|Child has difficulty being understood by parent/caregiver when speaks
 Name=UCF16
 Start=26
 Len=1
@@ -2144,13 +2116,13 @@ ZeroFill=Yes
 Label=A criança tem dificuldade em fazer-se compreender pelo pai, mãe ou cuidador quando fala
 Name=UCF16_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE SER COMPREENDIDO DE TODO|CANNOT BE UNDERSTOOD AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSIGO ENTENDER TUDO|CANNOT BE UNDERSTOOD AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em aprender|Compared with children of the same age, child has difficulty learning things
+Label=Comparado com crianças da mesma idade, o/a (nome) tem dificuldade em aprender coisas?|Compared with children of the same age, child has difficulty learning things
 Name=UCF17
 Start=27
 Len=1
@@ -2161,13 +2133,13 @@ ZeroFill=Yes
 Label=Comparativamente a crianças da mesma idade, tem dificuldade em aprender
 Name=UCF17_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE APRENDER COISAS DE TODO|CANNOT LEARN THINGS AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE APRENDER A TUDO|CANNOT LEARN THINGS AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, tem dificuldade em brincar|Compared with children of the same age, child has difficulty playing
+Label=Comparado com crianças da mesma idade, o/a (nome) tem dificuldade em jogar?|Compared with children of the same age, child has difficulty playing
 Name=UCF18
 Start=28
 Len=1
@@ -2178,13 +2150,13 @@ ZeroFill=Yes
 Label=Comparativamente a crianças da mesma idade, tem dificuldade em brincar
 Name=UCF18_VST
 Value=1;NENHUMA DIFICULDADE|NO DIFFICULTY
-Value=2;ALGUMA DIFICULDADE|SOME DIFFICULTY
-Value=3;MUITA DIFICULDADE|A LOT OF DIFFICULTY
-Value=4;NÃO CONSEGUE BRINCAR DE TODO|CANNOT PLAY AT ALL
+Value=2;ALGUMAS DIFICULDADES|SOME DIFFICULTY
+Value=3;MUITAS DIFICULDADES|A LOT OF DIFFICULTY
+Value=4;NÃO CONSEGUE JOGAR TODO O TIPO DE JOGO|CANNOT PLAY AT ALL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Comparativamente a crianças da mesma idade, com que frequência dá pontapés, morde ou bate noutras crianças ou adultos|Compared with children of the same age, how much child kick, bite or hit other children or adults
+Label=A próxima pergunta tem 5 opções de resposta diferentes. Eu vou lê-las uma a uma.|Compared with children of the same age, how much child kick, bite or hit other children or adults
 Name=UCF19
 Start=29
 Len=1
@@ -2194,9 +2166,9 @@ ZeroFill=Yes
 [ValueSet]
 Label=Comparativamente a crianças da mesma idade, com que frequência dá pontapés, morde ou bate noutras crianças ou adultos
 Name=UCF19_VST
-Value=1;DE TODO|NOT AT ALL
+Value=1;NENHUM|NOT AT ALL
 Value=2;MENOS|LESS
-Value=3;O MESMO|THE SAME
+Value=3;A MESMA COISA|THE SAME
 Value=4;MAIS|MORE
 Value=5;MUITO MAIS|A LOT MORE
 Value=9;SEM RESPOSTA|NO RESPONSE
@@ -2209,7 +2181,7 @@ Required=No
 RecordLen=58
 
 [Item]
-Label=A criança alguma vez foi amamentada|Child ever been breastfed
+Label=Amamentou o/a (nome)?|Child ever been breastfed
 Name=BD2
 Start=16
 Len=1
@@ -2225,7 +2197,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança foi amamentada ontem|Child was breastfed yesterday
+Label=Ontem, durante o dia ou à noite, (nome) foi amamentado(a)?|Child was breastfed yesterday
 Name=BD3
 Start=17
 Len=1
@@ -2241,7 +2213,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu algum líquido de biberão ontem|Child drank anything from a bottle with a nipple yesterday
+Label=Ontem, durante o dia ou à noite, (nome) bebeu algo de biberão?|Child drank anything from a bottle with a nipple yesterday
 Name=BD4
 Start=18
 Len=1
@@ -2257,7 +2229,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu solução de reidratação oral ontem|Child drank ORS yesterday
+Label=Ontem, durante o dia ou à noite, (nome) bebeu alguma SRO (Solução de Reidratação Oral)?|Child drank ORS yesterday
 Name=BD5
 Start=19
 Len=1
@@ -2273,7 +2245,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança tomou suplementos vitamínicos ou minerais ontem|Child drank or ate vitamin or mineral supplements yesterday
+Label=Ontem, durante o dia ou à noite, (nome) tomou vitaminas, suplementos minerais ou quaisquer medicamentos?|Child drank or ate vitamin or mineral supplements yesterday
 Name=BD6
 Start=20
 Len=1
@@ -2289,7 +2261,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu água simples ontem|Child drank plain water yesterday
+Label=Água?|Child drank plain water yesterday
 Name=BD7A
 Start=21
 Len=1
@@ -2305,7 +2277,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu leite de fórmula infantil ontem|Child drank infant formula yesterday
+Label=Leite infantil em pó, como Nan, Aptamil, Nutriben?|Child drank infant formula yesterday
 Name=BD7B
 Start=22
 Len=1
@@ -2321,7 +2293,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que bebeu leite de fórmula infantil|Times child drank infant formula
+Label=Quantas vezes (nome) bebeu leite infantil|Times child drank infant formula
 Name=BD7B1
 Start=23
 Len=1
@@ -2342,7 +2314,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu leite de origem animal ontem|Child drank milk from animals yesterday
+Label=Leite de origem animal, seja fresco em lata ou em pó?|Child drank milk from animals yesterday
 Name=BD7C
 Start=24
 Len=1
@@ -2358,7 +2330,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que bebeu leite de origem animal|Times child drank milk from animals
+Label=Quantas vezes (nome) bebeu leite?|Times child drank milk from animals
 Name=BD7C1
 Start=25
 Len=1
@@ -2379,7 +2351,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O leite de origem animal era adoçado ou aromatizado|Milk from animals was a sweet or flavoured type of
+Label=(O leite/uma das bebidas lácteas) foi acrescentado açúcar ou aromatizado?|Milk from animals was a sweet or flavoured type of
 Name=BD7C2
 Start=26
 Len=1
@@ -2395,7 +2367,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu iogurte líquido ontem|Child drank yogurt drinks yesterday
+Label=Iogurte líquidos?|Child drank yogurt drinks yesterday
 Name=BD7D
 Start=27
 Len=1
@@ -2411,7 +2383,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que bebeu iogurte líquido|Times child drank yogurt drinks
+Label=Quantas vezes (nome) bebeu iogurte?|Times child drank yogurt drinks
 Name=BD7D1
 Start=28
 Len=1
@@ -2432,7 +2404,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O iogurte líquido era adoçado ou aromatizado|Yogurt drinks was a sweet or flavoured type of
+Label=(O iogurte líquido / um dos iogurtes líquidos) foi acrescentado açucar ou aromatizado?|Yogurt drinks was a sweet or flavoured type of
 Name=BD7D2
 Start=29
 Len=1
@@ -2448,7 +2420,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu bebidas com sabor a chocolate ontem|Child drank chocolate-flavoured drinks yesterday
+Label=Bebidas achocolatadas, incluindo as feitas à partir de xaropes ou pós?|Child drank chocolate-flavoured drinks yesterday
 Name=BD7E
 Start=30
 Len=1
@@ -2464,7 +2436,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu sumo de fruta ou bebidas com sabor a fruta ontem|Child drank fruit juice or fruit-flavoured drinks yesterday
+Label=Sumo de fruta ou bebidas à base de fruta, incluindo as preparadas à partir de sumos concentrados ou em pó?|Child drank fruit juice or fruit-flavoured drinks yesterday
 Name=BD7F
 Start=31
 Len=1
@@ -2480,7 +2452,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu refrigerantes, bebidas de malte, desportivas ou energéticas ontem|Child drank sodas, malt, sports or energy drinks yesterday
+Label=Refrigerantes, bebidas à base de malte, bebidas desportivas ou energéticas?|Child drank sodas, malt, sports or energy drinks yesterday
 Name=BD7G
 Start=32
 Len=1
@@ -2496,7 +2468,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu chá, café ou infusões ontem|Child drank tea, coffee, or herbal drinks yesterday
+Label=Chá, café ou infusão à base de plantas?|Child drank tea, coffee, or herbal drinks yesterday
 Name=BD7H
 Start=33
 Len=1
@@ -2512,7 +2484,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O chá, café ou infusão era adoçado|Tea, coffee, or herbal drinks was sweetened
+Label=(A bebida / uma dessas bebidas) era doce?|Tea, coffee, or herbal drinks was sweetened
 Name=BD7H1
 Start=34
 Len=1
@@ -2528,7 +2500,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu caldo ou sopa clara ontem|Child drank clear broth or clear soup yesterday
+Label=Canja ou sopas a base de água, sem ser engrossado e sem pedaços sólidos?|Child drank clear broth or clear soup yesterday
 Name=BD7I
 Start=35
 Len=1
@@ -2544,7 +2516,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança bebeu outro líquido ontem|Child drank any other liquid yesterday
+Label=Quaisquer outros líquidos?|Child drank any other liquid yesterday
 Name=BD7X
 Start=36
 Len=1
@@ -2560,7 +2532,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As outras bebidas eram adoçadas|Other drinks was sweetened
+Label=(A bebida (ou uma dessas bebidas) tinha açúcar?|Other drinks was sweetened
 Name=BD7X2
 Start=37
 Len=1
@@ -2576,7 +2548,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu iogurte (não líquido) ontem|Child ate yogurt other than yogurt drinks yesterday
+Label=Iogurte, que não seja iogurte para beber?|Child ate yogurt other than yogurt drinks yesterday
 Name=BD8A
 Start=38
 Len=1
@@ -2592,7 +2564,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que comeu iogurte|Times ate yogurt
+Label=Quantas vezes (nome) tomou|Times ate yogurt
 Name=BD8A1
 Start=39
 Len=1
@@ -2613,7 +2585,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu alimentos à base de cereais ontem|Child ate foods made from grains yesterday
+Label=Aveia, pão, arroz, macarrão/esparguete, papa ou outros alimentos à base de cereais?|Child ate foods made from grains yesterday
 Name=BD8B
 Start=40
 Len=1
@@ -2629,7 +2601,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu abóbora, cenoura ou outros vegetais amarelos ou alaranjados ontem|Child ate pumpkin, carrots, squash etc. that are yellow or orange inside yesterday
+Label=Abóbora, cenoura, pimento vermelho, batata-doce, que são amarelos ou alaranjados por dentro?|Child ate pumpkin, carrots, squash etc. that are yellow or orange inside yesterday
 Name=BD8C
 Start=41
 Len=1
@@ -2645,7 +2617,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu banana-pão, batata, inhame, mandioca ou outros tubérculos ricos em amido ontem|Child ate plantains, white potatoes, white yams, manioc, cassava etc. any other foods made from starchy roots yesterday
+Label=Banana-da-terra, batata, inhame, matabala, mandioca ou outros alimentos à base de tubérculos que sejam brancos ou claros por dentro?|Child ate plantains, white potatoes, white yams, manioc, cassava etc. any other foods made from starchy roots yesterday
 Name=BD8D
 Start=42
 Len=1
@@ -2661,7 +2633,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu hortícolas de folha verde-escura ontem|Child ate dark green, leafy vegetables yesterday
+Label=Legumes de folhas verdes escuras|Child ate dark green, leafy vegetables yesterday
 Name=BD8E
 Start=43
 Len=1
@@ -2677,7 +2649,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu outros legumes ou hortícolas ontem|Child ate other vegetables yesterday
+Label=Qualquer outro legumes, como feijão-verde pimpinela, tomate cebola.pepino pimentão verde, maqueque, repolho berigela?|Child ate other vegetables yesterday
 Name=BD8F
 Start=44
 Len=1
@@ -2693,7 +2665,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu manga madura, papaia ou outras frutas ricas em vitamina A ontem|Child ate ripe mangoes, papayas etc. any other vitamin A-rich fruits yesterday
+Label=Mangas maduras ou mamão maduros ou|Child ate ripe mangoes, papayas etc. any other vitamin A-rich fruits yesterday
 Name=BD8G
 Start=45
 Len=1
@@ -2709,7 +2681,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu outras frutas ontem|Child ate other fruits yesterday
+Label=Qualquer outro fruto, como|Child ate other fruits yesterday
 Name=BD8H
 Start=46
 Len=1
@@ -2725,7 +2697,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu fígado, rins, coração ou outras vísceras ontem|Child ate liver, kidney, heart or other organ meat yesterday
+Label=Fígado, rins, coração ou outras miudezas?|Child ate liver, kidney, heart or other organ meat yesterday
 Name=BD8I
 Start=47
 Len=1
@@ -2741,7 +2713,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu salsichas, fiambre, bacon, salame, carne enlatada ou outras carnes processadas ontem|Child ate sausages, hot dogs, ham, bacon, salami, canned meat or other processed meats yesterday
+Label=Salsichas, fiambre, bacon, chouriço, salame, carne enlatada?|Child ate sausages, hot dogs, ham, bacon, salami, canned meat or other processed meats yesterday
 Name=BD8J
 Start=48
 Len=1
@@ -2757,7 +2729,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu carne de vaca, porco, borrego, cabra, galinha ou pato ontem|Child ate meat, such as beef, pork, lamb, goat, chicken, duck yesterday
+Label=Qualquer outra carne, como galinha, porco, vaca carneiro, cabrito, pato?|Child ate meat, such as beef, pork, lamb, goat, chicken, duck yesterday
 Name=BD8K
 Start=49
 Len=1
@@ -2773,7 +2745,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu ovos ontem|Child ate eggs yesterday
+Label=Ovos?|Child ate eggs yesterday
 Name=BD8L
 Start=50
 Len=1
@@ -2789,7 +2761,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu peixe fresco ou seco, marisco ou moluscos ontem|Child ate fresh or dried fish or shellfish yesterday
+Label=Peixe fresco ou seco/salgado/fumado, molusco (polvo, lula, choco, búzio), marisco (camarão, santola, lagosta)?|Child ate fresh or dried fish or shellfish yesterday
 Name=BD8M
 Start=51
 Len=1
@@ -2805,7 +2777,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu feijão, ervilhas, lentilhas, frutos de casca rija ou alimentos feitos com estes ontem|Child ate beans, peas, lentils or nuts or any food made from these yesterday
+Label=Feijões, ervilhas, grão de bico, lentilhas, nozes, sementes (amendoim/ginguba, amêndoas, etc.), incluindo qualquer preparação feita com esses alimentos?|Child ate beans, peas, lentils or nuts or any food made from these yesterday
 Name=BD8N
 Start=52
 Len=1
@@ -2821,7 +2793,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu queijo duro ou mole ontem|Child ate hard or soft cheese yesterday
+Label=Queijo de consistência dura ou mole ou outros tipos de queijo?|Child ate hard or soft cheese yesterday
 Name=BD8O
 Start=53
 Len=1
@@ -2837,7 +2809,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu doces, chocolates, bolos, bolachas, gelados ou outros alimentos açucarados ontem|Child ate sweet foods such as chocolates, candies, pastries, cakes, biscuits, frozen treats or other sentinel sweet foods yesterday
+Label=Alimentos com açúcar, como chocolates, doces, bolos, biscoitos, gelados/sorvetes ou picolés, ou outros alimentos com açúcar?|Child ate sweet foods such as chocolates, candies, pastries, cakes, biscuits, frozen treats or other sentinel sweet foods yesterday
 Name=BD8P
 Start=54
 Len=1
@@ -2853,7 +2825,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu batatas fritas, salgadinhos, massas fritas, noodles instantâneos ou outros alimentos fritos e salgados ontem|Child ate chips, crisps, puffs, French fries, fried dough, instant noodles or other sentinel fried and salty foods yesterday
+Label=Chips, folhados, rissois, pastéis, massas instantâneas, ou outros alimentos fritos ou salgados?|Child ate chips, crisps, puffs, French fries, fried dough, instant noodles or other sentinel fried and salty foods yesterday
 Name=BD8Q
 Start=55
 Len=1
@@ -2869,7 +2841,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança comeu outros alimentos sólidos, semissólidos ou moles ontem|Child ate other solid, semi-solid or soft food yesterday
+Label=Outro alimento sólido, semissólido ou mole?|Child ate other solid, semi-solid or soft food yesterday
 Name=BD8X
 Start=56
 Len=1
@@ -2885,7 +2857,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que comeu alimentos sólidos ou semissólidos|Times child ate solid or semi-solid food
+Label=Quantas vezes (nome) comeu alimentos sólidos, semissólidos ou moles ontem, durante o dia e a noite?|Times child ate solid or semi-solid food
 Name=BD9
 Start=57
 Len=1
@@ -2906,7 +2878,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Variável auxiliar para explicação de BD8|Dummy for BD8 explanation
+Label=Agora gostaria de fazer algumas perguntas sobre tudo o que (nome) comeu ontem durante o dia e a noite. Estou interessado em todos os alimentos consumidos, seja em casa ou em outro lugar..|Dummy for BD8 explanation
 Name=BD8DUMMY
 Start=58
 Len=1
@@ -2926,7 +2898,7 @@ Required=No
 RecordLen=220
 
 [Item]
-Label=Tem boletim de vacinação da criança|Has vaccination card for child
+Label=Tem um cartão de vacinação ou um documento de saúde pessoal onde as vacinas do/a (nome) são registadas?|Has vaccination card for child
 Name=IM2
 Start=16
 Len=1
@@ -2936,14 +2908,14 @@ ZeroFill=Yes
 [ValueSet]
 Label=Tem boletim de vacinação da criança
 Name=IM2_VST
-Value=1;SIM, TEM APENAS CARTÃO(ÕES)|YES, HAS ONLY CARD(S)
-Value=2;SIM, TEM APENAS OUTRO DOCUMENTO|YES, HAS ONLY OTHER DOCUMENT
-Value=3;SIM, TEM CARTÃO(ÕES) E OUTRO DOCUMENTO|YES, HAS CARD(S) AND OTHER DOCUMENT
-Value=4;NÃO, NÃO TEM CARTÃO NEM OUTRO DOCUMENTO|NO, HAS NO CARD AND NO OTHER DOCUMENT
+Value=1;SIM, APENAS UMA FICHA / CARTÃO|YES, HAS ONLY CARD(S)
+Value=2;SIM, APENAS UM OUTRO DOCUMENTO|YES, HAS ONLY OTHER DOCUMENT
+Value=3;SIM, UMA FICHA / CARTÃO E OUTRO DOCUMENTO|YES, HAS CARD(S) AND OTHER DOCUMENT
+Value=4;NÃO, NENHUMA FICHA / CARTÃO OU OUTRO DOCUMENTO|NO, HAS NO CARD AND NO OTHER DOCUMENT
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez teve boletim de vacinação|Ever had vaccination card
+Label=Já teve um cartão ou um documento de saúde pessoal para (nome)?|Ever had vaccination card
 Name=IM3
 Start=17
 Len=1
@@ -2958,7 +2930,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Boletim/documento observado|Card - document seen
+Label=Posso ver a ficha/cartão (e/ou) o outro documento?|Card - document seen
 Name=IM5
 Start=18
 Len=1
@@ -2968,10 +2940,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Boletim/documento observado
 Name=IM5_VST
-Value=1;SIM, APENAS CARTÃO(ÕES) VISTO(S)|YES, ONLY CARD(S) SEEN
-Value=2;SIM, APENAS OUTRO DOCUMENTO VISTO|YES, ONLY OTHER DOCUMENT SEEN
-Value=3;SIM, CARTÃO(ÕES) E OUTRO DOCUMENTO VISTOS|YES, CARD(S) AND OTHER DOCUMENT SEEN
-Value=4;NENHUM CARTÃO NEM OUTRO DOCUMENTO VISTO|NO CARD AND NO OTHER DOCUMENT SEEN
+Value=1;SIM, FICHA / CARTÃO VISTO|YES, ONLY CARD(S) SEEN
+Value=2;SIM, OUTRO DOCUMENTO VISTO|YES, ONLY OTHER DOCUMENT SEEN
+Value=3;SIM, FICHA / CARTÃO E OUTRO: DOCUMENTO VISTOS|YES, CARD(S) AND OTHER DOCUMENT SEEN
+Value=4;NEM FICHA / CARTÃO NEM OUTRO: DOCUMENTO VISTO|NO CARD AND NO OTHER DOCUMENT SEEN
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3065,8 +3037,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação BCG
 Name=IM6BD_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3142,8 +3113,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra hepatite B (ao nascer)
 Name=IM6H0D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3219,8 +3189,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral (VOP, ao nascer)
 Name=IM6P0D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3296,8 +3265,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 1 (VOP)
 Name=IM6P1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3373,8 +3341,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 2 (VOP)
 Name=IM6P2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3450,8 +3417,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 3 (VOP)
 Name=IM6P3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3527,8 +3493,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite inativada 1 (VIP)
 Name=IM6I1D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3604,8 +3569,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite inativada 2 (VIP)
 Name=IM6I2D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3681,8 +3645,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 1 (DTP-Hib-HepB)
 Name=IM6PENTA1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3758,8 +3721,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 2 (DTP-Hib-HepB)
 Name=IM6PENTA2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3835,8 +3797,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 3 (DTP-Hib-HepB)
 Name=IM6PENTA3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3912,8 +3873,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 1
 Name=IM6PCV1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -3989,8 +3949,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 2
 Name=IM6PCV2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4066,8 +4025,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 3
 Name=IM6PCV3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4143,8 +4101,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 1
 Name=IM6R1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4220,8 +4177,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 2
 Name=IM6R2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4297,8 +4253,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 3
 Name=IM6R3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4374,8 +4329,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra VASPR/SR 1
 Name=IM6M1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4451,8 +4405,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra VASPR/SR 2
 Name=IM6M2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4528,8 +4481,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra febre-amarela
 Name=IM6YD_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4605,8 +4557,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra reforço Td 1
 Name=IM6TD1D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=66;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -4664,7 +4615,7 @@ Value=6666;DECLARADO PELA MÃE|MOTHER REPORTED
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação A|Participate in campaign, national immunization day A
+Label=Insira a data/tipo da campanha A, antigénios|Participate in campaign, national immunization day A
 Name=IM8A
 Start=195
 Len=1
@@ -4680,7 +4631,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação B|Participate in campaign, national immunization day B
+Label=Insira a data/tipo da campanha B, antigénios|Participate in campaign, national immunization day B
 Name=IM8B
 Start=196
 Len=1
@@ -4696,7 +4647,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação C|Participate in campaign, national immunization day C
+Label=Insira a data/tipo da campanha C, antigénios|Participate in campaign, national immunization day C
 Name=IM8C
 Start=197
 Len=1
@@ -4712,7 +4663,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança recebeu outras vacinas durante campanhas, jornadas de vacinação ou dias de saúde infantil|Child received any other vaccinations during campaigns, immunization days or child health days
+Label=Além do que está registado no documento que nos mostrou, (nome) recebeu outras vacinas, incluindo vacinas recebidas durante as campanhas, dias nacionais de vacinação ou dias de saúde infantil que acabamos de mencionar?|Child received any other vaccinations during campaigns, immunization days or child health days
 Name=IM9
 Start=198
 Len=1
@@ -4728,7 +4679,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu alguma vacina|Child ever received any vaccinations
+Label=(Nome) já recebeu vacinas para prevenir doenças, incluindo vacinas recebidas durante campanhas de vacinação, dias nacionais de vacinação ou dias de saúde infantil?|Child ever received any vaccinations
 Name=IM11
 Start=199
 Len=1
@@ -4744,7 +4695,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação A|Participate in campaign, national immunization day A
+Label=Insira a data/tipo da campanha A, antigénios|Participate in campaign, national immunization day A
 Name=IM12A
 Start=200
 Len=1
@@ -4760,7 +4711,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação B|Participate in campaign, national immunization day B
+Label=Insira a data/tipo da campanha B, antigénios|Participate in campaign, national immunization day B
 Name=IM12B
 Start=201
 Len=1
@@ -4776,7 +4727,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Participação na campanha/jornada nacional de vacinação C|Participate in campaign, national immunization day C
+Label=Insira a data/tipo da campanha C, antigénios|Participate in campaign, national immunization day C
 Name=IM12C
 Start=202
 Len=1
@@ -4792,7 +4743,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu a vacina BCG|Child ever received BCG vaccination
+Label=O/A (nome) já recebeu alguma vez a vacina do BCG contra à tuberculose, quer dizer uma injecção no braço que geralmente deixa uma cicatriz?|Child ever received BCG vaccination
 Name=IM14
 Start=203
 Len=1
@@ -4808,7 +4759,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Vacina contra a hepatite B administrada ao nascer ou pouco depois|Hepatitis B vaccination received at or soon after birth
+Label=Ao nascer ou pouco depois, (nome) foi vacinado(a) contra a hepatite B, ou seja, recebeu uma injeção na parte externa da coxa para prevenir a hepatite B?|Hepatitis B vaccination received at or soon after birth
 Name=IM15
 Start=204
 Len=1
@@ -4824,7 +4775,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Vacina contra a hepatite B administrada nas primeiras 24 horas após o nascimento|Hepatitis B vaccination received within 24 hours of birth
+Label=(Nome) recebeu isso nas 24 horas seguintes ao nascimento?|Hepatitis B vaccination received within 24 hours of birth
 Name=IM15A
 Start=205
 Len=1
@@ -4840,7 +4791,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu vacina oral contra a poliomielite|Child ever received oral Polio vaccination
+Label=O/A (nome) recebeu alguma vez uma vacina em forma de gotas na boca para protege-lo/la contra a pólio?|Child ever received oral Polio vaccination
 Name=IM16
 Start=206
 Len=1
@@ -4856,7 +4807,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Primeira vacina oral contra a poliomielite nas primeiras duas semanas de vida ou posteriormente|First oral polio vaccination in the first two weeks after birth or later
+Label=(Nome) recebeu a primeira vacina oral contra a poliomielite nas duas primeiras semanas após o nascimento ou mais tarde?|First oral polio vaccination in the first two weeks after birth or later
 Name=IM17
 Start=207
 Len=1
@@ -4866,13 +4817,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Primeira vacina oral contra a poliomielite nas primeiras duas semanas de vida ou posteriormente
 Name=IM17_VST
-Value=1;PRIMEIRAS DUAS SEMANAS|FIRST TWO WEEKS
+Value=1;NAS DUAS PRIMEIRAS SEMANAS|FIRST TWO WEEKS
 Value=2;MAIS TARDE|LATER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses de vacina oral contra a poliomielite recebidas|Times received oral Polio vaccination
+Label=Quantas vezes o/a (nome) recebeu a vacina contra a pólio?|Times received oral Polio vaccination
 Name=IM18
 Start=208
 Len=1
@@ -4893,7 +4844,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu vacina injetável contra a poliomielite|Child ever received injected Polio vaccination
+Label=(Nome) já recebeu uma vacina injetável contra a poliomielite, ou seja, uma injeção no braço para protegê-lo contra a pólio?|Child ever received injected Polio vaccination
 Name=IM19
 Start=209
 Len=1
@@ -4909,7 +4860,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses de vacina injetável contra a poliomielite recebidas|Times received injected Polio vaccination
+Label=Quantas vezes a vacina contra à polio foi administrada?|Times received injected Polio vaccination
 Name=IM19A
 Start=210
 Len=1
@@ -4930,7 +4881,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu a vacina pentavalente|Child ever received Pentavelent vaccination
+Label=O/A (nome) recebeu alguma vez a vacina do Penta, quer dizer uma injecção na coxa para evitar de contrair o Tétano, a Coqueluche, a Difteria, a Hepatite B e à Haemophilus influenza de tipo B?|Child ever received Pentavelent vaccination
 Name=IM20
 Start=211
 Len=1
@@ -4946,7 +4897,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses de vacina pentavalente recebidas|Times received Pentavelent vaccination
+Label=Quantas vezes o/a (nome) recebeu a vacina do Penta?|Times received Pentavelent vaccination
 Name=IM21
 Start=212
 Len=1
@@ -4967,7 +4918,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu vacina pneumocócica conjugada|Child ever given Pneumococcal Conjugate vaccination
+Label=O/A (nome) já recebeu alguma vez a vacina de PCV, quer dizer uma injecção na coxa esquerda para evitar de contrair Pneumonia?|Child ever given Pneumococcal Conjugate vaccination
 Name=IM22
 Start=213
 Len=1
@@ -4983,7 +4934,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses de vacina pneumocócica conjugada recebidas|Times received Pneumococcal Conjugate vaccination
+Label=Quantas vezes o/a (nome) recebeu a vacina do PCV?|Times received Pneumococcal Conjugate vaccination
 Name=IM23
 Start=214
 Len=1
@@ -5004,7 +4955,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu vacina contra o rotavírus|Child ever given Rotavirus vaccination
+Label=O/A (nome) já recebeu a vacina contra o Rotavírus - ou seja, um líquido na boca para prevenir a diarreia?|Child ever given Rotavirus vaccination
 Name=IM24
 Start=215
 Len=1
@@ -5020,7 +4971,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses de vacina contra o rotavírus recebidas|Times received Rotavirus vaccination
+Label=Quantas vezes a vacina contra o rotavírus foi administrada?|Times received Rotavirus vaccination
 Name=IM25
 Start=216
 Len=1
@@ -5041,7 +4992,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu a vacina VASPR/SR|Child ever received MMR/MR vaccination
+Label=O/A (nome) já recebeu ROR - uma injeção no braço aos 9 meses de idade ou mais para prevenir Sarampo e Rubéola?|Child ever received MMR/MR vaccination
 Name=IM26
 Start=217
 Len=1
@@ -5057,7 +5008,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses da vacina VASPR/SR recebidas|Times received MMR/MR vaccination
+Label=Quantas vezes a vacina ROR foi administrada?|Times received MMR/MR vaccination
 Name=IM26A
 Start=218
 Len=1
@@ -5078,7 +5029,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu a vacina contra a febre-amarela|Child ever received Yellow Fever vaccination
+Label=O/A (nome) já recebeu alguma vez a vacina contra a Febre-Amarela, quer dizer uma injecção no braço na idade de 9 meses ou mais para prevenir contra febre-amarela?|Child ever received Yellow Fever vaccination
 Name=IM27
 Start=219
 Len=1
@@ -5094,7 +5045,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança alguma vez recebeu uma dose de reforço da vacina Td|Child ever received Td Booster vaccination
+Label=O/A (nome) já recebeu Td Booster - isto é, uma injeção na coxa com 1 ano de idade ou mais - para aumentar a imunidade contra a difteria e o tétano?|Child ever received Td Booster vaccination
 Name=IM27A
 Start=220
 Len=1
@@ -5117,7 +5068,7 @@ Required=No
 RecordLen=59
 
 [Item]
-Label=A criança teve diarreia nas últimas duas semanas|Child had diarrhoea in last 2 weeks
+Label=(Nome) teve diarreia nas últimas duas semanas?|Child had diarrhoea in last 2 weeks
 Name=DA1
 Start=16
 Len=1
@@ -5133,7 +5084,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a diarreia, deram-lhe mais ou menos líquidos para beber|Child was given less or more to drink during diarrhoea
+Label=Gostaria de saber qual quantidade de líquidos foi dada a (nome) durante a sua diarreia. Foi dado a beber a (nome) menos do que o habitual, aproximadamente a mesma quantidade ou mais do que o habitual?|Child was given less or more to drink during diarrhoea
 Name=DA3
 Start=17
 Len=1
@@ -5145,14 +5096,14 @@ Label=Durante a diarreia, deram-lhe mais ou menos líquidos para beber
 Name=DA3_VS1
 Value=1;MUITO MENOS|MUCH LESS
 Value=2;UM POUCO MENOS|SOMEWHAT LESS
-Value=3;MAIS OU MENOS O MESMO|ABOUT THE SAME
+Value=3;A MESMA QUANTIDADE|ABOUT THE SAME
 Value=4;MAIS|MORE
-Value=5;NADA PARA BEBER|NOTHING TO DRINK
+Value=5;NÃO BEBEU NADA|NOTHING TO DRINK
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a diarreia, deram-lhe mais ou menos alimentos para comer|Child was given less or more to eat during diarrhoea
+Label=Durante o período em que (nome) teve diarreia, deram-lhe menos comida do que o habitual, aproximadamente a mesma quantidade, mais do que o habitual, ou nada para comer?|Child was given less or more to eat during diarrhoea
 Name=DA4
 Start=18
 Len=1
@@ -5164,15 +5115,15 @@ Label=Durante a diarreia, deram-lhe mais ou menos alimentos para comer
 Name=DA4_VS1
 Value=1;MUITO MENOS|MUCH LESS
 Value=2;UM POUCO MENOS|SOMEWHAT LESS
-Value=3;MAIS OU MENOS O MESMO|ABOUT THE SAME
+Value=3;A MESMA QUANTIDADE|ABOUT THE SAME
 Value=4;MAIS|MORE
-Value=5;DEIXOU DE DAR ALIMENTOS|STOPPED FOOD
-Value=7;NUNCA DEU ALIMENTOS|NEVER GAVE FOOD
+Value=5;PAROU A ALIMENTAÇÃO|STOPPED FOOD
+Value=7;NUNCA RECEBEU ALIMENTO|NEVER GAVE FOOD
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Procurou aconselhamento ou tratamento para a diarreia em alguma fonte|Sought advice or treatment for the diarrhoea from any source
+Label=Procurou aconselhamento ou tratamento para diarreia?|Sought advice or treatment for the diarrhoea from any source
 Name=DA5
 Start=19
 Len=1
@@ -5188,7 +5139,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde procurou cuidados|Place sought care
+Label=Onde é que procurou aconselhamento ou tratamento?|Place sought care
 Name=DA6
 Start=20
 Len=22
@@ -5197,25 +5148,25 @@ DataType=Alpha
 [ValueSet]
 Label=Local onde procurou cuidados
 Name=DA6_VS1
-Value='A                     ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value='B                     ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value='C                     ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value='D                     ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='E                     ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value='G                     ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value='H                     ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value='I                     ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value='J                     ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value='K                     ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value='L                     ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value='N                     ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
+Value='A                     ';SETOR MÉDICO PÚBLICO: HOSPITAL|GOVERNMENT HOSPITAL
+Value='B                     ';SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT HEALTH CENTRE
+Value='C                     ';SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value='D                     ';SETOR MÉDICO PÚBLICO: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value='E                     ';SETOR MÉDICO PÚBLICO: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value='G                     ';OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value='H                     ';SETOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value='I                     ';SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value='J                     ';SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value='K                     ';AGENTE DE SAÚDE COMUNITÁRIA: (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value='L                     ';AGENTE DE SAÚDE COMUNITÁRIA: CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
+Value='N                     ';OUTROS CUIDADOS MÉDICOS PRIVADOS|OTHER PRIVATE MEDICAL
 Value='O                     ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='P                     ';CLÍNICA DE ONG|NGO CLINIC
 Value='Q                     ';OUTRA ONG|OTHER NGO
 Value='W                     ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value='S                     ';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value='T                     ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value='U                     ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value='S                     ';OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value='T                     ';OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value='U                     ';OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value='X                     ';OUTRO|OTHER
 Value='Z                     ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?                     ';SEM RESPOSTA|NO RESPONSE
@@ -5231,8 +5182,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital público
 Name=DA6A_VS1
-Value='A';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=' '
+Value='A' ' ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5246,8 +5196,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Centro de saúde público
 Name=DA6B_VS1
-Value='B';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=' '
+Value='B' ' ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5261,8 +5210,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Posto de saúde público
 Name=DA6C_VS1
-Value='C';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=' '
+Value='C' ' ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5276,8 +5224,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde
 Name=DA6D_VS1
-Value='D';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='D' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5291,8 +5238,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel/equipa de proximidade
 Name=DA6E_VS1
-Value='E';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=' '
+Value='E' ' ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5306,8 +5252,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço público de saúde
 Name=DA6G_VS1
-Value='G';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=' '
+Value='G' ' ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5321,8 +5266,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital/clínica privada
 Name=DA6H_VS1
-Value='H';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=' '
+Value='H' ' ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5336,8 +5280,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Médico privado
 Name=DA6I_VS1
-Value='I';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=' '
+Value='I' ' ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5351,8 +5294,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Farmácia privada
 Name=DA6J_VS1
-Value='J';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=' '
+Value='J' ' ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5366,8 +5308,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde não governamental
 Name=DA6K_VS1
-Value='K';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=' '
+Value='K' ' ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5381,8 +5322,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel privada
 Name=DA6L_VS1
-Value='L';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value=' '
+Value='L' ' ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5396,8 +5336,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço privado de saúde
 Name=DA6N_VS1
-Value='N';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
-Value=' '
+Value='N' ' ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5411,8 +5350,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital de ONG
 Name=DA6O_VS1
-Value='O';HOSPITAL DE ONG|NGO HOSPITAL
-Value=' '
+Value='O' ' ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5426,8 +5364,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica de ONG
 Name=DA6P_VS1
-Value='P';CLÍNICA DE ONG|NGO CLINIC
-Value=' '
+Value='P' ' ';CLÍNICA DE ONG|NGO CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5441,8 +5378,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outra ONG
 Name=DA6Q_VS1
-Value='Q';OUTRA ONG|OTHER NGO
-Value=' '
+Value='Q' ' ';OUTRA ONG|OTHER NGO
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5456,8 +5392,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe se público, privado ou ONG
 Name=DA6W_VS1
-Value='W';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=' '
+Value='W' ' ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5471,8 +5406,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Familiar/amigo
 Name=DA6S_VS1
-Value='S';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='S' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5486,8 +5420,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Loja/mercado/rua
 Name=DA6T_VS1
-Value='T';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=' '
+Value='T' ' ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5501,8 +5434,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Curandeiro/praticante de medicina tradicional
 Name=DA6U_VS1
-Value='U';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
-Value=' '
+Value='U' ' ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5516,8 +5448,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro
 Name=DA6X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5531,8 +5462,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe/não se lembra
 Name=DA6Z_VS1
-Value='Z';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
-Value=' '
+Value='Z' ' ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5546,11 +5476,10 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Sem resposta
 Name=DA6NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Primeiro local onde procurou cuidados|Place first sought care
+Label=Onde procurou aconselhamento ou tratamento pela primeira vez? Se não conseguir determinar se se trata de um prestador público, privado ou ligado a uma ONG, registe temporariamente «76» até saber qual é a categoria adequada para a resposta.|Place first sought care
 Name=DA8
 Start=42
 Len=2
@@ -5560,31 +5489,31 @@ ZeroFill=Yes
 [ValueSet]
 Label=Primeiro local onde procurou cuidados
 Name=DA8_VS1
-Value=11;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=12;CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=13;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=14;AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=15;CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=16;OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=21;HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=22;MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=23;FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=24;AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=25;CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value=26;OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
+Value=11;SETOR MÉDICO PÚBLICO: HOSPITAL|GOVERNMENT HOSPITAL
+Value=12;SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT HEALTH CENTRE
+Value=13;SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value=14;SETOR MÉDICO PÚBLICO: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value=15;SETOR MÉDICO PÚBLICO: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value=16;OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value=21;SETOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value=22;SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value=23;SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value=24;AGENTE DE SAÚDE COMUNITÁRIA: (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value=25;AGENTE DE SAÚDE COMUNITÁRIA: CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
+Value=26;OUTROS CUIDADOS MÉDICOS PRIVADOS|OTHER PRIVATE MEDICAL
 Value=31;HOSPITAL DE ONG|NGO HOSPITAL
 Value=32;CLÍNICA DE ONG|NGO CLINIC
 Value=36;OUTRA ONG|OTHER NGO
 Value=76;NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=61;FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=62;LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=63;CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value=61;OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value=62;OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value=63;OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança recebeu solução de sais de reidratação oral preparada a partir de saqueta|Child given ORS packet solution
+Label=Um SRO feito a partir de uma saqueta especial chamado soro oral (ou soro de reidratação oral, SRO)?|Child given ORS packet solution
 Name=DA9A
 Start=44
 Len=1
@@ -5600,7 +5529,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança recebeu solução de reidratação oral líquida pré-embalada|Child given pre-packaged ORS liquid
+Label=O líquido SRO já preparado?|Child given pre-packaged ORS liquid
 Name=DA9B
 Start=45
 Len=1
@@ -5616,7 +5545,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança recebeu comprimidos ou xarope de zinco|Child given zinc tablets or syrup
+Label=Comprimidos ou xarope de zinco?|Child given zinc tablets or syrup
 Name=DA9C
 Start=46
 Len=1
@@ -5632,7 +5561,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A criança recebeu solução caseira recomendada pelas autoridades de saúde|Child given government-recommended home-made fluid
+Label=Insira o líquido caseiro recomendado pelo governo?|Child given government-recommended home-made fluid
 Name=DA9D
 Start=47
 Len=1
@@ -5648,7 +5577,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Foi administrado outro tratamento para a diarreia|Anything else given to treat the diarrhoea
+Label=Foi dado mais alguma coisa para tratar a diarreia?|Anything else given to treat the diarrhoea
 Name=DA10
 Start=48
 Len=1
@@ -5664,7 +5593,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outro tratamento|Other treatment
+Label=O que foi dado para tratar a diarreia? Insista|Other treatment
 Name=DA11
 Start=49
 Len=11
@@ -5673,15 +5602,15 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento
 Name=DA11_VS1
-Value='A          ';COMPRIMIDO OU XAROPE: ANTIBIÓTICO|PILL OR SYRUP: ANTIBIOTIC
-Value='B          ';COMPRIMIDO OU XAROPE: ANTIMOTILIDADE (ANTIDIARREICO)|PILL OR SYRUP: ANTIMOTILITY (ANTI-DIARRHOEA)
-Value='G          ';COMPRIMIDO OU XAROPE: OUTRO|PILL OR SYRUP: OTHER
-Value='H          ';COMPRIMIDO OU XAROPE: DESCONHECIDO|PILL OR SYRUP: UNKNOWN
-Value='L          ';INJEÇÃO: ANTIBIÓTICO|INJECTION: ANTIBIOTIC
-Value='M          ';INJEÇÃO: NÃO ANTIBIÓTICO|INJECTION: NON-ANTIBIOTIC
-Value='N          ';INJEÇÃO: DESCONHECIDA|INJECTION: UNKNOWN
-Value='O          ';INTRAVENOSO (IV)|INTRAVENOUS (IV)
-Value='Q          ';REMÉDIO CASEIRO / MEDICINA À BASE DE PLANTAS|HOME REMEDY / HERBAL MEDICINE
+Value='A          ';COMPRIMIDOS OU XAROPE: ANTIBIÓTICOS|PILL OR SYRUP: ANTIBIOTIC
+Value='B          ';COMPRIMIDOS OU XAROPE: ANTIMOTILIDADE (ANTIDIARREICO)|PILL OR SYRUP: ANTIMOTILITY (ANTI-DIARRHOEA)
+Value='G          ';COMPRIMIDOS OU XAROPE: OUTRO COMPRIMIDO OU XAROPE|PILL OR SYRUP: OTHER
+Value='H          ';COMPRIMIDOS OU XAROPE: COMPRIMIDO OU XAROPE DESCONHECIDOS|PILL OR SYRUP: UNKNOWN
+Value='L          ';INJEÇÃO: ANTIBIÓTICOS|INJECTION: ANTIBIOTIC
+Value='M          ';INJEÇÃO: NÃO ANTIBIÓTICOS|INJECTION: NON-ANTIBIOTIC
+Value='N          ';INJEÇÃO: INJEÇÃO DESCONHECIDA|INJECTION: UNKNOWN
+Value='O          ';INTRAVENOSA (IV)|INTRAVENOUS (IV)
+Value='Q          ';ERVAS MEDICINAIS|HOME REMEDY / HERBAL MEDICINE
 Value='X          ';OUTRO|OTHER
 Value='?          ';SEM RESPOSTA|NO RESPONSE
 
@@ -5696,8 +5625,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (comprimido ou xarope): Antibiótico
 Name=DA11A_VS1
-Value='A';COMPRIMIDO OU XAROPE: ANTIBIÓTICO|PILL OR SYRUP: ANTIBIOTIC
-Value=' '
+Value='A' ' ';COMPRIMIDO OU XAROPE: ANTIBIÓTICO|PILL OR SYRUP: ANTIBIOTIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5711,8 +5639,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (comprimido ou xarope): Antidiarreico
 Name=DA11B_VS1
-Value='B';COMPRIMIDO OU XAROPE: ANTIMOTILIDADE (ANTIDIARREICO)|PILL OR SYRUP: ANTIMOTILITY (ANTI-DIARRHOEA)
-Value=' '
+Value='B' ' ';COMPRIMIDO OU XAROPE: ANTIMOTILIDADE (ANTIDIARREICO)|PILL OR SYRUP: ANTIMOTILITY (ANTI-DIARRHOEA)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5726,8 +5653,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (comprimido ou xarope): Outro
 Name=DA11G_VS1
-Value='G';COMPRIMIDO OU XAROPE: OUTRO COMPRIMIDO OU XAROPE|PILL OR SYRUP: OTHER PILL OR SYRUP
-Value=' '
+Value='G' ' ';COMPRIMIDO OU XAROPE: OUTRO COMPRIMIDO OU XAROPE|PILL OR SYRUP: OTHER PILL OR SYRUP
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5741,8 +5667,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (comprimido ou xarope): Desconhecido
 Name=DA11H_VS1
-Value='H';COMPRIMIDO OU XAROPE: COMPRIMIDO OU XAROPE DESCONHECIDO|PILL OR SYRUP: UNKNOWN PILL OR SYRUP
-Value=' '
+Value='H' ' ';COMPRIMIDO OU XAROPE: COMPRIMIDO OU XAROPE DESCONHECIDO|PILL OR SYRUP: UNKNOWN PILL OR SYRUP
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5756,8 +5681,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (injeção): Antibiótico
 Name=DA11L_VS1
-Value='L';INJEÇÃO: ANTIBIÓTICO|INJECTION: ANTIBIOTIC
-Value=' '
+Value='L' ' ';INJEÇÃO: ANTIBIÓTICO|INJECTION: ANTIBIOTIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5771,8 +5695,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (injeção): Não antibiótico
 Name=DA11M_VS1
-Value='M';INJEÇÃO: NÃO ANTIBIÓTICO|INJECTION: NON-ANTIBIOTIC
-Value=' '
+Value='M' ' ';INJEÇÃO: NÃO ANTIBIÓTICO|INJECTION: NON-ANTIBIOTIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5786,8 +5709,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento (injeção): Desconhecido
 Name=DA11N_VS1
-Value='N';INJEÇÃO: INJEÇÃO DESCONHECIDA|INJECTION: UNKNOWN INJECTION
-Value=' '
+Value='N' ' ';INJEÇÃO: INJEÇÃO DESCONHECIDA|INJECTION: UNKNOWN INJECTION
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5801,8 +5723,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento: Via intravenosa (IV)
 Name=DA11O_VS1
-Value='O';INTRAVENOSO (IV)|INTRAVENOUS (IV)
-Value=' '
+Value='O' ' ';INTRAVENOSO (IV)|INTRAVENOUS (IV)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5816,8 +5737,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento: Remédio caseiro/fitoterapia
 Name=DA11Q_VS1
-Value='Q';REMÉDIO CASEIRO / MEDICINA À BASE DE PLANTAS|HOME REMEDY / HERBAL MEDICINE
-Value=' '
+Value='Q' ' ';REMÉDIO CASEIRO / MEDICINA À BASE DE PLANTAS|HOME REMEDY / HERBAL MEDICINE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5831,8 +5751,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento: Outro
 Name=DA11X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5846,8 +5765,7 @@ DataType=Alpha
 [ValueSet]
 Label=Outro tratamento: Sem resposta
 Name=DA11NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Record]
 Label=Procura de cuidados e tratamento de sintomas de IRA|Care-seeking and Treatment of Symptoms of ARI
@@ -5857,7 +5775,7 @@ Required=No
 RecordLen=57
 
 [Item]
-Label=A criança teve tosse nas últimas duas semanas|Child ill with cough in the last 2 weeks
+Label=Nas últimas duas semanas, o/a (nome) esteve com tosse em algum momento?|Child ill with cough in the last 2 weeks
 Name=AR1
 Start=16
 Len=1
@@ -5873,7 +5791,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Dificuldade em respirar nas últimas duas semanas|Difficulty breathing in the last 2 weeks
+Label=Nas últimas duas semanas, (nome) teve respiração rápida, curta e forte ou dificuldade em respirar?|Difficulty breathing in the last 2 weeks
 Name=AR2
 Start=17
 Len=1
@@ -5889,7 +5807,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Dificuldade respiratória causada por problema no peito ou nariz entupido|Difficulty breathing due to problem in chest or blocked nose
+Label=Estas dificuldades respiratórias foram devidas a um problema no peito ou nariz entupido ou que escorria?|Difficulty breathing due to problem in chest or blocked nose
 Name=AR3
 Start=18
 Len=1
@@ -5899,15 +5817,15 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dificuldade respiratória causada por problema no peito ou nariz entupido
 Name=AR3_VS1
-Value=1;PROBLEMA APENAS NO PEITO|PROBLEM IN CHEST ONLY
-Value=2;APENAS NARIZ ENTUPIDO OU A PINGAR|BLOCKED OR RUNNY NOSE ONLY
+Value=1;PROBLEMAS NO PEITO APENAS|PROBLEM IN CHEST ONLY
+Value=2;NARIZ ENTUPIDO / ESCORRIA APENAS|BLOCKED OR RUNNY NOSE ONLY
 Value=3;AMBOS|BOTH
 Value=6;OUTRO|OTHER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Procurou aconselhamento ou tratamento para a doença|Sought advice or treatment for illness
+Label=Já procurou aconselhamento ou tratamento para a doença em algum lugar?|Sought advice or treatment for illness
 Name=AR4
 Start=19
 Len=1
@@ -5923,7 +5841,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde procurou cuidados|Place sought care
+Label=Onde procurou aconselhamento ou tratamento? Insista: Em outro lugar? Anote todos os prestadores mencionados, mas não faça sugestões.|Place sought care
 Name=AR5
 Start=20
 Len=22
@@ -5932,25 +5850,25 @@ DataType=Alpha
 [ValueSet]
 Label=Local onde procurou cuidados
 Name=AR5_VS1
-Value='A                     ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value='B                     ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value='C                     ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value='D                     ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='E                     ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value='G                     ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value='H                     ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value='I                     ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value='J                     ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value='K                     ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value='L                     ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value='N                     ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
+Value='A                     ';SETOR MÉDICO PÚBLICO: HOSPITAL|GOVERNMENT HOSPITAL
+Value='B                     ';SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT HEALTH CENTRE
+Value='C                     ';SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value='D                     ';SETOR MÉDICO PÚBLICO: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value='E                     ';SETOR MÉDICO PÚBLICO: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value='G                     ';OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value='H                     ';SETOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value='I                     ';SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value='J                     ';SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value='K                     ';AGENTE DE SAÚDE COMUNITÁRIA: (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value='L                     ';AGENTE DE SAÚDE COMUNITÁRIA: CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
+Value='N                     ';OUTROS CUIDADOS MÉDICOS PRIVADOS|OTHER PRIVATE MEDICAL
 Value='O                     ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='P                     ';CLÍNICA DE ONG|NGO CLINIC
 Value='Q                     ';OUTRA ONG|OTHER NGO
 Value='W                     ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value='S                     ';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value='T                     ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value='U                     ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value='S                     ';OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value='T                     ';OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value='U                     ';OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value='X                     ';OUTRO|OTHER
 Value='Z                     ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?                     ';SEM RESPOSTA|NO RESPONSE
@@ -5966,8 +5884,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital público
 Name=AR5A_VS1
-Value='A';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=' '
+Value='A' ' ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5981,8 +5898,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Centro de saúde público
 Name=AR5B_VS1
-Value='B';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=' '
+Value='B' ' ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5996,8 +5912,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Posto de saúde público
 Name=AR5C_VS1
-Value='C';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=' '
+Value='C' ' ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6011,8 +5926,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde
 Name=AR5D_VS1
-Value='D';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='D' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6026,8 +5940,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel/equipa de proximidade
 Name=AR5E_VS1
-Value='E';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=' '
+Value='E' ' ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6041,8 +5954,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço público de saúde
 Name=AR5G_VS1
-Value='G';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=' '
+Value='G' ' ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6056,8 +5968,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital/clínica privada
 Name=AR5H_VS1
-Value='H';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=' '
+Value='H' ' ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6071,8 +5982,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Médico privado
 Name=AR5I_VS1
-Value='I';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=' '
+Value='I' ' ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6086,8 +5996,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Farmácia privada
 Name=AR5J_VS1
-Value='J';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=' '
+Value='J' ' ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6101,8 +6010,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde não governamental
 Name=AR5K_VS1
-Value='K';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=' '
+Value='K' ' ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6116,8 +6024,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel privada
 Name=AR5L_VS1
-Value='L';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value=' '
+Value='L' ' ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6131,8 +6038,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço privado de saúde
 Name=AR5N_VS1
-Value='N';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
-Value=' '
+Value='N' ' ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6146,8 +6052,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital de ONG
 Name=AR5O_VS1
-Value='O';HOSPITAL DE ONG|NGO HOSPITAL
-Value=' '
+Value='O' ' ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6161,8 +6066,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica de ONG
 Name=AR5P_VS1
-Value='P';CLÍNICA DE ONG|NGO CLINIC
-Value=' '
+Value='P' ' ';CLÍNICA DE ONG|NGO CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6176,8 +6080,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outra ONG
 Name=AR5Q_VS1
-Value='Q';OUTRA ONG|OTHER NGO
-Value=' '
+Value='Q' ' ';OUTRA ONG|OTHER NGO
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6191,8 +6094,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe se público ou privado
 Name=AR5W_VS1
-Value='W';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=' '
+Value='W' ' ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6206,8 +6108,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Familiar/amigo
 Name=AR5S_VS1
-Value='S';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='S' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6221,8 +6122,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Loja/mercado/rua
 Name=AR5T_VS1
-Value='T';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=' '
+Value='T' ' ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6236,8 +6136,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Curandeiro/praticante de medicina tradicional
 Name=AR5U_VS1
-Value='U';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
-Value=' '
+Value='U' ' ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6251,8 +6150,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro
 Name=AR5X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6266,8 +6164,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe/não se lembra
 Name=AR5Z_VS1
-Value='Z';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
-Value=' '
+Value='Z' ' ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6281,11 +6178,10 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Sem resposta
 Name=AR5NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Primeiro local onde procurou cuidados|Place first sought care
+Label=Onde procurou aconselhamento ou tratamento pela primeira vez? Se não conseguir determinar se se trata de um prestador público, privado ou associado a uma ONG na AR5, registe temporariamente « 76 » até saber qual é a categoria adequada para a resposta.|Place first sought care
 Name=AR7
 Start=42
 Len=2
@@ -6295,31 +6191,31 @@ ZeroFill=Yes
 [ValueSet]
 Label=Primeiro local onde procurou cuidados
 Name=AR7_VS1
-Value=11;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=12;CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=13;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
+Value=11;SETOR MÉDICO PÚBLICO: HOSPITAL|GOVERNMENT HOSPITAL
+Value=12;SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT HEALTH CENTRE
+Value=13;SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE GOVERNAMENTAL|GOVERNMENT HEALTH POST
 Value=14;AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=15;CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=16;OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=21;HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=22;MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=23;FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=24;AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=25;CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value=26;OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
+Value=15;AGENTE DE SAUDE COMUNITÁRIA14: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value=16;OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value=21;SETOR MÉDICO PRIVADO: HOSPITAL PRIVADO / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value=22;SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value=23;SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value=24;AGENTE DE SAÚDE COMUNITÁRIA: (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value=25;AGENTE DE SAÚDE COMUNITÁRIA: CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
+Value=26;OUTROS CUIDADOS MÉDICOS PRIVADOS|OTHER PRIVATE MEDICAL
 Value=31;HOSPITAL DE ONG|NGO HOSPITAL
 Value=32;CLÍNICA DE ONG|NGO CLINIC
 Value=36;OUTRA ONG|OTHER NGO
 Value=76;NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=61;FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=62;LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=63;CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value=61;OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value=62;OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value=63;OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de dias após o início da doença até procurar cuidados|How many days after illness first sought care
+Label=Quantos dias após o início da doença procurou aconselhamento ou tratamento pela primeira vez para (nome)?|How many days after illness first sought care
 Name=AR8
 Start=44
 Len=2
@@ -6330,13 +6226,12 @@ ZeroFill=Yes
 Label=Número de dias após o início da doença até procurar cuidados
 Name=AR8_VS1
 Value=0;NO MESMO DIA|SAME DAY
-Value=1;NO DIA SEGUINTE|NEXT DAY
-Value=2:95
+Value=1 2:95;NO DIA SEGUINTE|NEXT DAY
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tomou medicamentos para tratar esta doença|Took medicine to treat this illness
+Label=Em algum momento durante o período em que esteve doente, o/a (nome) recebeu algum medicamento para tratar esta doença?|Took medicine to treat this illness
 Name=AR9
 Start=46
 Len=1
@@ -6352,7 +6247,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Medicamento tomado|Medicine taken
+Label=Que medicamento foi dado a (nome)?|Medicine taken
 Name=AR10
 Start=47
 Len=11
@@ -6363,14 +6258,14 @@ Label=Medicamento tomado
 Name=AR10_VS1
 Value='L          ';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
 Value='M          ';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
-Value='N          ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
-Value='O          ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
+Value='N          ';OUTRO ANTIBIÓTICO: PÍLULA / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
+Value='O          ';OUTRO ANTIBIÓTICO: EM INJEÇÃO / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
 Value='R          ';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
-Value='S          ';ASPIRINA|ASPIRIN
-Value='T          ';IBUPROFENO|IBUPROFEN
-Value='W          ';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
+Value='S          ';PARACETAMOL / PANADOL /: ASPIRINA|ASPIRIN
+Value='T          ';PARACETAMOL / PANADOL /: IBUPROFENO|IBUPROFEN
+Value='W          ';APENAS O NOME DA MARCA ESTÁ REGISTADO|ONLY BRAND NAME RECORDED
 Value='X          ';OUTRO|OTHER
-Value='Z          ';NÃO SABE|DK
+Value='Z          ';NS / NÃO SE LEMBRA|DK
 Value='?          ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6384,8 +6279,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Amoxicilina
 Name=AR10L_VS1
-Value='L';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
-Value=' '
+Value='L' ' ';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6399,8 +6293,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Cotrimoxazol
 Name=AR10M_VS1
-Value='M';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
-Value=' '
+Value='M' ' ';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6414,8 +6307,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Outro comprimido/xarope
 Name=AR10N_VS1
-Value='N';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
-Value=' '
+Value='N' ' ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6429,8 +6321,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Outra injeção/perfusão IV
 Name=AR10O_VS1
-Value='O';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
-Value=' '
+Value='O' ' ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6444,8 +6335,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Paracetamol/Panadol/acetaminofeno
 Name=AR10R_VS1
-Value='R';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
-Value=' '
+Value='R' ' ';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6459,8 +6349,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Aspirina
 Name=AR10S_VS1
-Value='S';ASPIRINA|ASPIRIN
-Value=' '
+Value='S' ' ';ASPIRINA|ASPIRIN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6474,8 +6363,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Ibuprofeno
 Name=AR10T_VS1
-Value='T';IBUPROFENO|IBUPROFEN
-Value=' '
+Value='T' ' ';IBUPROFENO|IBUPROFEN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6489,8 +6377,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Apenas a marca foi registada
 Name=AR10W_VS1
-Value='W';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
-Value=' '
+Value='W' ' ';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6504,8 +6391,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Outro
 Name=AR10X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6519,8 +6405,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Não sabe
 Name=AR10Z_VS1
-Value='Z';NÃO SABE|DK
-Value=' '
+Value='Z' ' ';NÃO SABE|DK
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6534,8 +6419,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Sem resposta
 Name=AR10NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Record]
 Label=Malária: Procura de cuidados e tratamento|Malaria: Care-seeking and Treatment
@@ -6545,7 +6429,7 @@ Required=No
 RecordLen=67
 
 [Item]
-Label=A criança teve febre nas últimas duas semanas|Child ill with fever in the last 2 weeks
+Label=Nas últimas duas semanas, (nome) teve febre?|Child ill with fever in the last 2 weeks
 Name=MC1
 Start=16
 Len=1
@@ -6561,7 +6445,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Foi colhida uma amostra de sangue do dedo ou calcanhar para análise nas últimas duas semanas|Blood taken from finger or heel for testing in the last 2 weeks
+Label=Durante o período que esteve doente, o/a (nome) fez uma colheita de sangue tirado do seu dedo ou do calcanhar para análise?|Blood taken from finger or heel for testing in the last 2 weeks
 Name=MC2
 Start=17
 Len=1
@@ -6577,7 +6461,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Um profissional de saúde informou que a criança tinha paludismo|Told by healthcare provider child had malaria
+Label=Um profissional de saúde disse-lhe que (nome) estava com paludismo?|Told by healthcare provider child had malaria
 Name=MC3
 Start=18
 Len=1
@@ -6593,7 +6477,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Procurou aconselhamento ou tratamento para a doença|Sought advice or treatment for illness
+Label=Já procurou aconselhamento ou tratamento para esta doença junto de alguma fonte?|Sought advice or treatment for illness
 Name=MC4
 Start=19
 Len=1
@@ -6609,7 +6493,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde procurou cuidados|Place sought care
+Label=Onde procurou aconselhamento ou tratamento?|Place sought care
 Name=MC5
 Start=20
 Len=22
@@ -6618,25 +6502,25 @@ DataType=Alpha
 [ValueSet]
 Label=Local onde procurou cuidados
 Name=MC5_VS1
-Value='A                     ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value='B                     ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value='C                     ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value='D                     ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='E                     ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value='G                     ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value='H                     ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value='I                     ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value='J                     ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value='K                     ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value='L                     ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
+Value='A                     ';SETOR MÉDICO PÚBLICO: HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
+Value='B                     ';SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
+Value='C                     ';SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
+Value='D                     ';SETOR MÉDICO PÚBLICO: AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
+Value='E                     ';SETOR MÉDICO PÚBLICO: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value='G                     ';OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value='H                     ';SETOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value='I                     ';SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value='J                     ';SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value='K                     ';(NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value='L                     ';CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
 Value='N                     ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
 Value='O                     ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='P                     ';CLÍNICA DE ONG|NGO CLINIC
 Value='Q                     ';OUTRA ONG|OTHER NGO
 Value='W                     ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value='S                     ';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value='T                     ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value='U                     ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value='S                     ';OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value='T                     ';OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value='U                     ';OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value='X                     ';OUTRO|OTHER
 Value='Z                     ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?                     ';SEM RESPOSTA|NO RESPONSE
@@ -6652,8 +6536,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital público
 Name=MC5A_VS1
-Value='A';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=' '
+Value='A' ' ';HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6667,8 +6550,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Centro de saúde público
 Name=MC5B_VS1
-Value='B';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=' '
+Value='B' ' ';CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6682,8 +6564,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Posto de saúde público
 Name=MC5C_VS1
-Value='C';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=' '
+Value='C' ' ';POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6697,8 +6578,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde
 Name=MC5D_VS1
-Value='D';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='D' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6712,8 +6592,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel/equipa de proximidade
 Name=MC5E_VS1
-Value='E';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=' '
+Value='E' ' ';CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6727,8 +6606,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço público de saúde
 Name=MC5G_VS1
-Value='G';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=' '
+Value='G' ' ';OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6742,8 +6620,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital/clínica privada
 Name=MC5H_VS1
-Value='H';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=' '
+Value='H' ' ';HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6757,8 +6634,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Médico privado
 Name=MC5I_VS1
-Value='I';MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=' '
+Value='I' ' ';MÉDICO PRIVADO|PRIVATE PHYSICIAN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6772,8 +6648,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Farmácia privada
 Name=MC5J_VS1
-Value='J';FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=' '
+Value='J' ' ';FARMÁCIA PRIVADA|PRIVATE PHARMACY
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6787,8 +6662,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Agente comunitário de saúde não governamental
 Name=MC5K_VS1
-Value='K';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=' '
+Value='K' ' ';AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6802,8 +6676,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica móvel privada
 Name=MC5L_VS1
-Value='L';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
-Value=' '
+Value='L' ' ';CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6817,8 +6690,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro serviço privado de saúde
 Name=MC5N_VS1
-Value='N';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
-Value=' '
+Value='N' ' ';OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6832,8 +6704,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Hospital de ONG
 Name=MC5O_VS1
-Value='O';HOSPITAL DE ONG|NGO HOSPITAL
-Value=' '
+Value='O' ' ';HOSPITAL DE ONG|NGO HOSPITAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6847,8 +6718,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Clínica de ONG
 Name=MC5P_VS1
-Value='P';CLÍNICA DE ONG|NGO CLINIC
-Value=' '
+Value='P' ' ';CLÍNICA DE ONG|NGO CLINIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6862,8 +6732,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outra ONG
 Name=MC5Q_VS1
-Value='Q';OUTRA ONG|OTHER NGO
-Value=' '
+Value='Q' ' ';OUTRA ONG|OTHER NGO
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6877,8 +6746,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe se público ou privado
 Name=MC5W_VS1
-Value='W';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=' '
+Value='W' ' ';NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6892,8 +6760,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Familiar/amigo
 Name=MC5S_VS1
-Value='S';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='S' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6907,8 +6774,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Loja/mercado/rua
 Name=MC5T_VS1
-Value='T';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=' '
+Value='T' ' ';LOJA / MERCADO / RUA|SHOP / MARKET / STREET
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6922,8 +6788,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Curandeiro/praticante de medicina tradicional
 Name=MC5U_VS1
-Value='U';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
-Value=' '
+Value='U' ' ';CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6937,8 +6802,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Outro
 Name=MC5X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6952,8 +6816,7 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Não sabe/não se lembra
 Name=MC5Z_VS1
-Value='Z';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
-Value=' '
+Value='Z' ' ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6967,11 +6830,10 @@ DataType=Alpha
 [ValueSet]
 Label=Local de cuidados: Sem resposta
 Name=MC5NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Primeiro local onde procurou cuidados|Place first sought care
+Label=Onde procurou aconselhamento ou tratamento pela primeira vez?|Place first sought care
 Name=MC7
 Start=42
 Len=2
@@ -6981,31 +6843,31 @@ ZeroFill=Yes
 [ValueSet]
 Label=Primeiro local onde procurou cuidados
 Name=MC7_VS1
-Value=11;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=12;CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
-Value=13;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=14;AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=15;CLÍNICA MÓVEL / DE PROXIMIDADE|MOBILE / OUTREACH CLINIC
-Value=16;OUTRO SERVIÇO MÉDICO PÚBLICO|OTHER PUBLIC MEDICAL
-Value=21;HOSPITAL / CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
-Value=22;MÉDICO PRIVADO|PRIVATE PHYSICIAN
-Value=23;FARMÁCIA PRIVADA|PRIVATE PHARMACY
-Value=24;AGENTE DE SAÚDE COMUNITÁRIO (NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
-Value=25;CLÍNICA MÓVEL PRIVADA|PRIVATE MOBILE CLINIC
+Value=11;SETOR MÉDICO PÚBLICO: HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
+Value=12;SETOR MÉDICO PÚBLICO: CENTRO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH CENTRE
+Value=13;SETOR MÉDICO PÚBLICO: POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
+Value=14;SETOR MÉDICO PÚBLICO: AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
+Value=15;SETOR MÉDICO PÚBLICO: EQUIPA MÓVEL / ESTRATÉGIA AVANÇADA|MOBILE / OUTREACH CLINIC
+Value=16;OUTROS SERVIÇOS MÉDICOS PÚBLICOS|OTHER PUBLIC MEDICAL
+Value=21;SETOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE HOSPITAL / CLINIC
+Value=22;SETOR MÉDICO PRIVADO: MÉDICO PRIVADO|PRIVATE PHYSICIAN
+Value=23;SETOR MÉDICO PRIVADO: FARMÁCIA PRIVADA|PRIVATE PHARMACY
+Value=24;(NÃO GOVERNAMENTAL)|COMMUNITY HEALTH WORKER (NON-GOVERNMENT)
+Value=25;CLÍNICA MÓVEL|PRIVATE MOBILE CLINIC
 Value=26;OUTRO SERVIÇO MÉDICO PRIVADO|OTHER PRIVATE MEDICAL
 Value=31;HOSPITAL DE ONG|NGO HOSPITAL
 Value=32;CLÍNICA DE ONG|NGO CLINIC
 Value=36;OUTRA ONG|OTHER NGO
 Value=76;NÃO SABE SE PÚBLICO OU PRIVADO|DK PUBLIC OR PRIVATE
-Value=61;FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=62;LOJA / MERCADO / RUA|SHOP / MARKET / STREET
-Value=63;CURANDEIRO TRADICIONAL|TRADITIONAL PRACTITIONER
+Value=61;OUTRA FONTE: FAMÍLIA / AMIGOS|RELATIVE / FRIEND
+Value=62;OUTRA FONTE: LOJA / MERCADO / RUA|SHOP / MARKET / STREET
+Value=63;OUTRA FONTE: CURANDEIROS|TRADITIONAL PRACTITIONER
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de dias após o início da doença até procurar cuidados|How many days after illness first sought care
+Label=Quantos dias após o início da doença procurou aconselhamento ou recebeu tratamento pela primeira vez para (nome)?|How many days after illness first sought care
 Name=MC8
 Start=44
 Len=2
@@ -7016,13 +6878,12 @@ ZeroFill=Yes
 Label=Número de dias após o início da doença até procurar cuidados
 Name=MC8_VS1
 Value=0;NO MESMO DIA|SAME DAY
-Value=1;NO DIA SEGUINTE|NEXT DAY
-Value=2:95
+Value=1 2:95;NO DIA SEGUINTE|NEXT DAY
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tomou medicamentos para tratar esta doença|Took medicine to treat this illness
+Label=Em algum momento durante o período em que esteve doente, o/a (nome) recebeu algum medicamento para tratar esta doença?|Took medicine to treat this illness
 Name=MC9
 Start=46
 Len=1
@@ -7038,7 +6899,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Medicamento tomado|Medicine taken
+Label=Que medicamento foi dado a (nome)?|Medicine taken
 Name=MC10
 Start=47
 Len=20
@@ -7047,25 +6908,25 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado
 Name=MC10_VS1
-Value='A                   ';ANTIMALÁRICOS: TERAPÊUTICA COMBINADA À BASE DE ARTEMISININA (TCA)|ANTI-MALARIALS: ARTEMISININ COMBINATION THERAPY (ACT)
-Value='B                   ';ANTIMALÁRICOS: SP / FANSIDAR|ANTI-MALARIALS: SP / FANSIDAR
-Value='C                   ';ANTIMALÁRICOS: CLOROQUINA|ANTI-MALARIALS: CHLOROQUINE
-Value='D                   ';ANTIMALÁRICOS: AMODIAQUINA|ANTI-MALARIALS: AMODIAQUINE
-Value='E                   ';ANTIMALÁRICOS: COMPRIMIDOS DE QUININO|ANTI-MALARIALS: QUININE PILLS
-Value='F                   ';ANTIMALÁRICOS: QUININO INJETÁVEL / IV|ANTI-MALARIALS: QUININE INJECTION / IV
-Value='G                   ';ANTIMALÁRICOS: ARTESUNATO RETAL|ANTI-MALARIALS: ARTESUNATE RECTAL
-Value='H                   ';ANTIMALÁRICOS: ARTESUNATO INJETÁVEL / IV|ANTI-MALARIALS: ARTESUNATE INJECTION / IV
-Value='K                   ';ANTIMALÁRICOS: OUTRO|ANTI-MALARIALS: OTHER
-Value='L                   ';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
-Value='M                   ';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
+Value='A                   ';BASEADA EM ARTEMISININA (CTA)|ANTI-MALARIALS: ARTEMISININ COMBINATION THERAPY (ACT)
+Value='B                   ';SP / FANSIDAR|ANTI-MALARIALS: SP / FANSIDAR
+Value='C                   ';CLOROQUINA|ANTI-MALARIALS: CHLOROQUINE
+Value='D                   ';AMODIAQUINA|ANTI-MALARIALS: AMODIAQUINE
+Value='E                   ';EM COMPRIMIDOS|ANTI-MALARIALS: QUININE PILLS
+Value='F                   ';EM INJECÇÃO / IV|ANTI-MALARIALS: QUININE INJECTION / IV
+Value='G                   ';EM SUPOSITÓRIO|ANTI-MALARIALS: ARTESUNATE RECTAL
+Value='H                   ';INJEÇÃO / IV|ANTI-MALARIALS: ARTESUNATE INJECTION / IV
+Value='K                   ';OUTRO ANTIPALÚDICO|ANTI-MALARIALS: OTHER
+Value='L                   ';ANTIBIÓTICO: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
+Value='M                   ';ANTIBIÓTICO: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
 Value='N                   ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
-Value='O                   ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
-Value='R                   ';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
-Value='S                   ';ASPIRINA|ASPIRIN
-Value='T                   ';IBUPROFENO|IBUPROFEN
-Value='W                   ';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
+Value='O                   ';N: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
+Value='R                   ';OUTROS MEDICAMENTOS PARACETAMOL / PANADOL /: ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
+Value='S                   ';OUTROS MEDICAMENTOS PARACETAMOL / PANADOL /: ASPIRINA|ASPIRIN
+Value='T                   ';OUTROS MEDICAMENTOS PARACETAMOL / PANADOL /: IBUPROFENO|IBUPROFEN
+Value='W                   ';SÓ O NOME DA MARCA ESTÁ REGISTADO|ONLY BRAND NAME RECORDED
 Value='X                   ';OUTRO|OTHER
-Value='Z                   ';NÃO SABE|DK
+Value='Z                   ';NS / NÃO SE LEMBRA|DK
 Value='?                   ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7079,8 +6940,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Terapêutica combinada à base de artemisinina (ACT)
 Name=MC10A_VS1
-Value='A';ANTIMALÁRICOS: TERAPÊUTICA COMBINADA À BASE DE ARTEMISININA (TCA)|ANTI-MALARIALS: ARTEMISININ COMBINATION THERAPY (ACT)
-Value=' '
+Value='A' ' ';ANTIMALÁRICOS: TERAPÊUTICA COMBINADA À BASE DE ARTEMISININA (TCA)|ANTI-MALARIALS: ARTEMISININ COMBINATION THERAPY (ACT)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7094,8 +6954,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: SP/Fansidar
 Name=MC10B_VS1
-Value='B';ANTIMALÁRICOS: SP / FANSIDAR|ANTI-MALARIALS: SP / FANSIDAR
-Value=' '
+Value='B' ' ';ANTIMALÁRICOS: SP / FANSIDAR|ANTI-MALARIALS: SP / FANSIDAR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7109,8 +6968,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Cloroquina
 Name=MC10C_VS1
-Value='C';ANTIMALÁRICOS: CLOROQUINA|ANTI-MALARIALS: CHLOROQUINE
-Value=' '
+Value='C' ' ';ANTIMALÁRICOS: CLOROQUINA|ANTI-MALARIALS: CHLOROQUINE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7124,8 +6982,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Amodiaquina
 Name=MC10D_VS1
-Value='D';ANTIMALÁRICOS: AMODIAQUINA|ANTI-MALARIALS: AMODIAQUINE
-Value=' '
+Value='D' ' ';ANTIMALÁRICOS: AMODIAQUINA|ANTI-MALARIALS: AMODIAQUINE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7139,8 +6996,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Comprimidos de quinino
 Name=MC10E_VS1
-Value='E';ANTIMALÁRICOS: COMPRIMIDOS DE QUININO|ANTI-MALARIALS: QUININE PILLS
-Value=' '
+Value='E' ' ';ANTIMALÁRICOS: COMPRIMIDOS DE QUININO|ANTI-MALARIALS: QUININE PILLS
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7154,8 +7010,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Quinino injetável/IV
 Name=MC10F_VS1
-Value='F';ANTIMALÁRICOS: QUININO INJETÁVEL / IV|ANTI-MALARIALS: QUININE INJECTION / IV
-Value=' '
+Value='F' ' ';ANTIMALÁRICOS: QUININO INJETÁVEL / IV|ANTI-MALARIALS: QUININE INJECTION / IV
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7169,8 +7024,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Artesunato retal
 Name=MC10G_VS1
-Value='G';ANTIMALÁRICOS: ARTESUNATO RETAL|ANTI-MALARIALS: ARTESUNATE RECTAL
-Value=' '
+Value='G' ' ';ANTIMALÁRICOS: ARTESUNATO RETAL|ANTI-MALARIALS: ARTESUNATE RECTAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7184,8 +7038,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Artesunato injetável/IV
 Name=MC10H_VS1
-Value='H';ANTIMALÁRICOS: ARTESUNATO INJETÁVEL / IV|ANTI-MALARIALS: ARTESUNATE INJECTION / IV
-Value=' '
+Value='H' ' ';ANTIMALÁRICOS: ARTESUNATO INJETÁVEL / IV|ANTI-MALARIALS: ARTESUNATE INJECTION / IV
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7199,8 +7052,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antipalúdico: Outro
 Name=MC10K_VS1
-Value='K';ANTIMALÁRICOS: OUTRO|ANTI-MALARIALS: OTHER
-Value=' '
+Value='K' ' ';ANTIMALÁRICOS: OUTRO|ANTI-MALARIALS: OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7214,8 +7066,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Amoxicilina
 Name=MC10L_VS1
-Value='L';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
-Value=' '
+Value='L' ' ';ANTIBIÓTICOS: AMOXICILINA|ANTIBIOTICS: AMOXICILLIN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7229,8 +7080,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Cotrimoxazol
 Name=MC10M_VS1
-Value='M';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
-Value=' '
+Value='M' ' ';ANTIBIÓTICOS: COTRIMOXAZOL|ANTIBIOTICS: COTRIMOXAZOLE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7244,8 +7094,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Outro comprimido/xarope
 Name=MC10N_VS1
-Value='N';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
-Value=' '
+Value='N' ' ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO EM COMPRIMIDO / XAROPE|ANTIBIOTICS: OTHER ANTIBIOTIC PILL / SYRUP
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7259,8 +7108,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Antibiótico: Outra injeção/perfusão IV
 Name=MC10O_VS1
-Value='O';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
-Value=' '
+Value='O' ' ';ANTIBIÓTICOS: OUTRO ANTIBIÓTICO INJETÁVEL / IV|ANTIBIOTICS: OTHER ANTIBIOTIC INJECTION / IV
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7274,8 +7122,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Paracetamol/Panadol/acetaminofeno
 Name=MC10R_VS1
-Value='R';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
-Value=' '
+Value='R' ' ';PARACETAMOL / PANADOL / ACETAMINOFENO|PARACETAMOL / PANADOL / ACETAMINOPHEN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7289,8 +7136,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Aspirina
 Name=MC10S_VS1
-Value='S';ASPIRINA|ASPIRIN
-Value=' '
+Value='S' ' ';ASPIRINA|ASPIRIN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7304,8 +7150,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Ibuprofeno
 Name=MC10T_VS1
-Value='T';IBUPROFENO|IBUPROFEN
-Value=' '
+Value='T' ' ';IBUPROFENO|IBUPROFEN
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7319,8 +7164,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Apenas a marca foi registada
 Name=MC10W_VS1
-Value='W';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
-Value=' '
+Value='W' ' ';APENAS NOME COMERCIAL REGISTADO|ONLY BRAND NAME RECORDED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7334,8 +7178,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Outro
 Name=MC10X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7349,8 +7192,7 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Não sabe
 Name=MC10Z_VS1
-Value='Z';NÃO SABE|DK
-Value=' '
+Value='Z' ' ';NÃO SABE|DK
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -7364,11 +7206,10 @@ DataType=Alpha
 [ValueSet]
 Label=Medicamento tomado: Sem resposta
 Name=MC10NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de dias após o início da doença até tomar pela primeira vez terapêutica combinada à base de artemisinina|How many days after illness first took artemisinin combination therapy
+Label=Quanto tempo após o aparecimento da febre (nome) ele/ela tomou pela primeira vez uma terapia combinada à base de artemisinina?|How many days after illness first took artemisinin combination therapy
 Name=MC12
 Start=67
 Len=1
@@ -7380,7 +7221,7 @@ Label=Número de dias após o início da doença até tomar pela primeira vez te
 Name=MC12_VS1
 Value=0;NO MESMO DIA|SAME DAY
 Value=1;NO DIA SEGUINTE|NEXT DAY
-Value=2;2 DIAS DEPOIS DO INÍCIO DA FEBRE|2 DAYS AFTER FEVER STARTED
+Value=2;2 DIAS APÓS O INÍCIO DA FEBRE|2 DAYS AFTER FEVER STARTED
 Value=3;3 OU MAIS DIAS DEPOIS DO INÍCIO DA FEBRE|3 OR MORE DAYS AFTER FEVER STARTED
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
@@ -7437,7 +7278,7 @@ Required=No
 RecordLen=93
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Numéro de AE Seleccionada|Cluster number
 Name=AN1
 Start=16
 Len=5
@@ -7445,7 +7286,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do agregado familiar|Household number
+Label=Número do agregado familiar: Nº|Household number
 Name=AN2
 Start=21
 Len=2
@@ -7460,7 +7301,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da criança|Child's line number
+Label=Nome e número da linha da criança: Nome Nº|Child's line number
 Name=AN3
 Start=43
 Len=2
@@ -7473,7 +7314,7 @@ Name=AN3_VST
 Value=1:50
 
 [Item]
-Label=Idade da criança|Age of child
+Label=Idade da criança no UB2: Idade (em anos completos)|Age of child
 Name=AN4
 Start=45
 Len=1
@@ -7493,7 +7334,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da mãe/cuidadora|Mother / Caregiver's line number
+Label=Nome e número da linha da mãe /encarregado/a: NomE Nº|Mother / Caregiver's line number
 Name=AN5
 Start=66
 Len=2
@@ -7506,7 +7347,7 @@ Name=AN5_VST
 Value=1:50
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número do(a) inquirido(a): NomE Nº|Interviewer number
 Name=AN6
 Start=68
 Len=3
@@ -7514,7 +7355,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do responsável pelas medições|Measurer number
+Label=Nome e número do medidor|Measurer number
 Name=AN7
 Start=71
 Len=3
@@ -7534,14 +7375,14 @@ ZeroFill=Yes
 [ValueSet]
 Label=Peso da criança (quilogramas)
 Name=AN8_VST
-Value=0.5:36.0
-Value=99.3;CRIANÇA AUSENTE APÓS NOVAS VISITAS|CHILD NOT PRESENT AFTER REVISITS
-Value=99.4;A CRIANÇA RECUSOU|CHILD REFUSED
-Value=99.5;A INQUIRIDA RECUSOU|RESPONDENT REFUSED
-Value=99.6;OUTRO|OTHER
+Value=0:360
+Value=990;CRIANÇA NÃO ESTÁ PRESENTE|CHILD NOT PRESENT AFTER REVISITS
+Value=990;CRIANÇA RECUSA|CHILD REFUSED
+Value=990;RESPONDENTE RECUSA|RESPONDENT REFUSED
+Value=990;OUTRO|OTHER
 
 [Item]
-Label=Criança despida tanto quanto possível|Child undressed to the minimum
+Label=A criança foi despida ao mínimo?|Child undressed to the minimum
 Name=AN9
 Start=78
 Len=1
@@ -7552,10 +7393,10 @@ ZeroFill=Yes
 Label=Criança despida tanto quanto possível
 Name=AN9_VST
 Value=1;SIM|YES
-Value=2;NÃO, NÃO FOI POSSÍVEL DESPIR A CRIANÇA AO MÍNIMO|NO, THE CHILD COULD NOT BE UNDRESSED TO THE MINIMUM
+Value=2;NÃO, A CRIANÇA NÃO PODE SER DESPIDA AO MÍNIMO|NO, THE CHILD COULD NOT BE UNDRESSED TO THE MINIMUM
 
 [Item]
-Label=Comprimento ou altura da criança (centímetros)|Child's length or height (centimetres)
+Label=A criança tem pelo menos 2 anos de idade e deve ser medida em pé. Registe o resultado da medição do tamanho como lido em voz alta pelo medidor|Child's length or height (centimetres)
 Name=AN11
 Start=79
 Len=5
@@ -7567,13 +7408,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Comprimento ou altura da criança (centímetros)
 Name=AN11_VST
-Value=36.0:140.0
-Value=999.4;A CRIANÇA RECUSOU|CHILD REFUSED
-Value=999.5;A INQUIRIDA RECUSOU|RESPONDENT REFUSED
-Value=999.6;OUTRO|OTHER
+Value=360:1400
+Value=9990;CRIANÇA RECUSA|CHILD REFUSED
+Value=9990;RESPONDENTE RECUSA|RESPONDENT REFUSED
+Value=9990;OUTRO|OTHER
 
 [Item]
-Label=Criança medida deitada ou em pé|Child measured lying or standing
+Label=Como a criança foi medida? Deitada ou em pé?|Child measured lying or standing
 Name=AN12
 Start=84
 Len=1
@@ -7584,10 +7425,10 @@ ZeroFill=Yes
 Label=Criança medida deitada ou em pé
 Name=AN12_VST
 Value=1;DEITADA|LYING DOWN
-Value=2;DE PÉ|STANDING UP
+Value=2;EM PÉ|STANDING UP
 
 [Item]
-Label=Medição afetada por tranças ou adornos no cabelo|Measurement interfered with by braided or ornamented hair
+Label=Data de hoje: Dia/ Mês / Ano|Measurement interfered with by braided or ornamented hair
 Name=AN13
 Start=85
 Len=1
@@ -7621,6 +7462,8 @@ ZeroFill=Yes
 Label=Dia da medição
 Name=AN14D_VS1
 Value=1:31
+Value=1;SIM
+Value=2;NÃO
 
 [Item]
 Label=Mês da medição|Month of measurement
@@ -7659,6 +7502,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Ano da medição
 Name=AN14Y_VS1
+Value=1;SIM
+Value=2;NÃO
 Value=2025;2025
 
 [Record]
@@ -7669,7 +7514,7 @@ Required=No
 RecordLen=301
 
 [Item]
-Label=Número do conglomerado|Cluster number
+Label=Número do AE selecionada|Cluster number
 Name=HF1
 Start=16
 Len=5
@@ -7677,7 +7522,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do agregado familiar|Household number
+Label=Número do agregado familiar: Nº|Household number
 Name=HF2
 Start=21
 Len=2
@@ -7692,7 +7537,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da criança|Child's line number
+Label=Nome e número da linha da criança: NOME|Child's line number
 Name=HF3
 Start=43
 Len=2
@@ -7712,7 +7557,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número de linha da mãe/cuidadora|Mother / Caregiver's line number
+Label=Nome e número de linha da mãe/responsável principal: NOME Nº|Mother / Caregiver's line number
 Name=HF4
 Start=65
 Len=2
@@ -7725,7 +7570,7 @@ Name=HF4_VST
 Value=1:50
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número do(a) inquiridor(a): NOME Nº|Interviewer number
 Name=HF5
 Start=67
 Len=3
@@ -7733,14 +7578,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Nome da unidade de saúde|Name of the health facility
+Label=Indicar o nome do centro de saúde: NOME|Name of the health facility
 Name=HF6
 Start=70
 Len=20
 DataType=Alpha
 
 [Item]
-Label=Data de nascimento da criança segundo UB2|Date of birth of child from UB2
+Label=Dia, mês e ano de nascimento da criança: Copiar de UB1 no módulo CARACTERÍSTICAS DA CRIANÇA do QUESTIONÁRIO PARA CRIANÇAS MENORES DE 5 ANOS.|Date of birth of child from UB2
 Name=HF7A
 Start=90
 Len=8
@@ -7794,7 +7639,7 @@ Value=2020:2025
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Data de nascimento da criança segundo IM5A|Date of birth of child from IM5A
+Label=Dia, mês e ano de nascimento da criança: Copiar de IM5A no módulo VACINAÇÃO do QUESTIONÁRIO PARA CRIANÇAS MENORES DE CINCO ANOS. Deixar em branco se IM5A estiver em branco.|Date of birth of child from IM5A
 Name=HF7B
 Start=98
 Len=8
@@ -7816,8 +7661,7 @@ Name=HF7BD_VS1
 Value=1:31
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
-Value='  ';NãoAplic|NotAppl
-Name=NOTAPPL,Special
+Value=0;NãoAplic|NotAppl
 
 [Item]
 Label=Mês de nascimento da criança segundo IM5A|Month of birth of child from IM5A
@@ -7834,8 +7678,7 @@ Name=HF7BM_VS1
 Value=1:12
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
-Value='  ';NãoAplic|NotAppl
-Name=NOTAPPL,Special
+Value=0;NãoAplic|NotAppl
 
 [Item]
 Label=Ano de nascimento da criança segundo IM5A|Year of birth of child from IM5A
@@ -7852,8 +7695,7 @@ Name=HF7BY_VS1
 Value=2020:2025
 Value=9998;NÃO SABE|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
-Value='    ';NãoAplic|NotAppl
-Name=NOTAPPL,Special
+Value=0;NãoAplic|NotAppl
 
 [Item]
 Label=Número do agente de campo que efetuou o registo na unidade de saúde|Field staff's number recording at facility
@@ -7997,7 +7839,7 @@ Name=HF14M_VST
 Value=0:59
 
 [Item]
-Label=Resultado da visita à unidade de saúde|Result of health facility visit
+Label=Resultado da visita ao centro de saúde|Result of health facility visit
 Name=HF15
 Start=124
 Len=2
@@ -8007,10 +7849,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Resultado da visita à unidade de saúde
 Name=HF15_VST
-Value=1;REGISTOS NA UNIDADE DE SAÚDE E COPIADOS|RECORDS AT FACILITY AND COPIED
-Value=2;REGISTOS NA UNIDADE DE SAÚDE E NÃO COPIADOS|RECORDS AT FACILITY AND NOT COPIED
-Value=3;REGISTOS NÃO DISPONÍVEIS NA UNIDADE DE SAÚDE|RECORDS NOT AVAILABLE AT FACILITY
-Value=6;OUTRO|OTHER
+Value=1;REGISTOS DISPONÍVEIS NO CENTRO DE SAÚDE|RECORDS AT FACILITY AND COPIED
+Value=2;SEM COPIAS|RECORDS AT FACILITY AND NOT COPIED
+Value=3;CENTRO DE SAÚDE|RECORDS NOT AVAILABLE AT FACILITY
+Value=6;OUTROS|OTHER
 
 [Item]
 Label=Data de nascimento conforme o registo de vacinação|Date of birth as written on vaccination record
@@ -8100,8 +7942,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação BCG
 Name=HF12BD_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8174,8 +8015,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra hepatite B (ao nascer)
 Name=HF12H0D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8248,8 +8088,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral (VOP, ao nascer)
 Name=HF12P0D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8322,8 +8161,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 1 (VOP)
 Name=HF12P1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8396,8 +8234,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 2 (VOP)
 Name=HF12P2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8470,8 +8307,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite oral 3 (VOP)
 Name=HF12P3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8544,8 +8380,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite inativada 1 (VIP)
 Name=HF12I1D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8618,8 +8453,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra poliomielite inativada 2 (VIP)
 Name=HF12I2D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8692,8 +8526,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 1 (DTP-Hib-HepB)
 Name=HF12PENTA1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8766,8 +8599,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 2 (DTP-Hib-HepB)
 Name=HF12PENTA2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8840,8 +8672,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pentavalente 3 (DTP-Hib-HepB)
 Name=HF12PENTA3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8914,8 +8745,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 1
 Name=HF12PCV1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -8988,8 +8818,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 2
 Name=HF12PCV2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9062,8 +8891,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra pneumocócica conjugada 3
 Name=HF12PCV3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9136,8 +8964,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 1
 Name=HF12R1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9210,8 +9037,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 2
 Name=HF12R2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9284,8 +9110,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra rotavírus 3
 Name=HF12R3D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9358,8 +9183,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra VASPR/SR 1
 Name=HF12M1D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9432,8 +9256,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra VASPR/SR 2
 Name=HF12M2D_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9506,8 +9329,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra febre-amarela
 Name=HF12YD_VST
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 
@@ -9580,8 +9402,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Dia de vacinação contra reforço Td 1
 Name=HF12TD1D_VS1
-Value=0;NÃO ADMINISTRADA|NOT GIVEN
-Value=1:31
+Value=0 1:31;NÃO ADMINISTRADA|NOT GIVEN
 Value=44;ASSINALADO NO CARTÃO|MARKED ON CARD
 Value=99;SEM RESPOSTA|NO RESPONSE
 

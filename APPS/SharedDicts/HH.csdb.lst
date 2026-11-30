@@ -16,3 +16,21 @@ End Time        12:09:11
 
 CSPro Executor Normal End
 ------------------------------------------------------------------------------------------------------------------------
+Application     G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYHH.ENT
+Type            ENTRY
+Input Data      <<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\APPS\SharedDicts\HH.csdb
+External        CLUSTERS=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\PUBLIC\CLUSTERS.csdb
+External        STAFF_DICT=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\PUBLIC\STAFF.csdb
+<Paradata Log>  G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYHH.cslog
+
+Date            Nov 30, 2026
+Start Time      17:41:05
+End Time        17:41:05
+
+
+***  has 1 message (0 E / 0 W / 0 U)
+    A    1010 Application error: protected field HH1 is out of range - value is  NOTAPPL
+
+
+CSPro Executor Normal End
+------------------------------------------------------------------------------------------------------------------------

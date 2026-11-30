@@ -1,4 +1,4 @@
----
+﻿---
 fileType: Question Text
 version: CSPro 7.7
 languages:
@@ -46,7 +46,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">MWM8. </span><span class="Itxt">Verifique os questionários concluídos neste agregado: o(a) senhor(a) ou outro membro da sua equipa já entrevistou este inquirido para outro questionário?</span></p>
+            <p><span class="Inum">MWM8. </span><span class="Itxt">Verifique os questionários preenchidos neste agregado: você ou outro membro da sua equipa entrevistou este inquirido em outro questionário?</span></p>
   - name: MICS7MN.MWM9
     conditions:
       - logic: MWM8=1
@@ -93,7 +93,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MWB5.<span style="font-family: &quot;Courier New&quot;; font-size: 26px;">&nbsp;</span></span><span style="font-family: &quot;Courier New&quot;; font-size: 26px;">Onde nasceu? Em <font color="#ff0000">País</font> ou noutro país?</span></p>
+            <p><span class="Qnum">MWB5.<span style="font-family: &quot;Courier New&quot;; font-size: 26px;">&nbsp;</span><span class="Qtxt">Onde nasceu? No país ou noutro país?</span></p>
   - name: MICS7MN.MWB5A
     conditions:
       - questionText:
@@ -119,27 +119,27 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MWB7A.&nbsp;</span><span class="Qtxt">Tem a nacionalidade de outro país?</span><p></p>
+            <p><span class="Qnum">MWB7A.&nbsp;</span><span class="Qtxt">Tem a cidadania de outro país?</span></p>
   - name: MICS7MN.MWB7B1
     conditions:
       - questionText:
           ENG: |
-            <p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><span class="Qnum">MWB7B.&nbsp;</span><span style="text-indent: -0.1in;">De que (outro) país ou países tem a nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
+            <p><span class="Qnum">MWB7B.&nbsp;</span><span class="Qtxt">De que outro(s) país(es) tem nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
   - name: MICS7MN.MWB7B2
     conditions:
       - questionText:
           ENG: |
-            <p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><span class="Qnum">MWB7B.&nbsp;</span><span style="text-indent: -0.1in;">De que (outro) país ou países tem a nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Se não tiver mais nenhuma nacionalidade, registe '0'.<br><br>Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
+            <p><span class="Qnum">MWB7B.&nbsp;</span><span class="Qtxt">De que outro(s) país(es) tem nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Se não tiver mais nenhuma nacionalidade, registe '0'.<br><br>Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
   - name: MICS7MN.MWB7B3
     conditions:
       - questionText:
           ENG: |
-            <p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><span class="Qnum">MWB7B.&nbsp;</span><span style="text-indent: -0.1in;">De que (outro) país ou países tem a nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Se não tiver mais nenhuma nacionalidade, registe '0'.<br><br>Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
+            <p><span class="Qnum">MWB7B.&nbsp;</span><span class="Qtxt">De que outro(s) país(es) tem nacionalidade?</span></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><i style="text-indent: -9.6px;"><span lang="EN-GB" class="Itxt">Se não tiver mais nenhuma nacionalidade, registe '0'.<br><br>Investigue para determinar o país de acordo com as fronteiras atuais e registe o código do país.</span></i></p><p class="MsoNormal" style="margin-left: 0.1in; text-indent: -0.1in; line-height: 29.9px;"><u style="text-indent: -0.1in;"><span lang="EN-GB" class="Itxt">Se não conseguir encontrar ou determinar o nome do país</span></u><span lang="EN-GB" style="text-indent: -0.1in;"><span class="Itxt">, escreva o nome do local abaixo e registe temporariamente ‘976’ até saber o código adequado.</span></span></p><p></p>
   - name: MICS7MN.MWB8
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MWB8.&nbsp;</span><span class="Qtxt">Há quanto tempo vive continuamente em <span class="Itxt">(nome da cidade, vila ou aldeia de residência atual)</span>?</span></p>
+            <p><span class="Qnum">MWB8.&nbsp;</span><span class="Qtxt">Há quanto tempo vive continuamente neste nome do bairro, vila/comunidade ou localidade de residência actual?</span><span class="Itxt">(nome da cidade, vila ou aldeia de residência atual)</span></p>
             <p><span class="Itxt">Se for menos de um ano, registe ‘00’.</span></p>
             <p><span class="Itxt">Se 'Sempre / Desde o nascimento', registe ‘95’.</span></p>
             <p><span class="Itxt">Se NS, registe ‘98’.</span></p>
@@ -147,12 +147,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MWB9.&nbsp;</span>Imediatamente antes de se mudar para aqui, vivia numa cidade, numa vila ou numa zona rural?</p><p><span class="Itxt">Investigue para identificar o tipo de local.</span><br></p><p><span class="Itxt"><u>Se não conseguir determinar se o local é uma cidade, uma vila ou uma zona rural</u>, escreva o nome do local e registe temporariamente ‘5’ até saber a categoria adequada para a resposta.</span><br></p>
+            <p><span class="Qnum">MWB9.&nbsp;</span><span class="Qtxt">Pouco antes de mudar para cá, vivia num bairro, vila, comunidade ou numa localidade?</span></p><p><span class="Itxt">Investigue para identificar o tipo de local.</span><br></p><p><span class="Itxt"><u>Se não conseguir determinar se o local é uma cidade, uma vila ou uma zona rural</u>, escreva o nome do local e registe temporariamente ‘5’ até saber a categoria adequada para a resposta.</span><br></p>
   - name: MICS7MN.MWB10
     conditions:
       - questionText:
           ENG: |
-            <b><span class="Qnum">MWB10. </span></b>Antes de se mudar para aqui, em que <span class="QtxtC">região </span>viveu?<p></p>
+            <p><span class="Qnum">MWB10. </span><span class="Qtxt">Antes de vir morar aqui, em que distrito morava?</span></p>
   - name: MICS7MN.MIN1
     conditions:
       - questionText:
@@ -292,92 +292,92 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MIC1.</span> Tem um telemóvel seu?<p></p>
+            <p><span class="Qnum">MIC1.</span><span class="Qtxt">Possui um telemóvel?</span></p>
   - name: MICS7MN.MIC2
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MIC2. </span>Tem um smartphone seu?<p></p>
+            <p><span class="Qnum">MIC2. </span><span class="Qtxt">Possui um smartphone?</span></p>
   - name: MICS7MN.MIC3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC3. </span>Durante os últimos 3 meses, usou um telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca?</p><p><span class="Itxt">Investigue, se necessário: <span class="Qtxt">Quero dizer, se comunicou com alguém usando um telemóvel.</span></span><br></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue: <span class="Qtxt">Diria que isto </span><span class="Itxt Qtxt">acontece quase todos os dias?&nbsp;</span></span><br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
+            <p><span class="Qnum">MIC3. </span><span class="Qtxt">Durante os últimos 3 meses, com que frequência utilizou telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?</span></p><p><span class="Itxt">Investigue, se necessário: <span class="Qtxt">Quero dizer, se comunicou com alguém usando um telemóvel.</span></span><br></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue: <span class="Qtxt">Diria que isto </span><span class="Itxt Qtxt">acontece quase todos os dias?&nbsp;</span></span><br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
   - name: MICS7MN.MIC4
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MIC4. </span>Alguma vez usou um computador, como um computador de secretária, portátil, tablet ou semelhante?<p></p>
+            <p><span class="Qnum">MIC4. </span><span class="Qtxt">O Senhor já utilizou um computador, seja um computador de secretária, um portátil, um tablet ou um dispositivo semelhante?</span></p>
   - name: MICS7MN.MIC5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC5. </span>Durante os últimos 3 meses, usou um computador pelo menos uma vez por semana, menos de uma vez por semana ou nunca?<br></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue:</span> Diria que isso aconteceu quase todos os dias?<br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
+            <p><span class="Qnum">MIC5. </span><span class="Qtxt">Nos últimos 3 meses, utilizou um computador ou tablet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou? Se « Pelo menos uma vez por semana », insistir: Diria que isso acontece quase todos os dias?</span></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue:</span> Diria que isso aconteceu quase todos os dias?<br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
   - name: MICS7MN.MIC7B
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7. </span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><b><span class="Qnum">[B] </span></b>Usou uma ferramenta de copiar e colar para duplicar ou mover dados, informação e conteúdos em ambientes digitais, por exemplo dentro de um documento, entre dispositivos ou na nuvem?</p><p></p>
+            <p><span class="Qnum">MIC7. </span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[B] Utilizou uma função de copiar colar para duplicar ou mover dados, informações e conteúdos em meios digitais, por exemplo, dentro de um documento, entre dispositivos ou na nuvem?</span></p><p></p>
   - name: MICS7MN.MIC7C
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><b>[C]</b>&nbsp;Enviou uma mensagem, por exemplo por e-mail, serviço de mensagens ou SMS, com um ficheiro anexado, por exemplo um documento, imagem ou vídeo?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[C] Enviou uma mensagem, por exemplo, por e-mail, serviço de mensagens ou SMS, com um ficheiro anexado, por exemplo, um documento, uma imagem ou um vídeo?</span></p><p></p>
   - name: MICS7MN.MIC7D
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><b>[D]</b>&nbsp;Usou uma fórmula aritmética básica numa&nbsp;folha de cálculo?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[D] Utilizou uma fórmula aritmética básica numa</span></p><p></p>
   - name: MICS7MN.MIC7E
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qtxt Qnum">[E]&nbsp;</span>Ligou e instalou um novo dispositivo, como um modem, câmara ou impressora?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[E] Conetou e instalou um novo dispositivo, como um modem, uma câmara ou uma impressora?</span></p><p></p>
   - name: MICS7MN.MIC7F
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[F]&nbsp;</span>Procurou, descarregou, instalou e configurou software?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[F] Procurou, descarregou, instalou e configurou um software?</span></p><p></p>
   - name: MICS7MN.MIC7G
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[G]&nbsp;</span>Criou uma apresentação eletrónica com&nbsp;software de apresentações, incluindo texto, imagens,&nbsp;som, vídeo ou gráficos?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[G] Criou uma apresentação eletrónica com recurso a um software adequado, incluindo texto, imagem, som, vídeo ou gráficos?</span></p><p></p>
   - name: MICS7MN.MIC7H
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[H]&nbsp;</span>Transferiu um ficheiro ou aplicação entre um computador e outro dispositivo?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[H] Transferiu um ficheiro de um computador para outro dispositivo?</span></p><p></p>
   - name: MICS7MN.MIC7I
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[I]&nbsp;</span>Configurou medidas de segurança eficazes, por exemplo palavras-passe fortes ou notificação de tentativas de início de sessão, para proteger dispositivos e contas online?<br></p><p><br></p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[I] Implementou medidas de segurança eficazes, como palavras-passe fortes ou notificações de tentativas de ligação, para proteger os dispositivos e as contas online?</span></p><p><br></p><p></p>
   - name: MICS7MN.MIC7J
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[J]&nbsp;</span>Alterou as definições de privacidade no seu dispositivo, conta ou aplicação para limitar a partilha de dados e informação pessoais, como nome, contactos ou fotografias?</p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[J] Alterou as definições de privacidade no seu dispositivo, conta ou aplicação para limitar a partilha de dados e informações pessoais, tais como o seu nome, contactos ou fotografias?</span></p><p></p>
   - name: MICS7MN.MIC7K
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[K]&nbsp;</span>Verificou a fiabilidade de informação encontrada online?<br></p><p><br></p><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[K] Verificou a fiabilidade das informações encontradas online?</span></p><p><br></p><p></p>
   - name: MICS7MN.MIC7L
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC7.&nbsp;</span>Vou agora perguntar-lhe sobre atividades que possa ter feito num computador ou telemóvel durante os últimos 3 meses. Alguma vez:</p><p><span class="Qnum">[L]&nbsp;</span>Escreveu um programa informático usando uma linguagem de programação especializada, incluindo programação ou codificação em ambientes digitais, por exemplo&nbsp;desenvolvimento de software ou de aplicações?<br></p><div><br></div><p></p>
+            <p><span class="Qnum">MIC7.&nbsp;</span><span class="Qtxt">Agora vou perguntar-lhe sobre as atividades que realizou num computador ou num telemóvel nos últimos três meses. Fez alguma das seguintes atividades:</span></p><p><span class="Qtxt">[L] Escreve um programa informático utilizando uma linguagem de programação especializada, incluindo a programação ou à codificação em ambientes digitais, por exemplo, o desenvolvimento de software ou de aplicações</span></p><div><br></div><p></p>
   - name: MICS7MN.MIC10
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MIC10. </span>Alguma vez usou a internet, a partir de qualquer local e com qualquer dispositivo?<p></p>
+            <p><span class="Qnum">MIC10. </span><span class="Qtxt">Já utilizou a Internet a partir de qualquer lugar e de qualquer dispositivo?</span></p>
   - name: MICS7MN.MIC11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MIC11. </span>Durante os últimos 3 meses, usou a internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca?<br></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue: </span>Diria que isso acontece quase todos os dias?&nbsp;<br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
+            <p><span class="Qnum">MIC11. </span><span class="Qtxt">Nos últimos 3 meses, utilizou a Internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?</span></p><p><span class="Itxt">Se ‘Pelo menos uma vez por semana’, investigue: </span>Diria que isso acontece quase todos os dias?&nbsp;<br></p><p><span class="Itxt">Se ‘Sim’ registe 3, se ‘Não’ registe 2.</span><br></p><p></p>
   - name: MICS7MN.MTU3
     conditions:
       - questionText:
@@ -492,7 +492,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MVT21. </span><span class="Qtxt">Quão seguro(a) se sente quando está sozinho(a) em casa depois de escurecer?</span></p>
+            <p><span class="Qnum">MVT21. </span><span class="Qtxt">Sente-se seguro quando está sozinho em casa depois de anoitecer?</span></p>
   - name: MICS7MN.MVT23A
     conditions:
       - questionText:
@@ -667,33 +667,33 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA1. </span><span class="Qtxt">Atualmente é casado(a) ou vive com alguém como se fossem casados?</span></p>
+            <p><span class="Qnum">MMA1. </span><span class="Qtxt">Atualmente é casado ou vive com alguém como se fossem casados (união de facto)?</span></p>
   - name: MICS7MN.MMA3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA3. </span><span class="Qtxt">Tem outras mulheres ou vive com outras parceiras como se fosse casado?</span></p>
+            <p><span class="Qnum">MMA3. </span><span class="Qtxt">Tem outras parceiras ou atualmente vive com outras mulheres como se fossem casados (união de facto)?</span></p>
   - name: MICS7MN.MMA4
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA4. </span><span class="Qtxt">Quantas outras mulheres ou parceiras com quem vive tem?</span></p>
+            <p><span class="Qnum">MMA4. </span><span class="Qtxt">Quantas outras mulheres ou parceiras tem?</span></p>
             <p><span class="Itxt">Se Não sabe, registe '98'.</span></p>
   - name: MICS7MN.MMA5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA5. </span><span class="Qtxt">Alguma vez foi casado(a) ou viveu com alguém como se fossem casados?</span></p>
+            <p><span class="Qnum">MMA5. </span><span class="Qtxt">Já foi casado ou já viveu com alguém como se fossem casados (união de facto)?</span></p>
   - name: MICS7MN.MMA6
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA6. </span><span class="Qtxt">Qual é o seu estado civil atual: é viúvo(a), divorciado(a) ou separado(a)?</span></p>
+            <p><span class="Qnum">MMA6. </span><span class="Qtxt">Qual é o seu estado civil atual: é viúvo, divorciado ou separado?</span></p>
   - name: MICS7MN.MMA7
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMA7. </span><span class="Qtxt">Foi casado(a) ou viveu com alguém só uma vez ou mais de uma vez?</span></p>
+            <p><span class="Qnum">MMA7. </span><span class="Qtxt">Já foi casado ou já viveu com alguém como se fossem casados uma ou mais de uma vez?</span></p>
   - name: MICS7MN.MMA8M
     conditions:
       - logic: MMA7 <> 1
@@ -888,92 +888,92 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum" style="font-size: 24px;">MMH2.</span><span style="font-size: 24px;">&nbsp;Agora gostaria de lhe fazer algumas perguntas para compreender melhor os sentimentos das pessoas da sua idade. Não há respostas certas nem erradas. Muitas pessoas da sua idade passam por algumas das coisas sobre as quais vou perguntar.</span></p><p><span style="font-size: 24px;">Volto a garantir-lhe que as suas respostas são confidenciais. Isto significa que não vou partilhar as respostas que me der com outras pessoas nem mencionar o seu nome. A única exceção é se for necessário ajudá-lo(a) a obter ajuda numa emergência, para a sua segurança e bem-estar.</span></p><p><span style="font-size: 24px;">Se chegarmos a alguma pergunta a que não queira responder, basta dizer-me e passamos à pergunta seguinte.</span></p><p><span style="font-size: 24px;">Ao responder a estas perguntas, preciso que pense nas últimas 2 semanas. Vou perguntar-lhe com que frequência foi incomodado(a) por diferentes problemas durante as últimas duas semanas.</span></p><p><span style="font-size: 24px;">Para cada uma das situações que vou descrever, há quatro respostas possíveis. Pode dizer que teve esse problema: nunca, às vezes, muitas vezes ou sempre.</span></p><p><span style="font-size: 24px;"><i><font color="#0000ff">Repita as categorias sempre que o inquirido não usar uma categoria de resposta:</font></i> Lembre-se, as quatro respostas possíveis são: nunca, às vezes, muitas vezes e sempre.</span></p><p><br></p><p></p>
+            <p><span class="Qnum">MMH2.</span><span class="Qtxt">Agora, gostaria de lhe colocar algumas perguntas para compreender melhor os sentimentos das pessoas da sua idade. Não existem respostas certas nem erradas. Muitas pessoas da sua idade passam por algumas das situações sobre as quais lhe vou perguntar. Quero garantir-lhe, mais uma vez, que as suas respostas são confidenciais. Isto significa que não partilharei as suas respostas com outras pessoas, nem mencionarei o seu nome. A única exceção a esta regra ocorre caso seja necessário ajudá-lo(a) a obter apoio numa situação de emergência, para garantir a sua segurança e o seu bem-estar. Se surgir alguma pergunta à qual não queira responder, basta dizer-me e passaremos à pergunta seguinte. Ao responder a estas questões, peço-lhe que pense nas últimas 2 semanas. Vou perguntar-lhe com que frequência foi afetado(a) por diferentes problemas durante esse período. Para cada uma das situações que vou descrever, existem quatro respostas possíveis. Pode indicar que vivenciou esse problema: nunca, às vezes, frequentemente ou sempre.</span></p><p><span style="font-size: 24px;">Volto a garantir-lhe que as suas respostas são confidenciais. Isto significa que não vou partilhar as respostas que me der com outras pessoas nem mencionar o seu nome. A única exceção é se for necessário ajudá-lo(a) a obter ajuda numa emergência, para a sua segurança e bem-estar.</span></p><p><span style="font-size: 24px;">Se chegarmos a alguma pergunta a que não queira responder, basta dizer-me e passamos à pergunta seguinte.</span></p><p><span style="font-size: 24px;">Ao responder a estas perguntas, preciso que pense nas últimas 2 semanas. Vou perguntar-lhe com que frequência foi incomodado(a) por diferentes problemas durante as últimas duas semanas.</span></p><p><span style="font-size: 24px;">Para cada uma das situações que vou descrever, há quatro respostas possíveis. Pode dizer que teve esse problema: nunca, às vezes, muitas vezes ou sempre.</span></p><p><span style="font-size: 24px;"><i><font color="#0000ff">Repita as categorias sempre que o inquirido não usar uma categoria de resposta:</font></i> Lembre-se, as quatro respostas possíveis são: nunca, às vezes, muitas vezes e sempre.</span></p><p><br></p><p></p>
   - name: MICS7MN.MMH3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH3. </span>Durante as últimas duas semanas, com que frequência se sentiu muito triste ou deprimido(a)?</p><p></p>
+            <p><span class="Qnum">MMH3. </span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu muito triste ou deprimido?</span></p><p></p>
   - name: MICS7MN.MMH4
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH4. </span>Durante as últimas duas semanas, com que frequência se sentiu facilmente aborrecido(a) ou irritado(a) com coisas pequenas?</p><p></p>
+            <p><span class="Qnum">MMH4. </span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu facilmente irritado ou irritável por pequenas coisas?</span></p><p></p>
   - name: MICS7MN.MMH5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH5.&nbsp;</span>Durante as últimas duas semanas, com que frequência não gostou de fazer coisas de que costumava gostar, como praticar desporto, jogar, cantar e dançar, passar tempo com amigos, ver vídeos?</p><p></p>
+            <p><span class="Qnum">MMH5.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência deixou de sentir prazer em fazer coisas de que costumava gostar, tais como praticar desporto, cantar e dançar, passar tempo com amigos ou assistir vídeos?</span></p><p></p>
   - name: MICS7MN.MMH6
     conditions:
       - questionText:
           ENG: |
-            <p></p><div><span class="Qnum">MMH6.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?</div><div><div><br></div></div>
+            <p><span class="Qnum">MMH6.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?</span></p>
   - name: MICS7MN.MMH7
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH7.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu nervoso(a), ansioso(a) ou tenso(a)?</p><p></p>
+            <p><span class="Qnum">MMH7.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu nervoso, ansioso ou tenso?</span></p><p></p>
   - name: MICS7MN.MMH8
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH8.&nbsp;</span>Durante as últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?</p><p></p>
+            <p><span class="Qnum">MMH8.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?</span></p><p></p>
   - name: MICS7MN.MMH9
     conditions:
       - questionText:
           ENG: |
-            <p></p><div><span class="Qnum">MMH9.&nbsp;</span>Durante as últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?<br></div>
+            <p><span class="Qnum">MMH9.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?</span></p>
   - name: MICS7MN.MMH10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH10.</span> Durante as últimas duas semanas, com que frequência se preocupou que algo de mal lhe aconteça a si ou à sua família?</p><p></p>
+            <p><span class="Qnum">MMH10.</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se preocupou com a possibilidade de acontecer algo de mal a si ou à sua família?</span></p><p></p>
   - name: MICS7MN.MMH11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH11.&nbsp;</span>Durante as últimas duas semanas, com que frequência se preocupou demasiado com coisas diferentes?</p><p></p>
+            <p><span class="Qnum">MMH11.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se preocupou demasiado com diferentes coisas?</span></p><p></p>
   - name: MICS7MN.MMH12
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH12.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?</p><p></p><p></p><p></p>
+            <p><span class="Qnum">MMH12.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?</span></p><p></p><p></p><p></p>
   - name: MICS7MN.MMH15
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MMH15. </span>Durante as últimas duas semanas, com que frequência não teve vontade de comer quando havia comida, ou comeu demasiado?<p></p>
+            <p><span class="Qnum">MMH15. </span><span class="Qtxt">Nas últimas duas semanas, com que frequência não teve vontade de comer, mesmo quando havia comida disponível, ou comeu demais?</span></p>
   - name: MICS7MN.MMH16
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH16.&nbsp;</span>Durante as últimas duas semanas, com que frequência teve problemas em adormecer, em dormir bem, ou dormiu demasiado?</p><p></p>
+            <p><span class="Qnum">MMH16.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência teve problemas para adormecer, problemas para dormir bem ou problemas para dormir demais?</span></p><p></p>
   - name: MICS7MN.MMH17
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH17.&nbsp;</span>Durante as últimas duas semanas, com que frequência sentiu que se cansava facilmente ou que não tinha energia para fazer as atividades diárias?</p><p></p>
+            <p><span class="Qnum">MMH17.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência sentiu que se cansava facilmente ou não tinha energia para realizar as atividades diárias?</span></p><p></p>
   - name: MICS7MN.MMH18
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH18.&nbsp;</span>Durante as últimas duas semanas, com que frequência teve dificuldade em concentrar-se nas coisas, como fazer os trabalhos de casa, as tarefas domésticas ou outras atividades, como ver vídeos nas redes sociais, por exemplo, <font color="#ff0000">WhatsApp or Instagram</font>?</p><p></p>
+            <p><span class="Qnum">MMH18.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência teve dificuldade para se concentrar em tarefas como fazer o dever de casa, realizar tarefas domésticas ou outras atividades, como assistir a vídeos ou usar redes sociais, por exemplo, WhatsApp ou Instagram?</span></p><p></p>
   - name: MICS7MN.MMH19
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH19.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu sozinho(a)?</p><p></p>
+            <p><span class="Qnum">MMH19.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu sozinho(a)?</span></p><p></p>
   - name: MICS7MN.MMH20
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH20.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que se desiludiu a si próprio(a) ou à sua família?</p><p></p>
+            <p><span class="Qnum">MMH20.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que desiludiu a si próprio ou à sua família?</span></p><p></p>
   - name: MICS7MN.MMH21
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH21.&nbsp;</span>Durante as últimas duas semanas, com que frequência teve pensamentos de que seria melhor estar morto(a) ou pensamentos de se magoar?</p><p></p>
+            <p><span class="Qnum">MMH21.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência teve pensamentos de que preferia estar morto ou pensamentos de se magoar a si próprio?</span></p><p></p>
   - name: MICS7MN.MMH22
     conditions:
       - questionText:
@@ -983,37 +983,37 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH23.&nbsp;</span>Durante as últimas duas semanas, com que frequência outras pessoas disseram que está irrequieto(a) ou que não consegue estar quieto(a)?</p><p></p>
+            <p><span class="Qnum">MMH23.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência é que outras pessoas disseram que está inquieto ou que não consegue estar quieto?</span></p><p></p>
   - name: MICS7MN.MMH24
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH24.&nbsp;</span>Durante as últimas duas semanas, com que frequência sentiu que era difícil respirar?</p><p></p>
+            <p><span class="Qnum">MMH24.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência sentiu dificuldade em respirar?</span></p><p></p>
   - name: MICS7MN.MMH25
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">MMH25.&nbsp;</span>Durante as últimas duas semanas, com que frequência se sentiu tonto(a) ou com sensação de desmaio?<p></p>
+            <p><span class="Qnum">MMH25.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência se sentiu tonto ou com sensação de desmaio?</span></p>
   - name: MICS7MN.MMH27
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH27. </span>Durante as últimas duas semanas, com que frequência ficou de repente assustado(a) sem razão ou sem saber o que o(a) assustou?</p><p></p>
+            <p><span class="Qnum">MMH27. </span><span class="Qtxt">Nas últimas duas semanas, com que frequência se assustou subitamente, sem qualquer motivo ou sem saber o que o assustou?</span></p><p></p>
   - name: MICS7MN.MMH28
     conditions:
       - questionText:
           ENG: |
-            <p></p><div><span class="Qnum">MMH28.&nbsp;</span>Durante as últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo(a)?</div>
+            <p><span class="Qnum">MMH28.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo?</span></p>
   - name: MICS7MN.MMH29
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH29.&nbsp;</span>Durante as últimas duas semanas, com que frequência sentiu o coração a bater com força ou depressa demais?</p><p></p>
+            <p><span class="Qnum">MMH29.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência sentiu que o seu coração estava a bater com força ou demasiado depressa?</span></p><p></p>
   - name: MICS7MN.MMH30
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH30.&nbsp;</span>Durante as últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?</p><p><br></p><p><br></p><p></p>
+            <p><span class="Qnum">MMH30.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?</span></p><p><br></p><p><br></p><p></p>
   - name: MICS7MN.MMH33
     conditions:
       - questionText:
@@ -1023,7 +1023,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH34.&nbsp;</span>Durante as últimas duas semanas, com que frequência algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?</p><p><i><font color="#0000ff">Se o inquirido não frequentar a escola e não trabalhar, registe ‘5’.</font></i></p><p></p>
+            <p><span class="Qnum">MMH34.&nbsp;</span><span class="Qtxt">Nas últimas duas semanas, com que frequência é que algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?</span></p><p><i><font color="#0000ff">Se o inquirido não frequentar a escola e não trabalhar, registe ‘5’.</font></i></p><p></p>
   - name: MICS7MN.MMH35
     conditions:
       - questionText:
@@ -1033,12 +1033,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><b>MMH36.</b> Desde o início desta entrevista, temos falado sobre diferentes sentimentos, experiências e problemas pelos quais as pessoas da sua idade podem passar.</p><p>Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências.&nbsp;</p><p>Diria: nunca, às vezes, muitas vezes ou sempre?</p><p></p>
+            <p><span class="Qnum">MMH36. </span><span class="Qtxt">Desde o início desta entrevista, temos falado sobre diferentes sentimentos, experiências e problemas que as pessoas da sua idade podem atravessar. Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências. Diria que é: nunca, às vezes, frequentemente ou sempre?</span></p><p>Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências.&nbsp;</p><p>Diria: nunca, às vezes, muitas vezes ou sempre?</p><p></p>
   - name: MICS7MN.MMH36A
     conditions:
       - questionText:
           ENG: |
-            <p><b>MMH36A.</b>&nbsp;Alguma vez fala sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?&nbsp;</p>
+            <p><span class="Qnum">MMH36A. </span><span class="Qtxt">Alguma vez falou sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?</span></p>
             <p><span class="Itxt">Se 'Sim', investigue: </span><span class="Qtxt">Diria: Às vezes, muitas vezes ou sempre?</span></p>
   - name: MICS7MN.MMH37
     conditions:
@@ -1049,17 +1049,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><b>MMH37A.</b>&nbsp;Só quero confirmar: Durante o último mês, encontrou-se ou contactou alguém sobre este tipo de problemas ou preocupações, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?</p>
+            <p><span class="Qnum">MMH37A. </span><span class="Qtxt">Gostaria apenas de confirmar: Durante o último mês, você se encontrou ou contatou alguém sobre esse tipo de problema ou preocupação, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?</span></p>
   - name: MICS7MN.MMH38
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH38.&nbsp;</span>Com quem falou?</p><p><i><font color="#0000ff">Investigue:</font></i> Mais alguém? <i><font color="#0000ff">Não leia as opções. Registe tudo o que for mencionado.</font></i></p><p></p>
+            <p><span class="Qnum">MMH38.&nbsp;</span><span class="Qtxt">Com quem é que falou? Insistir: "Mais alguém?"</span></p><p><i><font color="#0000ff">Investigue:</font></i> Mais alguém? <i><font color="#0000ff">Não leia as opções. Registe tudo o que for mencionado.</font></i></p><p></p>
   - name: MICS7MN.MMH40
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Itxt"><span class="Inum">MMH40.&nbsp;</span></span><font color="#0000ff"><i>As perguntas seguintes são extremamente sensíveis. Verifique novamente com atenção se há outras pessoas presentes. Ninguém deve estar a uma distância em que possa ouvir.</i></font></p><p><font color="#0000ff"><i>Não continue até a privacidade estar garantida.</i></font></p><div><br></div><p></p>
+            <p><span class="Inum">MMH40.&nbsp;</span><span class="Itxt">As perguntas que se seguem são extremamente sensíveis. Verifique, com atenção, se não se encontra mais ninguém por perto. Ninguém deve estar a uma distância que permita ouvir. Não prossiga enquanto a privacidade não estiver assegurada.</span></p>
   - name: MICS7MN.MMH42
     conditions:
       - questionText:
@@ -1069,7 +1069,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">MMH43.&nbsp;</span>Nas últimas 2 semanas, pensou em fazer alguma coisa para pôr fim à vida? Por exemplo,&nbsp;<font color="#ff0000">cortando-se de propósito, tomando veneno ou medicamentos em excesso, ou tentando enforcar-se</font>?<br></p><p></p>
+            <p><span class="Qnum">MMH43.&nbsp;</span><span class="Qtxt">Nas últimas 2 semanas, pensou em fazer algo para pôr fim à sua vida? Por exemplo, cortar-se propositadamente, ingerir veneno ou uma dose excessiva de medicamentos, ou tentar enforcar-se?</span></p><p></p>
   - name: MICS7MN.MMH45
     conditions:
       - questionText:
@@ -1181,17 +1181,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><b>MMH49C. </b>Compreendo. Deixe-me dar-lhe alguma informação sobre serviços de aconselhamento disponíveis na sua zona, que podem ser usados gratuitamente caso queira falar com um conselheiro.</p><p><span style="color: rgb(0, 0, 255); font-style: italic;">Embora o inquirido não tenha dado autorização para contactar um conselheiro, deve deixar o cartão informativo e os contactos dos serviços de saúde mental mais próximos disponíveis na zona, tal como lhe foram fornecidos pelo seu supervisor.</span><br></p><p>Em qualquer caso, seria importante falar sobre as suas preocupações com um adulto em quem confie, como um pai ou mãe, um familiar ou um professor, para que o(a) possam apoiar. Encorajo-o(a) a fazê-lo.</p><p></p>
+            <p><span class="Qnum">MMH49C. </span><span class="Qtxt">Compreendo. Deixe-me dar-lhe algumas informações sobre serviços de aconselhamento disponíveis na sua zona, aos quais pode recorrer gratuitamente, caso pretenda falar com um conselheiro. De qualquer forma, seria importante conversar sobre as suas preocupações com um adulto em quem confie como um dos seus pais, um familiar ou um professor, para que essa pessoa o possa apoiar. Aconselho-o vivamente a fazê-lo.</span></p><p><span style="color: rgb(0, 0, 255); font-style: italic;">Embora o inquirido não tenha dado autorização para contactar um conselheiro, deve deixar o cartão informativo e os contactos dos serviços de saúde mental mais próximos disponíveis na zona, tal como lhe foram fornecidos pelo seu supervisor.</span><br></p><p>Em qualquer caso, seria importante falar sobre as suas preocupações com um adulto em quem confie, como um pai ou mãe, um familiar ou um professor, para que o(a) possam apoiar. Encorajo-o(a) a fazê-lo.</p><p></p>
   - name: MICS7MN.MMH49D
     conditions:
       - questionText:
           ENG: |
-            <p><b>MMH49D.</b> Obrigado pelo seu tempo e colaboração. Aqui tem alguma informação sobre serviços de aconselhamento na sua zona, que podem ser usados gratuitamente caso alguma vez precise de os contactar. Desejo-lhe tudo de bom.</p><p><span class="Itxt">Deixe o cartão informativo e os contactos dos serviços de apoio mais próximos disponíveis na zona, tal como lhe foram fornecidos pelo seu supervisor.</span></p><p><br></p><p></p>
+            <p><span class="Qnum">MMH49D. </span><span class="Qtxt">Obrigado pelo seu tempo e colaboração. Seguem-se algumas informações sobre serviços de aconselhamento na sua área, aos quais poderá recorrer gratuitamente, caso necessite de os contactar. Desejo-lhe o melhor.</span></p><p><span class="Itxt">Deixe o cartão informativo e os contactos dos serviços de apoio mais próximos disponíveis na zona, tal como lhe foram fornecidos pelo seu supervisor.</span></p><p><br></p><p></p>
   - name: MICS7MN.MMH51
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Itxt"><b>MMH50</b>. Depois de agradecer ao inquirido a sua colaboração, tranquilize-o quanto à confidencialidade das suas respostas. Preencha a pergunta MMH51 abaixo apenas em relação ao módulo de Saúde Mental.</span></p><p><span class="Itxt"><b>MMH51</b>. Observações do inquiridor sobre a aplicação do módulo de Saúde Mental (p.ex., reações emocionais do inquirido que tenham tornado difícil ou impossível responder a alguma pergunta, etc.).</span></p><p></p>
+            <p><span class="Qnum">MMH50. </span><span class="Qtxt">Observações do entrevistador sobre a aplicação do módulo de Saúde Mental (p. ex., eventuais reações emocionais do inquirido que tenham tornado difícil ou impossível responder a alguma das perguntas, etc.).</span><span class="Itxt"><b>MMH50</b>. Depois de agradecer ao inquirido a sua colaboração, tranquilize-o quanto à confidencialidade das suas respostas. Preencha a pergunta MMH51 abaixo apenas em relação ao módulo de Saúde Mental.</span><span class="Itxt"><b>MMH51</b>. Observações do inquiridor sobre a aplicação do módulo de Saúde Mental (p.ex., reações emocionais do inquirido que tenham tornado difícil ou impossível responder a alguma pergunta, etc.).</span></p>
   - name: MICS7MN.MWM11
     conditions:
       - questionText:

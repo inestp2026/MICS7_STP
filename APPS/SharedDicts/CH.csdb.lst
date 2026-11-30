@@ -16,3 +16,39 @@ End Time        14:48:16
 
 CSPro Executor Normal End
 ------------------------------------------------------------------------------------------------------------------------
+Application     G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYCH.ENT
+Type            ENTRY
+Input Data      <<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\APPS\SharedDicts\CH.csdb
+External        MICS7HH=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\APPS\SharedDicts\HH.csdb
+External        STAFF_DICT=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\PUBLIC\STAFF.csdb
+<Paradata Log>  G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYCH.cslog
+
+Date            Nov 30, 2026
+Start Time      17:31:53
+End Time        17:31:53
+
+
+***  has 1 message (0 E / 0 W / 0 U)
+    A    1010 Application error: protected field UF1 is out of range - value is  NOTAPPL
+
+
+CSPro Executor Normal End
+------------------------------------------------------------------------------------------------------------------------
+Application     G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYCH.ENT
+Type            ENTRY
+Input Data      <<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\APPS\SharedDicts\CH.csdb
+External        MICS7HH=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\APPS\SharedDicts\HH.csdb
+External        STAFF_DICT=<<CSPro DB>> G:\O meu disco\MICS7\MICS7_STP\PUBLIC\STAFF.csdb
+<Paradata Log>  G:\O meu disco\MICS7\MICS7_STP\APPS\ENTRY\ENTRYCH.cslog
+
+Date            Nov 30, 2026
+Start Time      17:40:25
+End Time        17:40:25
+
+
+***  has 1 message (0 E / 0 W / 0 U)
+    A    1010 Application error: protected field UF1 is out of range - value is  NOTAPPL
+
+
+CSPro Executor Normal End
+------------------------------------------------------------------------------------------------------------------------

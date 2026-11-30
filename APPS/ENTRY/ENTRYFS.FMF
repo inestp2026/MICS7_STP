@@ -12,7 +12,7 @@ File=..\sharedDicts\MICS7FS.dcf
   
 [Form]
 Name=FORM000
-Label=5-17 Child Information Panel
+Label=Painel de informação da criança dos 5-17 anos
 QuestionTextHeight=318
 Level=1
 Size=1237,902
@@ -65,7 +65,7 @@ Color=4210688
 [Text]
 Name=TEXT12
 Position=54,291,339,323
-Text=FS1. Cluster number
+Text=FS1. Número AE Selecionada
 Form=1
 Color=4210688
  
@@ -73,7 +73,7 @@ Color=4210688
 [Text]
 Name=TEXT19
 Position=54,440,504,472
-Text=FS3. Child’s name, line number
+Text=FS3. Nome e número da linha da criança
 Form=1
 Color=4210688
  
@@ -81,7 +81,7 @@ Color=4210688
 [Text]
 Name=TEXT20
 Position=54,540,669,572
-Text=FS4. Mother/Caregiver’s name, line number
+Text=FS4. Nome e número de linha da mãe/encarregado/a
 Form=1
 Color=4210688
  
@@ -89,7 +89,7 @@ Color=4210688
 [Text]
 Name=TEXT21
 Position=719,291,1064,323
-Text=FS5. Interviewer number
+Text=FS5. Nome e número de inquiridor/a
 Form=1
 Color=4210688
  
@@ -105,7 +105,7 @@ Color=4210688
 [Text]
 Name=TEXT26
 Position=719,676,1094,708
-Text=FS8. Interview start time
+Text=FS8. Hora de início da entrevista
 Form=1
 Color=4210688
  
@@ -113,7 +113,7 @@ Color=4210688
 [Text]
 Name=TEXT27
 Position=54,676,339,708
-Text=FS7. Interview date
+Text=FS7. Dia /Mês/ Ano do inquérito: / / 2 0 2
 Form=1
 Color=4210688
  
@@ -121,7 +121,7 @@ Color=4210688
 [Text]
 Name=TEXT30
 Position=54,364,369,396
-Text=FS2. Household number
+Text=FS2. Número do Agregado Familiar
 Form=1
 Color=4210688
  
@@ -193,7 +193,7 @@ Color=4210688
 [Text]
 Name=TEXT299
 Position=54,183,558,220
-Text=5-17 CHILD INFORMATION PANEL
+Text=PAINEL DE INFORMAÇÃO DA CRIANÇA DOS 5-17 ANOS
 Form=1
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -211,7 +211,7 @@ Color=4210688
 [Text]
 Name=TEXT327
 Position=291,58,811,144
-Text=QUESTIONNAIRE FOR CHILDREN\n AND ADOLESCENTS AGE 5-17
+Text=QUESTIONÁRIO PARA CRIANÇAS E\NADOLESCENTES DOS 5-17 ANOS
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=14614528
@@ -220,7 +220,7 @@ Color=14614528
 [Text]
 Name=TEXT328
 Position=865,58,1205,101
-Text=Survey name, year
+Text=Nome do inquérito, ano
 Form=1
 Font=-037 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=4210688
@@ -229,7 +229,7 @@ Color=4210688
   
 [Form]
 Name=FORM001
-Label=Child's Background
+Label=Características da criança
 QuestionTextHeight=358
 Level=1
 Size=401,420
@@ -271,7 +271,7 @@ Color=4210688
 [Text]
 Name=TEXT1
 Position=51,111,375,148
-Text=CHILD'S BACKGROUND
+Text=CARACTERÍSTICAS DA CRIANÇA
 Form=2
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -288,7 +288,7 @@ Color=4210688
   
 [Form]
 Name=FORM008
-Label=Child Labour
+Label=Trabalho infantil
 QuestionTextHeight=330
 Level=1
 Size=443,803
@@ -325,7 +325,7 @@ Box=49,155,418,156,Etched
 [Text]
 Name=TEXT5
 Position=51,111,267,148
-Text=CHILD LABOUR
+Text=TRABALHO INFANTIL
 Form=3
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -334,7 +334,7 @@ Color=16738922
   
 [Form]
 Name=FORM002
-Label=Child Discipline
+Label=Disciplina infantil
 QuestionTextHeight=280
 Level=1
 Size=662,733
@@ -360,7 +360,7 @@ Box=48,155,637,156,Etched
 [Text]
 Name=TEXT8
 Position=52,111,340,148
-Text=CHILD DISCIPLINE
+Text=DISCIPLINA INFANTIL
 Form=4
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -369,7 +369,7 @@ Color=16738922
   
 [Form]
 Name=FORM006
-Label=Child Functioning
+Label=Capacidades funcionais da criança
 QuestionTextHeight=341
 Level=1
 Size=619,613
@@ -403,7 +403,7 @@ Box=49,154,594,155,Etched
 [Text]
 Name=TEXT3
 Position=51,111,357,148
-Text=CHILD FUNCTIONING
+Text=CAPACIDADES FUNCIONAIS DA CRIANÇA
 Form=5
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -412,7 +412,7 @@ Color=16738922
   
 [Form]
 Name=FORM014
-Label=Time-Use
+Label=Utilização do tempo
 QuestionTextHeight=228
 Level=1
 Size=1794,1019
@@ -429,7 +429,7 @@ Box=59,164,604,165,Etched
 [Text]
 Name=TEXT331
 Position=61,121,205,158
-Text=TIME-USE
+Text=UTILIZAÇÃO DO TEMPO
 Form=6
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -445,7 +445,7 @@ Form=6
   
 [Form]
 Name=FORM003
-Label=Parental Involvement
+Label=Envolvimento dos pais na educação
 QuestionTextHeight=315
 Level=1
 Size=689,618
@@ -465,7 +465,7 @@ Box=48,155,664,157,Etched
 [Text]
 Name=TEXT7
 Position=51,111,663,148
-Text=HOUSEHOLD INVOLVEMENT IN EDUCATION
+Text=ENVOLVIMENTO DO AGREGADO NA EDUCAÇÃO
 Form=7
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -474,7 +474,7 @@ Color=16738922
   
 [Form]
 Name=FORM004
-Label=Foundational Learning Skills
+Label=Habilidades de aprendizagem fundamentais
 QuestionTextHeight=423
 Level=1
 Size=714,708
@@ -511,7 +511,7 @@ Color=4210688
 [Text]
 Name=TEXT6
 Position=51,110,555,147
-Text=FOUNDATIONAL LEARNING SKILLS
+Text=HABILIDADES DE APRENDIZAGEM FUNDAMENTAIS
 Form=8
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -536,7 +536,7 @@ Color=4210688
   
 [Form]
 Name=FORM007
-Label=Foundational Learning Skills - 2
+Label=Habilidades de aprendizagem fundamentais - 2
 QuestionTextHeight=257
 Level=1
 Size=1257,1777
@@ -1904,7 +1904,7 @@ Color=16711680
 [Text]
 Name=TEXT4
 Position=51,111,699,148
-Text=FOUNDATIONAL LEARNING SKILLS - Cont.
+Text=HABILIDADES DE APRENDIZAGEM FUNDAMENTAIS - CONT.
 Form=9
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -1913,7 +1913,7 @@ Color=16738922
   
 [Form]
 Name=FORM005
-Label=Foundational Learning Skills - 3
+Label=Habilidades de aprendizagem fundamentais - 3
 Level=1
 Size=724,600
 Color=16770790
@@ -1936,7 +1936,7 @@ Box=50,157,696,158,Etched
 [Text]
 Name=TEXT2
 Position=51,111,699,148
-Text=FOUNDATIONAL LEARNING SKILLS - Cont.
+Text=HABILIDADES DE APRENDIZAGEM FUNDAMENTAIS - CONT.
 Form=10
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -1945,7 +1945,7 @@ Color=16738922
   
 [Form]
 Name=FORM010
-Label=Foundational Learning Skills - 4
+Label=Habilidades de aprendizagem fundamentais - 4
 Level=1
 Size=1354,1606
 Color=16770790
@@ -3027,7 +3027,7 @@ Color=32768
 [Text]
 Name=TEXT9
 Position=51,111,699,148
-Text=FOUNDATIONAL LEARNING SKILLS - Cont.
+Text=HABILIDADES DE APRENDIZAGEM FUNDAMENTAIS - CONT.
 Form=11
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -3036,7 +3036,7 @@ Color=16738922
   
 [Form]
 Name=FORM009
-Label=Foundational Learning Skills - 5
+Label=Habilidades de aprendizagem fundamentais - 5
 QuestionTextHeight=314
 Level=1
 Size=1202,512
@@ -3081,7 +3081,7 @@ Box=50,155,1177,156,Etched
 [Text]
 Name=TEXT16
 Position=51,111,699,148
-Text=FOUNDATIONAL LEARNING SKILLS - Cont.
+Text=HABILIDADES DE APRENDIZAGEM FUNDAMENTAIS - CONT.
 Form=12
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -3090,7 +3090,7 @@ Color=16738922
   
 [Form]
 Name=FORM011
-Label=End of Interview
+Label=Fim da entrevista
 QuestionTextHeight=228
 Level=1
 Size=923,915
@@ -3139,7 +3139,7 @@ Color=4210688
 [Text]
 Name=TEXT43
 Position=51,111,339,148
-Text=END OF INTERVIEW
+Text=FIM DA ENTREVISTA
 Form=13
 Font=-032 0000 0000 0000 0700 0000 0000 0000 0000 0003 0002 0001 0049 Consolas
 Color=16738922
@@ -3153,7 +3153,7 @@ Label=CHILDREN AGE 5-17
 [Group]
 Required=Yes
 Name=FORMFS
-Label=5-17 Child Information Panel
+Label=Painel de informação da criança dos 5-17 anos
 Form=1
 Max=1
   
@@ -3248,7 +3248,7 @@ Form=1
   
 [Text]
 Position=719,435,1064,499
-Text=Interviewer number for \nHousehold Questionnaire
+Text=Número do inquiridor do\nquestionário do agregado
 Color=4210688
  
   
@@ -3264,7 +3264,7 @@ Form=1
   
 [Text]
 Position=719,364,1049,396
-Text=FS6. Supervisor number
+Text=FS6. Nome e número do/a chefe de equipa
 Color=4210688
  
   
@@ -3352,7 +3352,7 @@ Form=1
 [Group]
 Required=Yes
 Name=FORMCB
-Label=Child's Background
+Label=Características da criança
 Form=2
 Max=1
   
@@ -3444,7 +3444,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMCL
-Label=Child Labour
+Label=Trabalho infantil
 Form=3
 Max=1
   
@@ -3852,7 +3852,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFCD
-Label=Child Discipline
+Label=Disciplina infantil
 Form=4
 Max=1
   
@@ -4044,7 +4044,7 @@ Form=4
   
 [Text]
 Position=266,221,611,317
-Text=FCD3. Mother/Caregiver \nof another child \nage under 5
+Text=FCD3. Mãe / pessoa responsável\npor outra criança com menos\nde 5 anos
 Color=4210688
  
   
@@ -4083,7 +4083,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFCF
-Label=Child Functioning
+Label=Capacidades funcionais da criança
 Form=5
 Max=1
   
@@ -4443,7 +4443,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFTU
-Label=Time-Use
+Label=Utilização do tempo
 Form=6
 Max=1
   
@@ -4490,7 +4490,7 @@ Form=7
   
 [Grid]
 Name=FORMFTU_ROSTER
-Label=Time-Use Roster
+Label=Lista da utilização do tempo
 Form=6
 Required=No
 Type=Record
@@ -5306,7 +5306,7 @@ Form=7
 [Group]
 Required=Yes
 Name=FORMPR
-Label=Parental Involvement
+Label=Envolvimento dos pais na educação
 Form=7
 Max=1
   
@@ -5442,7 +5442,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFL
-Label=Foundational Learning Skills
+Label=Habilidades de aprendizagem fundamentais
 Form=8
 Max=1
   
@@ -5474,7 +5474,7 @@ Form=8
   
 [Text]
 Position=272,239,572,303
-Text=FL2. Start time of \ninterview with child
+Text=FL2. Hora de início da\nentrevista com a criança
 Color=4210688
  
   
@@ -5716,7 +5716,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFL2
-Label=Foundational Learning Skills - 2
+Label=Habilidades de aprendizagem fundamentais - 2
 Form=9
 Max=1
   
@@ -6968,7 +6968,7 @@ Form=9
   
 [Text]
 Position=51,1617,441,1649
-Text=FL20A. Last word attempted
+Text=FL20A. Número total de palavras que tentou ler
 Color=4210688
  
   
@@ -6984,7 +6984,7 @@ Form=9
   
 [Text]
 Position=51,1666,771,1698
-Text=FL20B. Total number of words incorrect or missed
+Text=FL20B. Número total de palavras lidas incorretamente ou omitidas
 Color=4210688
  
   
@@ -7007,7 +7007,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFL3
-Label=Foundational Learning Skills - 3
+Label=Habilidades de aprendizagem fundamentais - 3
 Form=10
 Max=1
   
@@ -7200,7 +7200,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFL4
-Label=Foundational Learning Skills - 4
+Label=Habilidades de aprendizagem fundamentais - 4
 Form=11
 Max=1
   
@@ -8250,7 +8250,7 @@ Form=11
   
 [Text]
 Position=51,1438,456,1470
-Text=FL21PA. Last word attempted
+Text=FL21PA. Número total de palavras que tentou ler
 Color=4210688
  
   
@@ -8265,7 +8265,7 @@ Form=11
   
 [Text]
 Position=51,1495,786,1527
-Text=FL21PB. Total number of words incorrect or missed
+Text=FL21PB. Número total de palavras lidas incorretamente ou omitidas
 Color=4210688
  
   
@@ -8288,7 +8288,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMFL5
-Label=Foundational Learning Skills - 5
+Label=Habilidades de aprendizagem fundamentais - 5
 Form=12
 Max=1
   
@@ -8819,7 +8819,7 @@ Color=4210688
 [Group]
 Required=Yes
 Name=FORMEND
-Label=End of Interview
+Label=Fim da entrevista
 Form=13
 Max=1
   
@@ -8835,7 +8835,7 @@ Form=13
   
 [Text]
 Position=51,245,411,277
-Text=FS11. Interview end time
+Text=FS11. Hora de fim da entrevista
 Form=12
 Color=4210688
  
@@ -8977,7 +8977,7 @@ Color=4210688
   
 [Grid]
 Name=MODFPN000
-Label=MICS plus consent
+Label=Consentimento MICS Plus
 Form=13
 Required=No
 Type=Record

@@ -20,7 +20,7 @@ Name=WM
 [IdItems]
 
 [Item]
-Label=Número do agrupamento|Cluster number
+Label=Número da AE selecionada|Cluster number
 Name=WM1
 Start=1
 Len=5
@@ -44,7 +44,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número de linha da mulher|Woman's line number
+Label=Nome e número de linha da mulher: Nome|Woman's line number
 Name=WM3
 Start=14
 Len=2
@@ -52,7 +52,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de linha da mulher
+Label=Nome e número de linha da mulher: Nome
 Name=WM3_VST
 Value=1:50
 
@@ -70,7 +70,7 @@ Len=20
 DataType=Alpha
 
 [Item]
-Label=Número do supervisor|Supervisor number
+Label=Nome e número do chefe da equipa: NOme|Supervisor number
 Name=WM4
 Start=36
 Len=3
@@ -78,7 +78,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Número do entrevistador|Interviewer number
+Label=Nome e número do/a inquiridor/a: Nome|Interviewer number
 Name=WM5
 Start=39
 Len=3
@@ -86,7 +86,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [Item]
-Label=Data da entrevista|Date of interview
+Label=Dia / Mês / Ano da entrevista|Date of interview
 Name=WM6
 Start=42
 Len=8
@@ -157,11 +157,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Respondente de outro questionário
 Name=WM8_VST
-Value=1;SIM, JÁ ENTREVISTADA|YES, INTERVIEWED ALREADY
+Value=1;SIM, JA ENTREVISTADO|YES, INTERVIEWED ALREADY
 Value=2;NÃO, PRIMEIRA ENTREVISTA|NO, FIRST INTERVIEW
 
 [Item]
-Label=Consentimento|Consent
+Label=A entrevista durará cerca de 20 minutos. mais uma vez, todas as informações recolhidas ficarão estritamente confidenciais e anônimas. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. POSSO COMEÇAR AGORA?|Consent
 Name=WM9
 Start=51
 Len=1
@@ -169,7 +169,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Consentimento
+Label=A entrevista durará cerca de 20 minutos. mais uma vez, todas as informações recolhidas ficarão estritamente confidenciais e anônimas. Caso não queira responder a uma pergunta ou não prosseguir com o inquérito, informe-me por favor. POSSO COMEÇAR AGORA?
 Name=WM9_VST
 Value=1;SIM|YES
 Value=2;NÃO / NÃO PERGUNTADO|NO / NOT ASKED
@@ -487,7 +487,7 @@ Value=9;SETEMBRO|SEPTEMBER
 Value=10;OUTUBRO|OCTOBER
 Value=11;NOVEMBRO|NOVEMBER
 Value=12;DEZEMBRO|DECEMBER
-Value=98;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NÃO SABE MÊS|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -503,11 +503,12 @@ ZeroFill=Yes
 Label=Ano de nascimento da mulher
 Name=WB3Y_VST
 Value=1975:2010
-Value=9998;NÃO SABE|DK
+Value=98;DATA DE NASCIMENTO: NÃO SABE MÊS
+Value=9998;DATA DE NASCIMENTO: NÃO SABE ANO|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade da mulher|Age of woman
+Label=Qual é a sua idade?|Age of woman
 Name=WB4
 Start=22
 Len=2
@@ -515,12 +516,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade da mulher
+Label=Qual é a sua idade?
 Name=WB4_VST
 Value=15:49
 
 [Item]
-Label=Nasceu neste país ou noutro|Born in this country or another one
+Label=Onde nasceu? Neste país ou noutro país?|Born in this country or another one
 Name=WB5
 Start=24
 Len=1
@@ -528,9 +529,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nasceu neste país ou noutro
+Label=Onde nasceu? Neste país ou noutro país?
 Name=WB5_VS1
-Value=1;ESTE PAÍS|THIS COUNTRY
+Value=1;NESTE PAÍS|THIS COUNTRY
 Value=2;OUTRO PAÍS|OTHER COUNTRY
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
@@ -555,7 +556,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=País de nascimento|Country of birth
+Label=Em que país nasceu?|Country of birth
 Name=WB6
 Start=27
 Len=3
@@ -563,7 +564,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=País de nascimento
+Label=Em que país nasceu?
 Name=WB6_VS1
 Value=4;Afeganistão|Afghanistan
 Value=8;Albânia|Albania
@@ -835,7 +836,7 @@ Value=3;NÃO, SEM CIDADANIA|NO, NO CITIZENSHIP
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tem cidadania de outro país|Have citizenship from another country
+Label=Tem a nacionalidade de outro país?|Have citizenship from another country
 Name=WB7A
 Start=31
 Len=1
@@ -843,7 +844,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tem cidadania de outro país
+Label=Tem a nacionalidade de outro país?
 Name=WB7A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -1109,7 +1110,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / NÃO SABE DIZER|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1373,7 +1374,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / NÃO SABE DIZER|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1637,7 +1638,7 @@ Value=876;Wallis e Futuna|Wallis and Futuna
 Value=882;Samoa
 Value=887;Iémen|Yemen
 Value=894;Zâmbia|Zambia
-Value=976;NÃO FOI POSSÍVEL DETERMINAR|UNABLE TO DETERMINE
+Value=976;OUTRO / NÃO SABE DIZER|UNABLE TO DETERMINE
 Value=999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -1675,7 +1676,7 @@ Value=5;Ano - idade e mês imputados|Year - a, m imp
 Value=6;Idade - ano e mês imputados|Age - y, m imp
 Value=7;Mês - idade e ano imputados|Month - a, y imp
 Value=8;Nenhum - tudo imputado|None - all imp
-Value=' ';Não aplicável|Not applicable
+Value=9;Não aplicável|Not applicable
 Name=NOTAPPL,Special
 
 [Item]
@@ -1713,7 +1714,7 @@ Required=No
 RecordLen=20
 
 [Item]
-Label=Tempo de residência na cidade/vila/aldeia atual|Time lived in current city/town/village
+Label=Há quanto tempo vive continuamente neste bairro, vila/comunidade ou localidade de residencia actual?|Time lived in current city/town/village
 Name=WB8
 Start=16
 Len=2
@@ -1721,14 +1722,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tempo de residência na cidade/vila/aldeia atual
+Label=Há quanto tempo vive continuamente neste bairro, vila/comunidade ou localidade de residencia actual?
 Name=WB8_VS1
 Value=0:48;ANOS|YEARS
-Value=95;SEMPRE / DESDE O NASCIMENTO|ALWAYS / SINCE BIRTH
+Value=95;SEMPRE / DESDE NASCIMENTO|ALWAYS / SINCE BIRTH
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tipo de local antes da mudança|Type of place before move
+Label=Pouco antes de mudar para cá, vivia num bairro, vila/comunidade ou localidade?|Type of place before move
 Name=WB9
 Start=18
 Len=1
@@ -1736,17 +1737,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tipo de local antes da mudança
+Label=Pouco antes de mudar para cá, vivia num bairro, vila/comunidade ou localidade?
 Name=WB9_VS1
-Value=1;CIDADE|CITY
-Value=2;VILA|TOWN
-Value=3;ZONA RURAL|RURAL AREA
-Value=5;NÃO FOI POSSÍVEL DETERMINAR SE CIDADE/VILA/ZONA RURAL|UNABLE TO DETERMINE IF CITY/TOWN/RURAL
+Value=1;BAIRRO|CITY
+Value=2;VILA / COMUNIDADE|TOWN
+Value=3;LOCALIDADE|RURAL AREA
+Value=5;IMPOSSÍVEL DETERMINAR SE BAIRRO / VILA / COMUNIDADE / LOCALIDADE|UNABLE TO DETERMINE IF CITY/TOWN/RURAL
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK/ DON'T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Região de residência antes da mudança|Region lived before move
+Label=Antes de vir morar aqui, em que distrito morava?|Region lived before move
 Name=WB10
 Start=19
 Len=2
@@ -1754,14 +1755,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Região de residência antes da mudança
+Label=Antes de vir morar aqui, em que distrito morava?
 Name=WB10_VS1
 Value=1;REGIÃO 1|REGION 1
 Value=2;REGIÃO 2|REGION 2
 Value=3;REGIÃO 3|REGION 3
 Value=4;REGIÃO 4|REGION 4
 Value=5;REGIÃO 5|REGION 5
-Value=96;FORA DO PAÍS|OUTSIDE OF COUNTRY
+Value=96;FORA DO PAÍS (NO ESTRANGEIRO)|OUTSIDE OF COUNTRY
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Record]
@@ -1772,7 +1773,7 @@ Required=No
 RecordLen=33
 
 [Item]
-Label=Possui telemóvel|Own a mobile phone
+Label=Possui um telemóvel?|Own a mobile phone
 Name=IC1
 Start=16
 Len=1
@@ -1780,14 +1781,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Possui telemóvel
+Label=Possui um telemóvel?
 Name=IC1_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Possui smartphone|Own a smartphone
+Label=Possui um smartphone?|Own a smartphone
 Name=IC2
 Start=17
 Len=1
@@ -1795,14 +1796,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Possui smartphone
+Label=Possui um smartphone?
 Name=IC2_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização do telemóvel nos últimos 3 meses|Mobile phone usage in the last 3 months
+Label=Durante os últimos 3 meses, com que frequência utilizou telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?|Mobile phone usage in the last 3 months
 Name=IC3
 Start=18
 Len=1
@@ -1810,16 +1811,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização do telemóvel nos últimos 3 meses
+Label=Durante os últimos 3 meses, com que frequência utilizou telemóvel pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?
 Name=IC3_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez utilizou um computador ou tablet|Ever used a computer or a tablet
+Label=A Senhora já utilizou um computador, seja um computador de secretária, um portátil, um tablet ou um dispositivo semelhante?|Ever used a computer or a tablet
 Name=IC4
 Start=19
 Len=1
@@ -1827,14 +1828,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez utilizou um computador ou tablet
+Label=A Senhora já utilizou um computador, seja um computador de secretária, um portátil, um tablet ou um dispositivo semelhante?
 Name=IC4_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização de computador / tablet nos últimos 3 meses|Computer / tablet usage in the last 3 months
+Label=Nos últimos 3 meses, utilizou um computador ou tablet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?|Computer / tablet usage in the last 3 months
 Name=IC5
 Start=20
 Len=1
@@ -1842,16 +1843,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização de computador / tablet nos últimos 3 meses
+Label=Nos últimos 3 meses, utilizou um computador ou tablet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?
 Name=IC5_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Utilizou copiar / colar num documento|During the last 3 months: Use a copy / paste in document
+Label=Utilizou as funções copiar/colar para duplicar ou remover as informações de um documento?|During the last 3 months: Use a copy / paste in document
 Name=IC7B
 Start=21
 Len=1
@@ -1859,14 +1860,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Utilizou copiar / colar num documento
+Label=Utilizou as funções copiar/colar para duplicar ou remover as informações de um documento?
 Name=IC7B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Enviou um e-mail com ficheiro anexo|During the last 3 months: Send an e-mail with attached file
+Label=Enviou e-mail com ficheiro anexado, tais como um documento, uma foto ou um vídeo?|During the last 3 months: Send an e-mail with attached file
 Name=IC7C
 Start=22
 Len=1
@@ -1874,14 +1875,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Enviou um e-mail com ficheiro anexo
+Label=Enviou e-mail com ficheiro anexado, tais como um documento, uma foto ou um vídeo?
 Name=IC7C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Utilizou uma fórmula aritmética básica numa folha de cálculo|During the last 3 months: Use a basic arithmetic formula in a spreadsheet
+Label=Utilizou uma fórmula aritmética básica numa folha de cálculo (planilha)?|During the last 3 months: Use a basic arithmetic formula in a spreadsheet
 Name=IC7D
 Start=23
 Len=1
@@ -1889,14 +1890,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Utilizou uma fórmula aritmética básica numa folha de cálculo
+Label=Utilizou uma fórmula aritmética básica numa folha de cálculo (planilha)?
 Name=IC7D_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Ligou e instalou um novo dispositivo|During the last 3 months: Connect and install a new device
+Label=Conectou ou instalou um novo equipamento, como um modem, uma câmara ou uma impressora?|During the last 3 months: Connect and install a new device
 Name=IC7E
 Start=24
 Len=1
@@ -1904,14 +1905,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Ligou e instalou um novo dispositivo
+Label=Conectou ou instalou um novo equipamento, como um modem, uma câmara ou uma impressora?
 Name=IC7E_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Procurou, transferiu, instalou e configurou software|During the last 3 months: Find, download, install and configure software
+Label=Baixou, instalou e configurou um software?|During the last 3 months: Find, download, install and configure software
 Name=IC7F
 Start=25
 Len=1
@@ -1919,14 +1920,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Procurou, transferiu, instalou e configurou software
+Label=Baixou, instalou e configurou um software?
 Name=IC7F_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Criou uma apresentação eletrónica|During the last 3 months: Create an electronic presentation
+Label=Criou uma apresentação eletrónica com recurso a um software adequado, incluindo texto, imagem, som, vídeo ou gráficos?|During the last 3 months: Create an electronic presentation
 Name=IC7G
 Start=26
 Len=1
@@ -1934,14 +1935,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Criou uma apresentação eletrónica
+Label=Criou uma apresentação eletrónica com recurso a um software adequado, incluindo texto, imagem, som, vídeo ou gráficos?
 Name=IC7G_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Transferiu um ficheiro|During the last 3 months: Transfer a file
+Label=Transferiu um ficheiro de um computador para outro dispositivo?|During the last 3 months: Transfer a file
 Name=IC7H
 Start=27
 Len=1
@@ -1949,14 +1950,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Transferiu um ficheiro
+Label=Transferiu um ficheiro de um computador para outro dispositivo?
 Name=IC7H_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Configurou medidas de segurança eficazes|During the last 3 months: Set up effective security measures
+Label=Implementou medidas de segurança eficases,|During the last 3 months: Set up effective security measures
 Name=IC7I
 Start=28
 Len=1
@@ -1964,14 +1965,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Configurou medidas de segurança eficazes
+Label=Implementou medidas de segurança eficases,
 Name=IC7I_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Alterou definições de privacidade|During the last 3 months: Change privacy settings
+Label=Alterou as definições de privacidade do seu equipamento, conta ou aplicação para limitar a partilha de dados e informações pessoais, tais como o seu nome, contactos ou fotografias?|During the last 3 months: Change privacy settings
 Name=IC7J
 Start=29
 Len=1
@@ -1979,14 +1980,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Alterou definições de privacidade
+Label=Alterou as definições de privacidade do seu equipamento, conta ou aplicação para limitar a partilha de dados e informações pessoais, tais como o seu nome, contactos ou fotografias?
 Name=IC7J_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Verificou a fiabilidade de informação encontrada online|During the last 3 months: Verify the reliability of information found online
+Label=Verificou a fiabilidade das informaçoes que encontrou online?|During the last 3 months: Verify the reliability of information found online
 Name=IC7K
 Start=30
 Len=1
@@ -1994,14 +1995,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Verificou a fiabilidade de informação encontrada online
+Label=Verificou a fiabilidade das informaçoes que encontrou online?
 Name=IC7K_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos últimos 3 meses: Escreveu um programa informático|During the last 3 months: Write a computer program
+Label=Escreveu um programa de computação em qualquer linguagem de programação, por exemplo,|During the last 3 months: Write a computer program
 Name=IC7L
 Start=31
 Len=1
@@ -2009,14 +2010,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos últimos 3 meses: Escreveu um programa informático
+Label=Escreveu um programa de computação em qualquer linguagem de programação, por exemplo,
 Name=IC7L_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez utilizou a internet|Ever used internet
+Label=Já utilizou a Internet a partir de qualquer lugar e de qualquer dispositivo?|Ever used internet
 Name=IC10
 Start=32
 Len=1
@@ -2024,14 +2025,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez utilizou a internet
+Label=Já utilizou a Internet a partir de qualquer lugar e de qualquer dispositivo?
 Name=IC10_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Utilização da internet nos últimos 3 meses|Internet usage in the last 3 months
+Label=Nos últimos 3 meses, utilizou a Internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?|Internet usage in the last 3 months
 Name=IC11
 Start=33
 Len=1
@@ -2039,9 +2040,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Utilização da internet nos últimos 3 meses
+Label=Nos últimos 3 meses, utilizou a Internet pelo menos uma vez por semana, menos de uma vez por semana ou nunca utilizou?
 Name=IC11_VS1
-Value=0;DE TODO|NOT AT ALL
+Value=0;NUNCA|NOT AT ALL
 Value=1;MENOS DE UMA VEZ POR SEMANA|LESS THAN ONCE A WEEK
 Value=2;PELO MENOS UMA VEZ POR SEMANA|AT LEAST ONCE A WEEK
 Value=3;QUASE TODOS OS DIAS|ALMOST EVERY DAY
@@ -2055,7 +2056,7 @@ Required=No
 RecordLen=60
 
 [Item]
-Label=Alguma vez deu à luz|Ever given birth
+Label=Agora, gostaria de lhe fazer algumas perguntas sobre todos os partos que teve ao longo da sua vida. Alguma vez pariu?|Ever given birth
 Name=CM1
 Start=16
 Len=1
@@ -2063,13 +2064,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez deu à luz
+Label=Agora, gostaria de lhe fazer algumas perguntas sobre todos os partos que teve ao longo da sua vida. Alguma vez pariu?
 Name=CM1_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Tem filhos ou filhas a viver consigo|Any sons or daughters living with you
+Label=Tem filhos e/ou filhas que pariu e que atualmente vivem consigo?|Any sons or daughters living with you
 Name=CM2
 Start=17
 Len=1
@@ -2077,13 +2078,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tem filhos ou filhas a viver consigo
+Label=Tem filhos e/ou filhas que pariu e que atualmente vivem consigo?
 Name=CM2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Filhos a viver consigo|Sons living with you
+Label=Quantos filhos seus vivem consigo?|Sons living with you
 Name=CM3
 Start=18
 Len=2
@@ -2091,12 +2092,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Filhos a viver consigo
+Label=Quantos filhos seus vivem consigo?
 Name=CM3_VST
 Value=0:20
 
 [Item]
-Label=Filhas a viver consigo|Daughters living with you
+Label=Quantas filhas suas vivem consigo?|Daughters living with you
 Name=CM4
 Start=20
 Len=2
@@ -2104,12 +2105,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Filhas a viver consigo
+Label=Quantas filhas suas vivem consigo?
 Name=CM4_VST
 Value=0:20
 
 [Item]
-Label=Tem filhos ou filhas que não vivem consigo|Any sons or daughters not living with you
+Label=Tem algum filho ou filha que pariu e que está vivo/a, mas que atualmente não vive consigo?|Any sons or daughters not living with you
 Name=CM5
 Start=22
 Len=1
@@ -2117,13 +2118,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tem filhos ou filhas que não vivem consigo
+Label=Tem algum filho ou filha que pariu e que está vivo/a, mas que atualmente não vive consigo?
 Name=CM5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Filhos a viver noutro lugar|Sons living elsewhere
+Label=Quantos filhos seus estão vivos, mas não vivem consigo?|Sons living elsewhere
 Name=CM6
 Start=23
 Len=2
@@ -2131,12 +2132,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Filhos a viver noutro lugar
+Label=Quantos filhos seus estão vivos, mas não vivem consigo?
 Name=CM6_VST
 Value=0:20
 
 [Item]
-Label=Filhas a viver noutro lugar|Daughters living elsewhere
+Label=Quantas filhas suas estão vivas, mas não vivem consigo?|Daughters living elsewhere
 Name=CM7
 Start=25
 Len=2
@@ -2144,12 +2145,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Filhas a viver noutro lugar
+Label=Quantas filhas suas estão vivas, mas não vivem consigo?
 Name=CM7_VST
 Value=0:20
 
 [Item]
-Label=Alguma vez teve um filho que morreu posteriormente|Ever had child who later died
+Label=Teve algum filho ou filha que nasceu vivo/a, mas que morreu em seguida?|Ever had child who later died
 Name=CM8
 Start=27
 Len=1
@@ -2157,13 +2158,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez teve um filho que morreu posteriormente
+Label=Teve algum filho ou filha que nasceu vivo/a, mas que morreu em seguida?
 Name=CM8_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Rapazes falecidos|Boys dead
+Label=Quantos filhos seus faleceram?|Boys dead
 Name=CM9
 Start=28
 Len=2
@@ -2171,12 +2172,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Rapazes falecidos
+Label=Quantos filhos seus faleceram?
 Name=CM9_VST
 Value=0:20
 
 [Item]
-Label=Raparigas falecidas|Girls dead
+Label=Quantas filhas suas faleceram?|Girls dead
 Name=CM10
 Start=30
 Len=2
@@ -2184,12 +2185,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Raparigas falecidas
+Label=Quantas filhas suas faleceram?
 Name=CM10_VST
 Value=0:20
 
 [Item]
-Label=Filhos nascidos vivos (total)|Children ever born
+Label=Some as respostas de CM3, CM4, CM6, CM7, CM9 e CM10.|Children ever born
 Name=CM11
 Start=32
 Len=2
@@ -2197,12 +2198,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Filhos nascidos vivos (total)
+Label=Some as respostas de CM3, CM4, CM6, CM7, CM9 e CM10.
 Name=CM11_VST
 Value=0:20
 
 [Item]
-Label=Confirmar número total de filhos nascidos vivos|Confirm total number of children ever born
+Label=Deixa ver se compreendi bem: teve no total (número total de CM11) filhos/as que nasceram vivos/as durante toda a sua vida. Está correcto?|Confirm total number of children ever born
 Name=CM12
 Start=34
 Len=1
@@ -2210,13 +2211,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Confirmar número total de filhos nascidos vivos
+Label=Deixa ver se compreendi bem: teve no total (número total de CM11) filhos/as que nasceram vivos/as durante toda a sua vida. Está correcto?
 Name=CM12_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Verificar número total de filhos nascidos vivos|Check total number of children ever born
+Label=Compare o número em CM11 com o número de filhos registados no módulo histórico dos nascimentos acima e verifique|Check total number of children ever born
 Name=CM15
 Start=35
 Len=1
@@ -2224,7 +2225,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Verificar número total de filhos nascidos vivos
+Label=Compare o número em CM11 com o número de filhos registados no módulo histórico dos nascimentos acima e verifique
 Name=CM15_VST
 Value=1;OS NÚMEROS SÃO IGUAIS|NUMBERS ARE THE SAME
 Value=2;OS NÚMEROS SÃO DIFERENTES|NUMBERS ARE DIFFERENT
@@ -2240,8 +2241,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Nados-vivos nos últimos dois anos
 Name=CM17_VST
-Value=0;SEM NADOS-VIVOS NOS ÚLTIMOS 2 ANOS|NO LIVE BIRTHS IN THE LAST 2 YEARS
-Value=1;UM OU MAIS NADOS-VIVOS NOS ÚLTIMOS 2 ANOS|ONE OR MORE LIVE BIRTHS IN THE LAST 2 YEARS
+Value=0;NENHUM NASCIDO VIVO AO LONGO DOS 2 ÚLTIMOS ANOS|NO LIVE BIRTHS IN THE LAST 2 YEARS
+Value=1;AO LONGO DOS 2 ÚLTIMOS ANOS|ONE OR MORE LIVE BIRTHS IN THE LAST 2 YEARS
 
 [Item]
 Label=Nome do último filho nascido|Name of the last born child
@@ -2265,7 +2266,7 @@ Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Introdução à lista BH (inicial)|Introduction BH Listing (initial)
+Label=Agora, gostaria de obter a lista detalhada de todas as crianças suas que nasceram vivas, mesmo que as crianças já não estão mais vivas agora, começando pelo/a primeiro/a filho/a. Registe os nomes de todos os filhos/as em|Introduction BH Listing (initial)
 Name=INTROBX
 Start=58
 Len=1
@@ -2273,7 +2274,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução à lista BH (inicial)
+Label=Agora, gostaria de obter a lista detalhada de todas as crianças suas que nasceram vivas, mesmo que as crianças já não estão mais vivas agora, começando pelo/a primeiro/a filho/a. Registe os nomes de todos os filhos/as em
 Name=INTROBX_VS1
 Value=1;CONTINUAR|CONTINUE
 
@@ -2323,9 +2324,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Número de linha
 Name=BHA_VS1
-Value=1:20
-Value='  '
-Name=NOTAPPL,Special
+Value=1:20 0
 
 [Item]
 Label=Nome do filho|Name of the  child
@@ -2345,7 +2344,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Gémeos
 Name=BHC_VS1
-Value=1;ÚNICO|SINGLE
+Value=1;SIMPLES|SINGLE
 Value=2;MÚLTIPLO|MULTIPLE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -2383,9 +2382,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Número de linha
 Name=BH0_VST
-Value=1:20
-Value='  '
-Name=NOTAPPL,Special
+Value=1:20 0
 
 [Item]
 Label=Nome do filho|Name of child
@@ -2405,12 +2402,12 @@ ZeroFill=Yes
 [ValueSet]
 Label=Gémeos
 Name=BH2_VST
-Value=1;ÚNICO|SINGLE
+Value=1;SIMPLES|SINGLE
 Value=2;MÚLTIPLO|MULTIPLE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sexo do filho|Sex of child
+Label=(Nome) é um rapaz ou uma menina?|Sex of child
 Name=BH3
 Start=39
 Len=1
@@ -2418,10 +2415,10 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sexo do filho
+Label=(Nome) é um rapaz ou uma menina?
 Name=BH3_VST
 Value=1;RAPAZ|BOY
-Value=2;RAPARIGA|GIRL
+Value=2;MENINA|GIRL
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2489,7 +2486,7 @@ Value=1982:2025
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Ainda vivo|Still alive
+Label=(Nome) ainda está vivo/a?|Still alive
 Name=BH5
 Start=48
 Len=1
@@ -2497,13 +2494,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Ainda vivo
+Label=(Nome) ainda está vivo/a?
 Name=BH5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 
 [Item]
-Label=Idade do filho|Age of child
+Label=Quantos anos (nome) fez no último aniversário? Registar idade em anos completos.|Age of child
 Name=BH6
 Start=49
 Len=2
@@ -2511,13 +2508,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade do filho
+Label=Quantos anos (nome) fez no último aniversário? Registar idade em anos completos.
 Name=BH6_VST
 Value=0:39
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Vive com a respondente|Living with respondent
+Label=(Nome) vive consigo?|Living with respondent
 Name=BH7
 Start=51
 Len=1
@@ -2525,7 +2522,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Vive com a respondente
+Label=(Nome) vive consigo?
 Name=BH7_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2585,7 +2582,7 @@ Value=0:40
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outros nascimentos entre partos|Any other between births
+Label=Houve outros nascimentos vivos entre o nascimento de (nome do/a filho/a anterior) e (nome), incluindo crianças que faleceram logo após o nascimento?|Any other between births
 Name=BH10
 Start=57
 Len=1
@@ -2593,7 +2590,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outros nascimentos entre partos
+Label=Houve outros nascimentos vivos entre o nascimento de (nome do/a filho/a anterior) e (nome), incluindo crianças que faleceram logo após o nascimento?
 Name=BH10_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -2664,7 +2661,7 @@ Required=No
 RecordLen=17
 
 [Item]
-Label=Queria o último filho nessa altura|Wanted last child then
+Label=Quando engravidou de (nome), tinha a intenção de engravidar naquele momento?|Wanted last child then
 Name=DB2
 Start=16
 Len=1
@@ -2672,14 +2669,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Queria o último filho nessa altura
+Label=Quando engravidou de (nome), tinha a intenção de engravidar naquele momento?
 Name=DB2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Queria o filho mais tarde ou não queria mais filhos|Wanted child later or did not want more children
+Label=Gostaria de ter um filho mais tarde ou não gostaria de ter filhos?|Wanted child later or did not want more children
 Name=DB4
 Start=17
 Len=1
@@ -2687,10 +2684,10 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Queria o filho mais tarde ou não queria mais filhos
+Label=Gostaria de ter um filho mais tarde ou não gostaria de ter filhos?
 Name=DB4_VST
 Value=1;MAIS TARDE|LATER
-Value=2;NÃO MAIS / NENHUM|NO MORE / NONE
+Value=2;NÃO QUER TER / MAIS|NO MORE / NONE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Record]
@@ -2701,7 +2698,7 @@ Required=No
 RecordLen=86
 
 [Item]
-Label=Recebeu cuidados pré-natais|Received antenatal care
+Label=Durante a gravidez de (nome), fez consultas pré-natal?|Received antenatal care
 Name=MN2
 Start=16
 Len=1
@@ -2709,27 +2706,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Recebeu cuidados pré-natais
+Label=Durante a gravidez de (nome), fez consultas pré-natal?
 Name=MN2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Prestador de cuidados pré-natais|Antenatal care provider
+Label=Quem consultou?|Antenatal care provider
 Name=MN3
 Start=17
 Len=7
 DataType=Alpha
 
 [ValueSet]
-Label=Prestador de cuidados pré-natais
+Label=Quem consultou?
 Name=MN3_VST
-Value='A      ';MÉDICO|DOCTOR
-Value='B      ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value='C      ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value='F      ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value='G      ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
+Value='A      ';PROFISSIONAL DA SAÚDE: MÉDICO|DOCTOR
+Value='B      ';PROFISSIONAL DA SAÚDE: ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
+Value='C      ';INSERIR OUTRA PESSOA QUALIFICADA|OTHER QUALIFIED
+Value='F      ';OUTRA PESSOA: PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
+Value='G      ';OUTRA PESSOA: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
 Value='X      ';OUTRO|OTHER
 Value='?      ';SEM RESPOSTA|NO RESPONSE
 
@@ -2744,8 +2741,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Médico
 Name=MN3A_VST
-Value='A';MÉDICO|DOCTOR
-Value=' '
+Value='A' ' ';MÉDICO|DOCTOR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2759,8 +2755,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Enfermeiro/Parteira
 Name=MN3B_VST
-Value='B';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value=' '
+Value='B' ' ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2774,8 +2769,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Outro profissional qualificado
 Name=MN3C_VST
-Value='C';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='C' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2789,8 +2783,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Parteira tradicional
 Name=MN3F_VST
-Value='F';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value=' '
+Value='F' ' ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2804,8 +2797,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Agente de saúde comunitário
 Name=MN3G_VST
-Value='G';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='G' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2819,8 +2811,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Outro
 Name=MN3X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -2834,8 +2825,7 @@ DataType=Alpha
 [ValueSet]
 Label=Prestador de cuidados pré-natais: Sem resposta
 Name=MN3NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
 Label=Semanas ou meses de gravidez na primeira consulta pré-natal - unidade|Weeks or months pregnent at first antenatal care - unit
@@ -2868,7 +2858,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que recebeu cuidados pré-natais|Times received antenatal care
+Label=Quantas vezes teve consulta pré-natal durante esta gravidez? Insista para obter o número de vezes que as consultas pré-natais foram recebidas. Se foi dado um intervalo, registe o número mínimo de vezes que as consultas pré-natais foram realizadas.|Times received antenatal care
 Name=MN5
 Start=27
 Len=2
@@ -2876,14 +2866,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de vezes que recebeu cuidados pré-natais
+Label=Quantas vezes teve consulta pré-natal durante esta gravidez? Insista para obter o número de vezes que as consultas pré-natais foram recebidas. Se foi dado um intervalo, registe o número mínimo de vezes que as consultas pré-natais foram realizadas.
 Name=MN5_VST
 Value=1:90
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tensão arterial|Blood pressure
+Label=Mediu a sua tensão?|Blood pressure
 Name=MN6A
 Start=29
 Len=1
@@ -2891,14 +2881,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tensão arterial
+Label=Mediu a sua tensão?
 Name=MN6A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Amostra de urina|Urine sample
+Label=Fez recolha de uma amostra urina?|Urine sample
 Name=MN6B
 Start=30
 Len=1
@@ -2906,14 +2896,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Amostra de urina
+Label=Fez recolha de uma amostra urina?
 Name=MN6B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Amostra de sangue|Blood sample
+Label=Fez recolha de uma amostra de sangue?|Blood sample
 Name=MN6C
 Start=31
 Len=1
@@ -2921,14 +2911,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Amostra de sangue
+Label=Fez recolha de uma amostra de sangue?
 Name=MN6C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Batimento cardíaco do bebé|Baby's hearbeat
+Label=Escutou os batimentos cardíacos do seu bebé?|Baby's hearbeat
 Name=MN6D
 Start=32
 Len=1
@@ -2936,14 +2926,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Batimento cardíaco do bebé
+Label=Escutou os batimentos cardíacos do seu bebé?
 Name=MN6D_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alimentos a consumir|Foods to eat
+Label=Conversou consigo sobre os alimentos ou a quantidade de alimentos que deve comer?|Foods to eat
 Name=MN6E
 Start=33
 Len=1
@@ -2951,14 +2941,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alimentos a consumir
+Label=Conversou consigo sobre os alimentos ou a quantidade de alimentos que deve comer?
 Name=MN6E_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Amamentação|Breastfeeding
+Label=Coversou consigo sobre amamentação?|Breastfeeding
 Name=MN6F
 Start=34
 Len=1
@@ -2966,14 +2956,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Amamentação
+Label=Coversou consigo sobre amamentação?
 Name=MN6F_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Hemorragia vaginal|Vaginal bleeding
+Label=Perguntou sobre sangramento vaginal?|Vaginal bleeding
 Name=MN6G
 Start=35
 Len=1
@@ -2981,14 +2971,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Hemorragia vaginal
+Label=Perguntou sobre sangramento vaginal?
 Name=MN6G_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tomou SP/Fansidar durante a última gravidez|Any SP/Fansidar during last pregnancy
+Label=Durante a gravidez de (nome), tomou algum medicamento (SP/Fansidar) para evitar o paludismo?|Any SP/Fansidar during last pregnancy
 Name=MN16
 Start=36
 Len=1
@@ -2996,7 +2986,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tomou SP/Fansidar durante a última gravidez
+Label=Durante a gravidez de (nome), tomou algum medicamento (SP/Fansidar) para evitar o paludismo?
 Name=MN16_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3004,7 +2994,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Doses de SP/Fansidar durante a última gravidez|Doses of SP/Fansidar during last pregnancy
+Label=Durante a gravidez de (nome), quantas vezes tomou SP/Fansidar?|Doses of SP/Fansidar during last pregnancy
 Name=MN17
 Start=37
 Len=2
@@ -3012,26 +3002,27 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Doses de SP/Fansidar durante a última gravidez
+Label=Durante a gravidez de (nome), quantas vezes tomou SP/Fansidar?
 Name=MN17_VST
 Value=1:20
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta|Received SP/Fansidar during an antenatal care visit, or during another visit
+Label=Tomou SP/Fansidar, durante uma visita pré-natal, uma outra visita no centro de saúde, de um agente de saúde comunitária ou de uma outra origem?|Received SP/Fansidar during an antenatal care visit, or during another visit
 Name=MN18
 Start=39
 Len=4
 DataType=Alpha
 
 [ValueSet]
-Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta
+Label=Tomou SP/Fansidar, durante uma visita pré-natal, uma outra visita no centro de saúde, de um agente de saúde comunitária ou de uma outra origem?
 Name=MN18_VST
-Value='A   ';CONSULTA PRÉ-NATAL|ANTENATAL VISIT
-Value='B   ';OUTRA VISITA A UNIDADE DE SAÚDE|ANOTHER FACILITY VISIT
-Value='X   ';OUTRA FONTE|OTHER SOURCE
+Value='A   ';VISITA PRÉ-NATAL|ANTENATAL VISIT
+Value='B   ';OUTRA VISITA NO CENTRO DE SAÚDE|ANOTHER FACILITY VISIT
+Value='X   ';OUTRA ORIGEM|OTHER SOURCE
 Value='?   ';SEM RESPOSTA|NO RESPONSE
+Value='C   ';AGENTE DE SAÚDE COMUNITÁRIA
 
 [Item]
 Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta: Consulta pré-natal|Received SP/Fansidar during an antenatal care visit, or during another visit: Antenatal visit
@@ -3044,8 +3035,7 @@ DataType=Alpha
 [ValueSet]
 Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta: Consulta pré-natal
 Name=MN18A_VST
-Value='A';CONSULTA PRÉ-NATAL|ANTENATAL VISIT
-Value=' '
+Value='A' ' ';CONSULTA PRÉ-NATAL|ANTENATAL VISIT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3059,8 +3049,7 @@ DataType=Alpha
 [ValueSet]
 Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta: Consulta noutra unidade de saúde
 Name=MN18B_VST
-Value='B';OUTRA VISITA A UNIDADE DE SAÚDE|ANOTHER FACILITY VISIT
-Value=' '
+Value='B' ' ';OUTRA VISITA A UNIDADE DE SAÚDE|ANOTHER FACILITY VISIT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3074,8 +3063,7 @@ DataType=Alpha
 [ValueSet]
 Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta: Outra fonte
 Name=MN18X_VST
-Value='X';OUTRA FONTE|OTHER SOURCE
-Value=' '
+Value='X' ' ';OUTRA FONTE|OTHER SOURCE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3089,25 +3077,24 @@ DataType=Alpha
 [ValueSet]
 Label=Recebeu SP/Fansidar numa consulta pré-natal ou noutra consulta: Sem resposta
 Name=MN18NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Assistência no parto|Assistance at delivery
+Label=Quem lhe assistiu durante o parto de (nome)?|Assistance at delivery
 Name=MN19
 Start=43
 Len=9
 DataType=Alpha
 
 [ValueSet]
-Label=Assistência no parto
+Label=Quem lhe assistiu durante o parto de (nome)?
 Name=MN19_VST
-Value='A        ';MÉDICO|DOCTOR
-Value='B        ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value='C        ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value='F        ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value='G        ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='H        ';FAMILIAR / AMIGO|RELATIVE / FRIEND
+Value='A        ';PROFISSIONAL DA SAÚDE: MÉDICO|DOCTOR
+Value='B        ';PROFISSIONAL DA SAÚDE: ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
+Value='C        ';INSERIR OUTRA PESSOA QUALIFICADA|OTHER QUALIFIED
+Value='F        ';OUTRA PESSOA: PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
+Value='G        ';OUTRA PESSOA: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value='H        ';OUTRA PESSOA: PARENTE / AMIGO / A|RELATIVE / FRIEND
 Value='X        ';OUTRO|OTHER
 Value='Y        ';NINGUÉM|NO ONE
 Value='?        ';SEM RESPOSTA|NO RESPONSE
@@ -3123,8 +3110,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Médico
 Name=MN19A_VST
-Value='A';MÉDICO|DOCTOR
-Value=' '
+Value='A' ' ';MÉDICO|DOCTOR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3138,8 +3124,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Enfermeiro / Parteira
 Name=MN19B_VST
-Value='B';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value=' '
+Value='B' ' ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3153,8 +3138,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Outro profissional qualificado
 Name=MN19C_VST
-Value='C';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='C' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3168,8 +3152,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Parteira tradicional
 Name=MN19F_VST
-Value='F';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value=' '
+Value='F' ' ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3183,8 +3166,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Agente de saúde comunitário
 Name=MN19G_VST
-Value='G';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='G' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3198,8 +3180,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Familiar / Amigo
 Name=MN19H_VST
-Value='H';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='H' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3213,8 +3194,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Outro
 Name=MN19X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3228,8 +3208,7 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Ninguém
 Name=MN19Y_VST
-Value='Y';NINGUÉM|NO ONE
-Value=' '
+Value='Y' ' ';NINGUÉM|NO ONE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3243,11 +3222,10 @@ DataType=Alpha
 [ValueSet]
 Label=Assistência no parto: Sem resposta
 Name=MN19NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local do parto|Place of delivery
+Label=Onde teve o parto de (nome)?|Place of delivery
 Name=MN20
 Start=52
 Len=2
@@ -3255,27 +3233,28 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local do parto
+Label=Onde teve o parto de (nome)?
 Name=MN20_VST
-Value=11;CASA DA INQUIRIDA|RESPONDENT'S HOME
-Value=12;OUTRA CASA|OTHER HOME
-Value=21;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=22;CLÍNICA PÚBLICA / CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
-Value=23;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=26;OUTRO PÚBLICO|OTHER PUBLIC
+Value=11;CASA: EM CASA DA INQUIRIDA|RESPONDENT'S HOME
+Value=12;CASA: EM OUTRA CASA|OTHER HOME
+Value=21;SECTOR PUBLICO: HOSPITAL CENTRAL|GOVERNMENT HOSPITAL
+Value=22;SECTOR PUBLICO: CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
+Value=23;SECTOR PUBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value=24;SECTOR PUBLICO: HOSPITAL REGIÃO AUTÓNOMA DO PRÍNCIPE
+Value=26;SECTOR PUBLICO: OUTRO|OTHER PUBLIC
 Value=31;HOSPITAL PRIVADO|PRIVATE HOSPITAL
-Value=32;CLÍNICA PRIVADA|PRIVATE CLINIC
+Value=32;SECTOR MÉDICO PRIVADO: CLINICA PRIVADA|PRIVATE CLINIC
 Value=33;MATERNIDADE PRIVADA|PRIVATE MATERNITY HOME
-Value=36;OUTRO PRIVADO|OTHER PRIVATE
+Value=36;SECTOR MÉDICO PRIVADO: OUTRO PRIVADO|OTHER PRIVATE
 Value=41;HOSPITAL DE ONG|NGO HOSPITAL
 Value=42;CLÍNICA DE ONG|NGO CLINIC
 Value=46;OUTRA ONG|OTHER NGO
-Value=76;NÃO SABE SE PÚBLICO, PRIVADO OU ONG|DK PUBLIC, PRIVATE, OR NGO
+Value=76;NS SE É PÚBLICO OU PRIVADO|DK PUBLIC, PRIVATE, OR NGO
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Parto por cesariana|Delivery by caesarean section
+Label=O parto de (nome) foi através de cesariana, isto é, de operação na barriga?|Delivery by caesarean section
 Name=MN21
 Start=54
 Len=1
@@ -3283,14 +3262,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Parto por cesariana
+Label=O parto de (nome) foi através de cesariana, isto é, de operação na barriga?
 Name=MN21_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Momento em que foi decidida a cesariana|Decision made to have caesarean section
+Label=Quando a decisão de fazer a cesariana foi tomada?|Decision made to have caesarean section
 Name=MN22
 Start=55
 Len=1
@@ -3298,14 +3277,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Momento em que foi decidida a cesariana
+Label=Quando a decisão de fazer a cesariana foi tomada?
 Name=MN22_VST
-Value=1;ANTES DAS DORES DE PARTO|BEFORE LABOUR PAINS
-Value=2;DEPOIS DAS DORES DE PARTO|AFTER LABOUR PAINS
+Value=1;ANTES DAS CONTRACÇÕES DO PARTO|BEFORE LABOUR PAINS
+Value=2;DEPOIS DAS CONTRACÇÕES DO PARTO|AFTER LABOUR PAINS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Após o nascimento, o bebé foi colocado diretamente sobre a pele nua do peito da mãe|After the birth, baby was put directly on the bare skin of mothers chest
+Label=Após o nascimento de (nome), ele foi colocado imediatamente, diretamente sobre a pele nua do seu peito?|After the birth, baby was put directly on the bare skin of mothers chest
 Name=MN23
 Start=56
 Len=1
@@ -3313,16 +3292,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Após o nascimento, o bebé foi colocado diretamente sobre a pele nua do peito da mãe
+Label=Após o nascimento de (nome), ele foi colocado imediatamente, diretamente sobre a pele nua do seu peito?
 Name=MN23_VST
 Value=1;SIM|YES
-Image=..\ENTRY\Resources\Images\SSC photo.jpg
 Value=2;NÃO|NO
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O bebé foi embrulhado antes de ser colocado no peito da mãe|Baby was wrapped up before being placed on mothers chest
+Label=Antes de ser colocado na pele nua do seu peito, o bebê foi envolvido?|Baby was wrapped up before being placed on mothers chest
 Name=MN24
 Start=57
 Len=1
@@ -3330,7 +3308,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O bebé foi embrulhado antes de ser colocado no peito da mãe
+Label=Antes de ser colocado na pele nua do seu peito, o bebê foi envolvido?
 Name=MN24_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3338,7 +3316,7 @@ Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O bebé foi seco ou limpo logo após o nascimento|Baby was dried or wiped soon after birth
+Label=Após nascimento de (nome) foi enxugado (seco) ou limpo de imediato?|Baby was dried or wiped soon after birth
 Name=MN25
 Start=58
 Len=1
@@ -3346,7 +3324,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O bebé foi seco ou limpo logo após o nascimento
+Label=Após nascimento de (nome) foi enxugado (seco) ou limpo de imediato?
 Name=MN25_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3383,7 +3361,7 @@ ZeroFill=Yes
 [ValueSet]
 Label=Momento em que o bebé foi lavado - unidade
 Name=MN26U_VST
-Value=0;IMEDIATAMENTE / MENOS DE 1 HORA|IMMEDIATELY / LESS THAN 1 HOUR
+Value=0;IMEDIATAMENTE / MENOS DE UMA HORA|IMMEDIATELY / LESS THAN 1 HOUR
 Value=1;HORAS|HOURS
 Value=2;DIAS|DAYS
 Value=9;ESPECIAL|SPECIAL
@@ -3400,14 +3378,13 @@ ZeroFill=Yes
 [ValueSet]
 Label=Momento em que o bebé foi lavado - número
 Name=MN26N_VST
-Value=0;IMEDIATAMENTE / MENOS DE 1 HORA|IMMEDIATELY / LESS THAN 1 HOUR
-Value=1:90
+Value=0 1:90;IMEDIATAMENTE / MENOS DE UMA HORA|IMMEDIATELY / LESS THAN 1 HOUR
 Value=97;NUNCA FOI BANHADO|NEVER BATHED
 Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O que foi utilizado para cortar o cordão umbilical|What was used to cut the cord
+Label=Que instrumento utilizou para cortar o cordão umbilical?|What was used to cut the cord
 Name=MN28
 Start=62
 Len=1
@@ -3415,17 +3392,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O que foi utilizado para cortar o cordão umbilical
+Label=Que instrumento utilizou para cortar o cordão umbilical?
 Name=MN28_VST
 Value=1;LÂMINA NOVA|NEW BLADE
-Value=2;LÂMINA USADA PARA OUTROS FINS|BLADE USED FOR OTHER PURPOSES
+Value=2;LÂMINA UTILIZADA NOUTRAS OCASIÕES|BLADE USED FOR OTHER PURPOSES
 Value=3;TESOURA|SCISSORS
 Value=6;OUTRO|OTHER
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O instrumento utilizado para cortar o cordão foi fervido antes de usar|Instrument used to cut the cord boiled prior to use
+Label=O instrumento que usou para cortar o cordão umbilical foi fervido ou esterilizado antes da sua utilização?|Instrument used to cut the cord boiled prior to use
 Name=MN29
 Start=63
 Len=1
@@ -3433,7 +3410,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O instrumento utilizado para cortar o cordão foi fervido antes de usar
+Label=O instrumento que usou para cortar o cordão umbilical foi fervido ou esterilizado antes da sua utilização?
 Name=MN29_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3441,7 +3418,7 @@ Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Foi aplicado algo no cordão após o corte|Something applied to the cord after it was cut
+Label=Entre o período de corte até que caiu, algo foi aplicado ao cordão umbilical?|Something applied to the cord after it was cut
 Name=MN30
 Start=64
 Len=1
@@ -3449,7 +3426,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Foi aplicado algo no cordão após o corte
+Label=Entre o período de corte até que caiu, algo foi aplicado ao cordão umbilical?
 Name=MN30_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3457,20 +3434,20 @@ Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O que foi aplicado no cordão|What was applied to the cord
+Label=O que foi aplicado?|What was applied to the cord
 Name=MN31
 Start=65
 Len=8
 DataType=Alpha
 
 [ValueSet]
-Label=O que foi aplicado no cordão
+Label=O que foi aplicado?
 Name=MN31_VST
-Value='A       ';CLORO-HEXIDINA|CHLORHEXIDINE
-Value='B       ';OUTRO ANTISSÉTICO (ÁLCOOL, AGUARDENTE, VIOLETA DE GENCIANA)|OTHER ANTISEPTIC (ALCOHOL, SPIRIT, GENTIAN VIOLET)
+Value='A       ';CLOREXIDINA|CHLORHEXIDINE
+Value='B       ';OUTRO ANTISÉPTICO (ÁLCOOL,: CORDIAL, GENTIANA VIOLETA)|OTHER ANTISEPTIC (ALCOHOL, SPIRIT, GENTIAN VIOLET)
 Value='C       ';ÓLEO DE MOSTARDA|MUSTARD OIL
 Value='D       ';CINZA|ASH
-Value='E       ';ESTRUME ANIMAL|ANIMAL DUNG
+Value='E       ';ESTERCO DE ANIMAIS|ANIMAL DUNG
 Value='X       ';OUTRO|OTHER
 Value='Z       ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?       ';SEM RESPOSTA|NO RESPONSE
@@ -3486,8 +3463,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Clorexidina
 Name=MN31A_VST
-Value='A';CLORO-HEXIDINA|CHLORHEXIDINE
-Value=' '
+Value='A' ' ';CLORO-HEXIDINA|CHLORHEXIDINE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3501,8 +3477,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Outro antisséptico
 Name=MN31B_VST
-Value='B';OUTRO ANTISSÉTICO (ÁLCOOL, AGUARDENTE, VIOLETA DE GENCIANA)|OTHER ANTISEPTIC (ALCOHOL, SPIRIT, GENTIAN VIOLET)
-Value=' '
+Value='B' ' ';OUTRO ANTISSÉTICO (ÁLCOOL, AGUARDENTE, VIOLETA DE GENCIANA)|OTHER ANTISEPTIC (ALCOHOL, SPIRIT, GENTIAN VIOLET)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3516,8 +3491,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Óleo de mostarda
 Name=MN31C_VST
-Value='C';ÓLEO DE MOSTARDA|MUSTARD OIL
-Value=' '
+Value='C' ' ';ÓLEO DE MOSTARDA|MUSTARD OIL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3531,8 +3505,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Cinza
 Name=MN31D_VST
-Value='D';CINZA|ASH
-Value=' '
+Value='D' ' ';CINZA|ASH
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3546,8 +3519,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Estrume animal
 Name=MN31E_VST
-Value='E';ESTRUME ANIMAL|ANIMAL DUNG
-Value=' '
+Value='E' ' ';ESTRUME ANIMAL|ANIMAL DUNG
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3561,8 +3533,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Outro
 Name=MN31X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3576,8 +3547,7 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: NS / Não se lembra
 Name=MN31Z_VST
-Value='Z';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
-Value=' '
+Value='Z' ' ';NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3591,11 +3561,10 @@ DataType=Alpha
 [ValueSet]
 Label=O que foi aplicado no cordão: Sem resposta
 Name=MN31NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Tamanho do filho ao nascer|Size of child at birth
+Label=Quando (nome) nasceu, era: muito(a) gordo(a), mais gordo(a) que a média, média, menor do que a média, ou muito(a) pequeno(a)?|Size of child at birth
 Name=MN32
 Start=73
 Len=1
@@ -3603,18 +3572,18 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tamanho do filho ao nascer
+Label=Quando (nome) nasceu, era: muito(a) gordo(a), mais gordo(a) que a média, média, menor do que a média, ou muito(a) pequeno(a)?
 Name=MN32_VST
-Value=1;MUITO GRANDE|VERY LARGE
-Value=2;MAIOR DO QUE A MÉDIA|LARGER THAN AVERAGE
-Value=3;MÉDIO|AVERAGE
+Value=1;MUITO(A) GORDO(A)|VERY LARGE
+Value=2;MAIS GORDO(A) DO QUE A MÉDIA|LARGER THAN AVERAGE
+Value=3;MÉDIA|AVERAGE
 Value=4;MENOR DO QUE A MÉDIA|SMALLER THAN AVERAGE
-Value=5;MUITO PEQUENO|VERY SMALL
+Value=5;MUITO(A) PEQUENO(A)|VERY SMALL
 Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pesado ao nascer|Weighed at birth
+Label=(Nome) foi pesado(a) ao nascer?|Weighed at birth
 Name=MN33
 Start=74
 Len=1
@@ -3622,7 +3591,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pesado ao nascer
+Label=(Nome) foi pesado(a) ao nascer?
 Name=MN33_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3657,12 +3626,12 @@ ZeroFill=Yes
 [ValueSet]
 Label=Peso ao nascer (quilogramas)
 Name=MN34_VST
-Value=0.500:6.999
-Value=9.998;NÃO SABE|DK
-Value=9.999;SEM RESPOSTA|NO RESPONSE
+Value=0:'6.000'
+Value='9.000';NÃO SABE|DK
+Value='9.000';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=A menstruação voltou desde o nascimento do filho|Menstrual period returned since the birth of child
+Label=Já voltou a ter o período desde o nascimento do(a) (nome)?|Menstrual period returned since the birth of child
 Name=MN35
 Start=81
 Len=1
@@ -3670,14 +3639,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=A menstruação voltou desde o nascimento do filho
+Label=Já voltou a ter o período desde o nascimento do(a) (nome)?
 Name=MN35_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez amamentou|Ever breastfeed
+Label=(Nome) já foi amamentado(a)?|Ever breastfeed
 Name=MN36
 Start=82
 Len=1
@@ -3685,7 +3654,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez amamentou
+Label=(Nome) já foi amamentado(a)?
 Name=MN36_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -3737,13 +3706,12 @@ ZeroFill=Yes
 [ValueSet]
 Label=Momento em que o bebé foi colocado ao peito - número
 Name=MN37N_VST
-Value=0;IMEDIATAMENTE|IMMEDIATELY
-Value=1:90
+Value=0 1:90;IMEDIATAMENTE|IMMEDIATELY
 Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos primeiros 3 dias após o parto, foi dado ao filho algo para beber além do leite materno|Within first 3 days after delivery, child given anything to drink other than breast milk
+Label=Nos dois primeiros dias após o parto, o (nome) comeu ou bebeu algo para além do leite materno (como, por exemplo, água, leite infantis (NAN, APTAMIL), água açucarada ou glucose sumo/suco de frutas, chá/infusão/preparação tradicional na base de plantas?|Within first 3 days after delivery, child given anything to drink other than breast milk
 Name=MN38
 Start=86
 Len=1
@@ -3751,9 +3719,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos primeiros 3 dias após o parto, foi dado ao filho algo para beber além do leite materno
+Label=Nos dois primeiros dias após o parto, o (nome) comeu ou bebeu algo para além do leite materno (como, por exemplo, água, leite infantis (NAN, APTAMIL), água açucarada ou glucose sumo/suco de frutas, chá/infusão/preparação tradicional na base de plantas?
 Name=MN38_VST
-Value=1;SIM, ALGO ALÉM DO LEITE MATERNO|YES, SOMETHING OTHER THAN BREAST MILK
+Value=1;DO LEITE MATERNO|YES, SOMETHING OTHER THAN BREAST MILK
 Value=2;NÃO, APENAS LEITE MATERNO|NO, ONLY BREAST MILK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -3815,7 +3783,7 @@ Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde do bebé verificada antes de sair da unidade de saúde|Baby's health checked before leaving health facility
+Label=Gostaria de falar com a senhora sobre os exames de saúde do (nome) depois do parto, por exemplo, se algum profissional de saúde examinou o/a (nome), verificou o seu cordão umbilical, ou viu se o/a (nome) está bem.|Baby's health checked before leaving health facility
 Name=PN4
 Start=19
 Len=1
@@ -3823,14 +3791,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde do bebé verificada antes de sair da unidade de saúde
+Label=Gostaria de falar com a senhora sobre os exames de saúde do (nome) depois do parto, por exemplo, se algum profissional de saúde examinou o/a (nome), verificou o seu cordão umbilical, ou viu se o/a (nome) está bem.
 Name=PN4_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde da mãe verificada antes de sair da unidade de saúde|Mother's health checked before leaving health facility
+Label=E quanto aos exames de saúde — quer dizer, alguém fez uma avaliação do estado de saúde, por exemplo, fazendo-lhe perguntas sobre a sua saúde ou examinado-lhe?|Mother's health checked before leaving health facility
 Name=PN5
 Start=20
 Len=1
@@ -3838,14 +3806,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde da mãe verificada antes de sair da unidade de saúde
+Label=E quanto aos exames de saúde — quer dizer, alguém fez uma avaliação do estado de saúde, por exemplo, fazendo-lhe perguntas sobre a sua saúde ou examinado-lhe?
 Name=PN5_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde do bebé verificada depois de sair da unidade de saúde|Baby's health checked after leaving health facility
+Label=Agora, gostaria que falássemos sobre o que aconteceu depois de ter saído de (nome da unidade de saúde em MN20)? Depois de ter saído de (nome da unidade de saúde em MN20)? ), alguém avaliou o estado de saúde de (nome)?|Baby's health checked after leaving health facility
 Name=PN6
 Start=21
 Len=1
@@ -3853,14 +3821,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde do bebé verificada depois de sair da unidade de saúde
+Label=Agora, gostaria que falássemos sobre o que aconteceu depois de ter saído de (nome da unidade de saúde em MN20)? Depois de ter saído de (nome da unidade de saúde em MN20)? ), alguém avaliou o estado de saúde de (nome)?
 Name=PN6_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bebé examinado após o fim do parto|Baby checked after the delivery was over
+Label=Já disse que (a pessoa ou pessoas no MN19) prestaram ajuda durante o parto. Gostaria agora de falar sobre os exames de saúde de (nome) após o parto, por exemplo, se examinaram o (nome), verificaram o cordão umbilical ou viram se o (nome) está bem.|Baby checked after the delivery was over
 Name=PN8
 Start=22
 Len=1
@@ -3868,14 +3836,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Bebé examinado após o fim do parto
+Label=Já disse que (a pessoa ou pessoas no MN19) prestaram ajuda durante o parto. Gostaria agora de falar sobre os exames de saúde de (nome) após o parto, por exemplo, se examinaram o (nome), verificaram o cordão umbilical ou viram se o (nome) está bem.
 Name=PN8_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Mãe examinada após o fim do parto|Mother checked after the delivery was over
+Label=(A pessoa ou pessoas no MN19) verificau/verificaram o seu estado de saúde antes de partir, por exemplo, fazendo-lhe perguntas sobre o seu estado de saúde ou examinando-o?|Mother checked after the delivery was over
 Name=PN9
 Start=23
 Len=1
@@ -3883,14 +3851,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Mãe examinada após o fim do parto
+Label=(A pessoa ou pessoas no MN19) verificau/verificaram o seu estado de saúde antes de partir, por exemplo, fazendo-lhe perguntas sobre o seu estado de saúde ou examinando-o?
 Name=PN9_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Exame adicional do bebé após o parto|Additional baby check after the delivery
+Label=Depois que (a ou as pessoa ou pessoas em MN19), alguém verificou o estado de saúde de (nome)?|Additional baby check after the delivery
 Name=PN10
 Start=24
 Len=1
@@ -3898,14 +3866,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Exame adicional do bebé após o parto
+Label=Depois que (a ou as pessoa ou pessoas em MN19), alguém verificou o estado de saúde de (nome)?
 Name=PN10_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Bebé examinado após o parto|Baby checked after the delivery
+Label=Após o nascimento do(a) (nome), alguém verificou o seu estado de saúde?|Baby checked after the delivery
 Name=PN11
 Start=25
 Len=1
@@ -3913,14 +3881,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Bebé examinado após o parto
+Label=Após o nascimento do(a) (nome), alguém verificou o seu estado de saúde?
 Name=PN11_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que o bebé foi examinado|Number of times baby was checked
+Label=Essa consulta ocorreu apenas uma vez ou mais do que uma vez?|Number of times baby was checked
 Name=PN12
 Start=26
 Len=1
@@ -3928,10 +3896,10 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de vezes que o bebé foi examinado
+Label=Essa consulta ocorreu apenas uma vez ou mais do que uma vez?
 Name=PN12_VST
-Value=1;UMA VEZ|ONCE
-Value=2;MAIS DE UMA VEZ|MORE THAN ONCE
+Value=1;UMA SÓ VEZ|ONCE
+Value=2;MAIS DO QUE UMA VEZ|MORE THAN ONCE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -3985,21 +3953,21 @@ Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoa que verificou a saúde do bebé|Person checking on baby's health
+Label=Quem consultou o (nome) naquele momento?|Person checking on baby's health
 Name=PN14
 Start=30
 Len=8
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoa que verificou a saúde do bebé
+Label=Quem consultou o (nome) naquele momento?
 Name=PN14_VST
-Value='A       ';MÉDICO|DOCTOR
-Value='B       ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value='C       ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value='F       ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value='G       ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='H       ';FAMILIAR / AMIGO|RELATIVE / FRIEND
+Value='A       ';PROFESSIONNEL DE SANTÉ: MÉDICO|DOCTOR
+Value='B       ';PROFESSIONNEL DE SANTÉ: ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
+Value='C       ';PROFESSIONNEL DE SANTÉ: INSÉRER UNE AUTRE PERSONNE QUALIFIÉE|OTHER QUALIFIED
+Value='F       ';AUTRE PERSONNE: PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
+Value='G       ';AUTRE PERSONNE: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value='H       ';AUTRE PERSONNE: PARENTE / AMIGO / A|RELATIVE / FRIEND
 Value='X       ';OUTRO|OTHER
 Value='?       ';SEM RESPOSTA|NO RESPONSE
 
@@ -4014,8 +3982,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Médico
 Name=PN14A_VST
-Value='A';MÉDICO|DOCTOR
-Value=' '
+Value='A' ' ';MÉDICO|DOCTOR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4029,8 +3996,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Enfermeiro / Parteira
 Name=PN14B_VST
-Value='B';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value=' '
+Value='B' ' ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4044,8 +4010,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Outro profissional qualificado
 Name=PN14C_VST
-Value='C';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='C' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4059,8 +4024,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Parteira tradicional
 Name=PN14F_VST
-Value='F';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value=' '
+Value='F' ' ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4074,8 +4038,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Agente de saúde comunitário
 Name=PN14G_VST
-Value='G';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='G' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4089,8 +4052,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Familiar / Amigo
 Name=PN14H_VST
-Value='H';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='H' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4104,8 +4066,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Outro
 Name=PN14X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4119,11 +4080,10 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde do bebé: Sem resposta
 Name=PN14NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde foi verificada a saúde do bebé|Place where baby's health was checked
+Label=Onde foi realizado esse controlo?|Place where baby's health was checked
 Name=PN15
 Start=38
 Len=2
@@ -4131,27 +4091,28 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local onde foi verificada a saúde do bebé
+Label=Onde foi realizado esse controlo?
 Name=PN15_VST
-Value=11;CASA DA INQUIRIDA|RESPONDENT'S HOME
-Value=12;OUTRA CASA|OTHER HOME
-Value=21;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=22;CLÍNICA PÚBLICA / CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
-Value=23;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=26;OUTRO PÚBLICO|OTHER PUBLIC
+Value=11;CASA: EM CASA DA INQUIRIDA|RESPONDENT'S HOME
+Value=12;CASA: EM OUTRA CASA|OTHER HOME
+Value=21;SECTOR PÚBLICO: HOSPITAL CENTRAL|GOVERNMENT HOSPITAL
+Value=22;SECTOR PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
+Value=23;SECTOR PÚBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value=24;HOSPITAL DE REGIÃO AUTONOMA DE PRINCÍPE
+Value=26;OUTRO|OTHER PUBLIC
 Value=31;HOSPITAL PRIVADO|PRIVATE HOSPITAL
-Value=32;CLÍNICA PRIVADA|PRIVATE CLINIC
+Value=32;SECTOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE CLINIC
 Value=33;MATERNIDADE PRIVADA|PRIVATE MATERNITY HOME
 Value=36;OUTRO PRIVADO|OTHER PRIVATE
 Value=41;HOSPITAL DE ONG|NGO HOSPITAL
 Value=42;CLÍNICA DE ONG|NGO CLINIC
 Value=46;OUTRA ONG|OTHER NGO
-Value=76;NÃO SABE SE PÚBLICO, PRIVADO OU ONG|DK PUBLIC, PRIVATE, OR NGO
+Value=76;NS SE É PÚBLICO OU PRIVADO|DK PUBLIC, PRIVATE, OR NGO
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde da mãe verificada depois de sair da unidade de saúde|Mother's health checked after leaving health facility
+Label=Depois de ter deixado (nome da unidade de saúde em MN20), alguém verificou o seu estado de saúde?|Mother's health checked after leaving health facility
 Name=PN17
 Start=40
 Len=1
@@ -4159,14 +4120,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde da mãe verificada depois de sair da unidade de saúde
+Label=Depois de ter deixado (nome da unidade de saúde em MN20), alguém verificou o seu estado de saúde?
 Name=PN17_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde da mãe verificada após o fim do parto|Mother's health checked after the delivery was over
+Label=Depois do parto e antes da saída de (a ou as pessoas(s) em MN19) alguém verificou o seu estado de saúde?|Mother's health checked after the delivery was over
 Name=PN19
 Start=41
 Len=1
@@ -4174,14 +4135,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde da mãe verificada após o fim do parto
+Label=Depois do parto e antes da saída de (a ou as pessoas(s) em MN19) alguém verificou o seu estado de saúde?
 Name=PN19_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Saúde da mãe verificada após o nascimento do bebé|Mother's health checked after the birth of the baby
+Label=Depois do nascimento de (nome), alguém verificou o seu estado de saúde, por exemplo, fazendo-lhe perguntas sobre a sua saúde ou examinando-a?|Mother's health checked after the birth of the baby
 Name=PN20
 Start=42
 Len=1
@@ -4189,14 +4150,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Saúde da mãe verificada após o nascimento do bebé
+Label=Depois do nascimento de (nome), alguém verificou o seu estado de saúde, por exemplo, fazendo-lhe perguntas sobre a sua saúde ou examinando-a?
 Name=PN20_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de vezes que a saúde da mãe foi verificada após o parto|Number of times mother's health was checked after the birth
+Label=Esta consulta ocorreu apenas uma vez ou mais de uma vez?|Number of times mother's health was checked after the birth
 Name=PN21
 Start=43
 Len=1
@@ -4204,10 +4165,10 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de vezes que a saúde da mãe foi verificada após o parto
+Label=Esta consulta ocorreu apenas uma vez ou mais de uma vez?
 Name=PN21_VST
-Value=1;UMA VEZ|ONCE
-Value=2;MAIS DE UMA VEZ|MORE THAN ONCE
+Value=1;UMA SÓ VEZ|ONCE
+Value=2;MAIS DO QUE UMA VEZ|MORE THAN ONCE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4261,21 +4222,21 @@ Value=98;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoa que verificou a saúde da mãe|Person checking on mother's health
+Label=Quem verificou o seu estado naquele momento?|Person checking on mother's health
 Name=PN23
 Start=47
 Len=8
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoa que verificou a saúde da mãe
+Label=Quem verificou o seu estado naquele momento?
 Name=PN23_VST
-Value='A       ';MÉDICO|DOCTOR
-Value='B       ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value='C       ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value='F       ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value='G       ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value='H       ';FAMILIAR / AMIGO|RELATIVE / FRIEND
+Value='A       ';PROFISSIONAL DA SAÚDE: MÉDICO|DOCTOR
+Value='B       ';PROFISSIONAL DA SAÚDE: ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
+Value='C       ';PROFISSIONAL DA SAÚDE: INSÉRER UNE AUTRE PERSONNE QUALIFIÉE|OTHER QUALIFIED
+Value='F       ';OUTRA PESSOA: PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
+Value='G       ';OUTRA PESSOA: AGENTE DE SAÚDE COMUNITÁRIA|COMMUNITY HEALTH WORKER
+Value='H       ';OUTRA PESSOA: PARENTE / AMIGO / A|RELATIVE / FRIEND
 Value='X       ';OUTRO|OTHER
 Value='?       ';SEM RESPOSTA|NO RESPONSE
 
@@ -4290,8 +4251,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Médico
 Name=PN23A_VST
-Value='A';MÉDICO|DOCTOR
-Value=' '
+Value='A' ' ';MÉDICO|DOCTOR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4305,8 +4265,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Enfermeiro / Parteira
 Name=PN23B_VST
-Value='B';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
-Value=' '
+Value='B' ' ';ENFERMEIRA / PARTEIRA|NURSE / MIDWIFE
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4320,8 +4279,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Outro profissional qualificado
 Name=PN23C_VST
-Value='C';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='C' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4335,8 +4293,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Parteira tradicional
 Name=PN23F_VST
-Value='F';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
-Value=' '
+Value='F' ' ';PARTEIRA TRADICIONAL|TRADITIONAL BIRTH ATTENDANT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4350,8 +4307,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Agente de saúde comunitário
 Name=PN23G_VST
-Value='G';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
-Value=' '
+Value='G' ' ';AGENTE DE SAÚDE COMUNITÁRIO|COMMUNITY HEALTH WORKER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4365,8 +4321,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Familiar / Amigo
 Name=PN23H_VST
-Value='H';FAMILIAR / AMIGO|RELATIVE / FRIEND
-Value=' '
+Value='H' ' ';FAMILIAR / AMIGO|RELATIVE / FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4380,8 +4335,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Outro
 Name=PN23X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4395,11 +4349,10 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa que verificou a saúde da mãe: Sem resposta
 Name=PN23NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local onde foi verificada a saúde da mãe|Place where mother's health was checked
+Label=Onde foi realizado essa consulta?|Place where mother's health was checked
 Name=PN24
 Start=55
 Len=2
@@ -4407,27 +4360,28 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local onde foi verificada a saúde da mãe
+Label=Onde foi realizado essa consulta?
 Name=PN24_VST
-Value=11;CASA DA INQUIRIDA|RESPONDENT'S HOME
-Value=12;OUTRA CASA|OTHER HOME
-Value=21;HOSPITAL PÚBLICO|GOVERNMENT HOSPITAL
-Value=22;CLÍNICA PÚBLICA / CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
-Value=23;POSTO DE SAÚDE PÚBLICO|GOVERNMENT HEALTH POST
-Value=26;OUTRO PÚBLICO|OTHER PUBLIC
+Value=11;CASA: EM CASA DA INQUIRIDA|RESPONDENT'S HOME
+Value=12;CASA: EM OUTRA CASA|OTHER HOME
+Value=21;SECTOR PÚBLICO: HOSPITAL CENTRAL|GOVERNMENT HOSPITAL
+Value=22;SECTOR PÚBLICO: CENTRO DE SAÚDE|GOVERNMENT CLINIC / HEALTH CENTRE
+Value=23;SECTOR PÚBLICO: POSTO DE SAÚDE|GOVERNMENT HEALTH POST
+Value=24;HOSPITAL DE REGIÃO AUTONOMA DE PRINCÍPE
+Value=26;OUTRO|OTHER PUBLIC
 Value=31;HOSPITAL PRIVADO|PRIVATE HOSPITAL
-Value=32;CLÍNICA PRIVADA|PRIVATE CLINIC
+Value=32;SECTOR MÉDICO PRIVADO: CLÍNICA PRIVADA|PRIVATE CLINIC
 Value=33;MATERNIDADE PRIVADA|PRIVATE MATERNITY HOME
 Value=36;OUTRO PRIVADO|OTHER PRIVATE
 Value=41;HOSPITAL DE ONG|NGO HOSPITAL
 Value=42;CLÍNICA DE ONG|NGO CLINIC
 Value=46;OUTRA ONG|OTHER NGO
-Value=76;NÃO SABE SE PÚBLICO, PRIVADO OU ONG|DK PUBLIC, PRIVATE, OR NGO
+Value=76;NS SE É PÚBLICO OU PRIVADO|DK PUBLIC, PRIVATE, OR NGO
 Value=96;OUTRO|OTHER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde: Examinou o cordão|During two days after birth health care provider: Examine cord
+Label=Examinou o cordão de (nome)?|During two days after birth health care provider: Examine cord
 Name=PN25A
 Start=57
 Len=1
@@ -4435,7 +4389,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde: Examinou o cordão
+Label=Examinou o cordão de (nome)?
 Name=PN25A_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4443,7 +4397,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde: Mediu a temperatura|During two days after birth health care provider: Take temperature
+Label=Mediu a temperatura de (nome)?|During two days after birth health care provider: Take temperature
 Name=PN25B
 Start=58
 Len=1
@@ -4451,7 +4405,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde: Mediu a temperatura
+Label=Mediu a temperatura de (nome)?
 Name=PN25B_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4459,7 +4413,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde: Aconselhou sobre amamentação|During two days after birth health care provider: Counsel on breastfeeding
+Label=Aconselhou sobre aleitamento?|During two days after birth health care provider: Counsel on breastfeeding
 Name=PN25C
 Start=59
 Len=1
@@ -4467,7 +4421,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde: Aconselhou sobre amamentação
+Label=Aconselhou sobre aleitamento?
 Name=PN25C_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4475,7 +4429,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde observou o filho a mamar|During two days after birth health care provider observe child's breastfeeding
+Label=Observa a amamentação de (nome)?|During two days after birth health care provider observe child's breastfeeding
 Name=PN27
 Start=60
 Len=1
@@ -4483,15 +4437,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde observou o filho a mamar
+Label=Observa a amamentação de (nome)?
 Name=PN27_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
-Value=8;NÃO SABE|DK
+Value=8;OBSERVAÇÃO AMAMENTAÇÃO 1 2|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde voltou a pesar o filho|During two days after birth health care provider weighed child again
+Label=Mencionou que (nome) foi pesado no nascimento. Depois disso, o (nome) foi novamente pesado dois dias após o nascimento, por um profissional de saúde?|During two days after birth health care provider weighed child again
 Name=PN29
 Start=61
 Len=1
@@ -4499,14 +4453,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde voltou a pesar o filho
+Label=Mencionou que (nome) foi pesado no nascimento. Depois disso, o (nome) foi novamente pesado dois dias após o nascimento, por um profissional de saúde?
 Name=PN29_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Nos dois dias após o parto, o profissional de saúde deu informação sobre sintomas|During two days after birth health care provider gave information on symtomps
+Label=Durante os primeiros dois dias após o nascimento de (nome), um profissional de saúde deu-lhe informações sobre os sintomas que exigem levar seu filho doente a um centro de saúde para tratamento?|During two days after birth health care provider gave information on symtomps
 Name=PN30
 Start=62
 Len=1
@@ -4514,7 +4468,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Nos dois dias após o parto, o profissional de saúde deu informação sobre sintomas
+Label=Durante os primeiros dois dias após o nascimento de (nome), um profissional de saúde deu-lhe informações sobre os sintomas que exigem levar seu filho doente a um centro de saúde para tratamento?
 Name=PN30_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4528,7 +4482,7 @@ Required=No
 RecordLen=33
 
 [Item]
-Label=Atualmente grávida|Currently pregnant
+Label=Gostaria de falar consigo sobre outro assunto: o planeamento familiar.|Currently pregnant
 Name=CP1
 Start=16
 Len=1
@@ -4536,15 +4490,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Atualmente grávida
+Label=Gostaria de falar consigo sobre outro assunto: o planeamento familiar.
 Name=CP1_VST
-Value=1;SIM, ATUALMENTE GRÁVIDA|YES, CURRENTLY PREGNANT
+Value=1;SIM, ACTUALMENTE GRAVIDA|YES, CURRENTLY PREGNANT
 Value=2;NÃO|NO
-Value=8;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
+Value=8;NS OU NÃO TEM CERTEZA|DK / NOT SURE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Atualmente a usar um método para evitar a gravidez|Currently using a method to avoid pregnancy
+Label=Alguns casais utilizam diferentes meios ou métodos para evitar a gravidez. Neste momento, faz alguma coisa ou utiliza algum método para evitar a gravidez?|Currently using a method to avoid pregnancy
 Name=CP2
 Start=17
 Len=1
@@ -4552,14 +4506,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Atualmente a usar um método para evitar a gravidez
+Label=Alguns casais utilizam diferentes meios ou métodos para evitar a gravidez. Neste momento, faz alguma coisa ou utiliza algum método para evitar a gravidez?
 Name=CP2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez usou um método para evitar a gravidez|Ever used a method to avoid pregnancy
+Label=Já fez alguma coisa ou utilizou algum método para evitar a gravidez?|Ever used a method to avoid pregnancy
 Name=CP3
 Start=18
 Len=1
@@ -4567,34 +4521,34 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez usou um método para evitar a gravidez
+Label=Já fez alguma coisa ou utilizou algum método para evitar a gravidez?
 Name=CP3_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Método atual|Current method
+Label=O que está a fazer para evitar a gravidez?|Current method
 Name=CP4
 Start=19
 Len=15
 DataType=Alpha
 
 [ValueSet]
-Label=Método atual
+Label=O que está a fazer para evitar a gravidez?
 Name=CP4_VST
 Value='A              ';ESTERILIZAÇÃO FEMININA|FEMALE STERILIZATION
 Value='B              ';ESTERILIZAÇÃO MASCULINA|MALE STERILIZATION
 Value='C              ';DIU|IUD
-Value='D              ';INJETÁVEIS|INJECTABLES
+Value='D              ';INJECÇÕES|INJECTABLES
 Value='E              ';IMPLANTES|IMPLANTS
-Value='F              ';PÍLULA|PILL
+Value='F              ';PILULAS|PILL
 Value='G              ';PRESERVATIVO MASCULINO|MALE CONDOM
 Value='H              ';PRESERVATIVO FEMININO|FEMALE CONDOM
 Value='I              ';DIAFRAGMA|DIAPHRAGM
-Value='J              ';ESPUMA / GEL|FOAM / JELLY
-Value='K              ';MÉTODO DA AMENORREIA LACTACIONAL (MAL)|LACTATIONAL AMENORRHOEA METHOD (LAM)
-Value='L              ';ABSTINÊNCIA PERIÓDICA / CALENDÁRIO|PERIODIC ABSTINENCE / RHYTHM
+Value='J              ';ESPERMICIDAS|FOAM / JELLY
+Value='K              ';MÉTODO DE AMAMENTAÇÃO MATERNA E AMENORRÉIA (MAMA)|LACTATIONAL AMENORRHOEA METHOD (LAM)
+Value='L              ';ABSTINENCIA PERIODICA / TABELAS|PERIODIC ABSTINENCE / RHYTHM
 Value='M              ';COITO INTERROMPIDO|WITHDRAWAL
 Value='X              ';OUTRO|OTHER
 Value='?              ';SEM RESPOSTA|NO RESPONSE
@@ -4610,8 +4564,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Esterilização feminina
 Name=CP4A_VST
-Value='A';ESTERILIZAÇÃO FEMININA|FEMALE STERILIZATION
-Value=' '
+Value='A' ' ';ESTERILIZAÇÃO FEMININA|FEMALE STERILIZATION
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4625,8 +4578,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Esterilização masculina
 Name=CP4B_VST
-Value='B';ESTERILIZAÇÃO MASCULINA|MALE STERILIZATION
-Value=' '
+Value='B' ' ';ESTERILIZAÇÃO MASCULINA|MALE STERILIZATION
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4640,8 +4592,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: DIU
 Name=CP4C_VST
-Value='C';DIU|IUD
-Value=' '
+Value='C' ' ';DIU|IUD
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4655,8 +4606,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Injetáveis
 Name=CP4D_VST
-Value='D';INJETÁVEIS|INJECTABLES
-Value=' '
+Value='D' ' ';INJETÁVEIS|INJECTABLES
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4670,8 +4620,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Implantes
 Name=CP4E_VST
-Value='E';IMPLANTES|IMPLANTS
-Value=' '
+Value='E' ' ';IMPLANTES|IMPLANTS
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4685,8 +4634,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Pílula
 Name=CP4F_VST
-Value='F';PÍLULA|PILL
-Value=' '
+Value='F' ' ';PÍLULA|PILL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4700,8 +4648,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Preservativo masculino
 Name=CP4G_VST
-Value='G';PRESERVATIVO MASCULINO|MALE CONDOM
-Value=' '
+Value='G' ' ';PRESERVATIVO MASCULINO|MALE CONDOM
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4715,8 +4662,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Preservativo feminino
 Name=CP4H_VST
-Value='H';PRESERVATIVO FEMININO|FEMALE CONDOM
-Value=' '
+Value='H' ' ';PRESERVATIVO FEMININO|FEMALE CONDOM
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4730,8 +4676,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Diafragma
 Name=CP4I_VST
-Value='I';DIAFRAGMA|DIAPHRAGM
-Value=' '
+Value='I' ' ';DIAFRAGMA|DIAPHRAGM
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4745,8 +4690,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Espuma / Gel
 Name=CP4J_VST
-Value='J';ESPUMA / GEL|FOAM / JELLY
-Value=' '
+Value='J' ' ';ESPUMA / GEL|FOAM / JELLY
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4760,8 +4704,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Método da amenorreia lactacional (MAL)
 Name=CP4K_VST
-Value='K';MÉTODO DA AMENORREIA LACTACIONAL (MAL)|LACTATIONAL AMENORRHOEA METHOD (LAM)
-Value=' '
+Value='K' ' ';MÉTODO DA AMENORREIA LACTACIONAL (MAL)|LACTATIONAL AMENORRHOEA METHOD (LAM)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4775,8 +4718,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Abstinência periódica / Método do calendário
 Name=CP4L_VST
-Value='L';ABSTINÊNCIA PERIÓDICA / CALENDÁRIO|PERIODIC ABSTINENCE / RHYTHM
-Value=' '
+Value='L' ' ';ABSTINÊNCIA PERIÓDICA / CALENDÁRIO|PERIODIC ABSTINENCE / RHYTHM
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4790,8 +4732,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Coito interrompido
 Name=CP4M_VST
-Value='M';COITO INTERROMPIDO|WITHDRAWAL
-Value=' '
+Value='M' ' ';COITO INTERROMPIDO|WITHDRAWAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4805,8 +4746,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Outro
 Name=CP4X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -4820,8 +4760,7 @@ DataType=Alpha
 [ValueSet]
 Label=Método atual: Sem resposta
 Name=CP4NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Record]
 Label=Necessidades não satisfeitas / Saúde e higiene menstrual|Unmet Need / Menstrual Health and Hygiene
@@ -4831,7 +4770,7 @@ Required=No
 RecordLen=46
 
 [Item]
-Label=Queria engravidar nessa altura|Wanted to get pregnant at the time
+Label=Agora gostaria de falar sobre sua gravidez atual. Quando engravidou, queria ficar gravida naquele momento?|Wanted to get pregnant at the time
 Name=UN2
 Start=16
 Len=1
@@ -4839,14 +4778,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Queria engravidar nessa altura
+Label=Agora gostaria de falar sobre sua gravidez atual. Quando engravidou, queria ficar gravida naquele momento?
 Name=UN2_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Queria o bebé mais tarde ou não queria mais filhos|Wanted baby later or did not want more children
+Label=Preferia ter um filho mais tarde ou não gostaria de ter filhos?|Wanted baby later or did not want more children
 Name=UN4
 Start=17
 Len=1
@@ -4854,14 +4793,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Queria o bebé mais tarde ou não queria mais filhos
+Label=Preferia ter um filho mais tarde ou não gostaria de ter filhos?
 Name=UN4_VST
 Value=1;MAIS TARDE|LATER
-Value=2;NENHUM / NÃO MAIS|NONE / NO MORE
+Value=2;NÃO / NÃO QUERIA FILHOS|NONE / NO MORE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gostaria de ter outro filho (atualmente grávida)|Would like to have another child (currently pregnant)
+Label=Agora, tenho algumas perguntas sobre o futuro. Depois deste filho, gostaria de ter outro filho ou não gostaria de ter mais filhos?|Would like to have another child (currently pregnant)
 Name=UN5
 Start=18
 Len=1
@@ -4869,15 +4808,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Gostaria de ter outro filho (atualmente grávida)
+Label=Agora, tenho algumas perguntas sobre o futuro. Depois deste filho, gostaria de ter outro filho ou não gostaria de ter mais filhos?
 Name=UN5_VST
 Value=1;TER OUTRO FILHO|HAVE ANOTHER CHILD
-Value=2;NÃO MAIS / NENHUM|NO MORE / NONE
+Value=2;NÃO TER MAIS FILHOS|NO MORE / NONE
 Value=8;INDECISA / NÃO SABE|UNDECIDED / DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Gostaria de ter outro filho (atualmente não grávida)|Would like to have another child (not currently pregnant)
+Label=Agora, tenho algumas perguntas sobre o futuro. Depois deste filho, gostaria de ter outro filho ou não gostaria de ter mais filhos?|Would like to have another child (not currently pregnant)
 Name=UN7
 Start=19
 Len=1
@@ -4885,11 +4824,11 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Gostaria de ter outro filho (atualmente não grávida)
+Label=Agora, tenho algumas perguntas sobre o futuro. Depois deste filho, gostaria de ter outro filho ou não gostaria de ter mais filhos?
 Name=UN7_VST
-Value=1;TER UM/OUTRO FILHO|HAVE A/ANOTHER CHILD
-Value=2;NÃO MAIS / NENHUM|NO MORE / NONE
-Value=3;DIZ QUE NÃO PODE ENGRAVIDAR|SAYS SHE CANNOT GET PREGNANT
+Value=1;TER OUTRO FILHO|HAVE A/ANOTHER CHILD
+Value=2;NÃO TER MAIS FILHOS|NO MORE / NONE
+Value=3;GRÁVIDA|SAYS SHE CANNOT GET PREGNANT
 Value=8;INDECISA / NÃO SABE|UNDECIDED / DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -4938,7 +4877,7 @@ Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Capaz de engravidar|Able to get pregnant
+Label=Acha que está fisicamente pronta para engravidar neste momento?|Able to get pregnant
 Name=UN11
 Start=23
 Len=1
@@ -4946,7 +4885,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Capaz de engravidar
+Label=Acha que está fisicamente pronta para engravidar neste momento?
 Name=UN11_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -4954,24 +4893,24 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Razões para pensar que não consegue engravidar|Reasons think unable get pregnant
+Label=Porque acha que não esta pronta fisicamente para ficar gravida?|Reasons think unable get pregnant
 Name=UN12
 Start=24
 Len=12
 DataType=Alpha
 
 [ValueSet]
-Label=Razões para pensar que não consegue engravidar
+Label=Porque acha que não esta pronta fisicamente para ficar gravida?
 Name=UN12_VST
-Value='A           ';RELAÇÕES SEXUAIS POUCO FREQUENTES / SEM RELAÇÕES|INFREQUENT SEX / NO SEX
-Value='B           ';NA MENOPAUSA|MENOPAUSAL
-Value='C           ';NUNCA MENSTRUOU|NEVER MENSTRUATED
-Value='D           ';HISTERECTOMIA (REMOÇÃO CIRÚRGICA DO ÚTERO)|HYSTERECTOMY (SURGICAL REMOVAL OF UTERUS)
-Value='E           ';TENTA ENGRAVIDAR HÁ 2 ANOS OU MAIS SEM RESULTADO|HAS BEEN TRYING TO GET PREGNANT FOR 2 YEARS OR MORE WITHOUT RESULT
-Value='F           ';EM AMENORREIA PÓS-PARTO|POSTPARTUM AMENORRHEIC
-Value='G           ';A AMAMENTAR|BREASTFEEDING
-Value='H           ';DEMASIADO VELHA|TOO OLD
-Value='I           ';FATALISTA|FATALISTIC
+Value='A           ';SEXUAIS POUCO FREQUENTES|INFREQUENT SEX / NO SEX
+Value='B           ';MENOPAUSA|MENOPAUSAL
+Value='C           ';NUNCA TEVE MENSTRUAÇÃO|NEVER MENSTRUATED
+Value='D           ';HISTERECTOMIA (ÚTERO CIRURGICAMENTE REMOVIDO)|HYSTERECTOMY (SURGICAL REMOVAL OF UTERUS)
+Value='E           ';ENGRAVIDAR, MAS NÃO CONSEGUE|HAS BEEN TRYING TO GET PREGNANT FOR 2 YEARS OR MORE WITHOUT RESULT
+Value='F           ';PÓS-PARTO|POSTPARTUM AMENORRHEIC
+Value='G           ';AMAMENTA|BREASTFEEDING
+Value='H           ';MUITO VELHA|TOO OLD
+Value='I           ';PESSIMISTA|FATALISTIC
 Value='X           ';OUTRO|OTHER
 Value='Z           ';NÃO SABE|DK
 Value='?           ';SEM RESPOSTA|NO RESPONSE
@@ -4987,8 +4926,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Relações sexuais pouco frequentes / Sem relações sexuais
 Name=UN12A_VST
-Value='A';RELAÇÕES SEXUAIS POUCO FREQUENTES / SEM RELAÇÕES|INFREQUENT SEX / NO SEX
-Value=' '
+Value='A' ' ';RELAÇÕES SEXUAIS POUCO FREQUENTES / SEM RELAÇÕES|INFREQUENT SEX / NO SEX
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5002,8 +4940,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Menopausa
 Name=UN12B_VST
-Value='B';NA MENOPAUSA|MENOPAUSAL
-Value=' '
+Value='B' ' ';NA MENOPAUSA|MENOPAUSAL
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5017,8 +4954,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Nunca menstruou
 Name=UN12C_VST
-Value='C';NUNCA MENSTRUOU|NEVER MENSTRUATED
-Value=' '
+Value='C' ' ';NUNCA MENSTRUOU|NEVER MENSTRUATED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5032,8 +4968,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Histerectomia
 Name=UN12D_VST
-Value='D';HISTERECTOMIA (REMOÇÃO CIRÚRGICA DO ÚTERO)|HYSTERECTOMY (SURGICAL REMOVAL OF UTERUS)
-Value=' '
+Value='D' ' ';HISTERECTOMIA (REMOÇÃO CIRÚRGICA DO ÚTERO)|HYSTERECTOMY (SURGICAL REMOVAL OF UTERUS)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5047,8 +4982,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Tentou engravidar durante 2 anos ou mais sem resultado
 Name=UN12E_VST
-Value='E';TENTA ENGRAVIDAR HÁ 2 ANOS OU MAIS SEM RESULTADO|HAS BEEN TRYING TO GET PREGNANT FOR 2 YEARS OR MORE WITHOUT RESULT
-Value=' '
+Value='E' ' ';TENTA ENGRAVIDAR HÁ 2 ANOS OU MAIS SEM RESULTADO|HAS BEEN TRYING TO GET PREGNANT FOR 2 YEARS OR MORE WITHOUT RESULT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5062,8 +4996,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Amenorreia pós-parto
 Name=UN12F_VST
-Value='F';EM AMENORREIA PÓS-PARTO|POSTPARTUM AMENORRHEIC
-Value=' '
+Value='F' ' ';EM AMENORREIA PÓS-PARTO|POSTPARTUM AMENORRHEIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5077,8 +5010,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Amamentação
 Name=UN12G_VST
-Value='G';A AMAMENTAR|BREASTFEEDING
-Value=' '
+Value='G' ' ';A AMAMENTAR|BREASTFEEDING
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5092,8 +5024,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Demasiado velha
 Name=UN12H_VST
-Value='H';DEMASIADO VELHA|TOO OLD
-Value=' '
+Value='H' ' ';DEMASIADO VELHA|TOO OLD
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5107,8 +5038,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Fatalista
 Name=UN12I_VST
-Value='I';FATALISTA|FATALISTIC
-Value=' '
+Value='I' ' ';FATALISTA|FATALISTIC
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5122,8 +5052,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Outra
 Name=UN12X_VST
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5137,8 +5066,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: NS
 Name=UN12Z_VST
-Value='Z';NÃO SABE|DK
-Value=' '
+Value='Z' ' ';NÃO SABE|DK
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5152,8 +5080,7 @@ DataType=Alpha
 [ValueSet]
 Label=Razão: Sem resposta
 Name=UN12NR_VST
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
 Label=Início da última menstruação|Start of last menstrual period
@@ -5200,7 +5127,7 @@ Value=95;NUNCA MENSTRUOU|NEVER MENSTRUATED
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação teve dificuldade em participar: Trabalho|During last mensturation trouble participating: Work
+Label=Trabalho?|During last mensturation trouble participating: Work
 Name=UN16A
 Start=39
 Len=1
@@ -5208,7 +5135,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação teve dificuldade em participar: Trabalho
+Label=Trabalho?
 Name=UN16A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5217,7 +5144,7 @@ Value=8;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação teve dificuldade em participar: Educação e formação|During last mensturation trouble participating: Education and Training
+Label=Educação e formação?|During last mensturation trouble participating: Education and Training
 Name=UN16B
 Start=40
 Len=1
@@ -5225,7 +5152,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação teve dificuldade em participar: Educação e formação
+Label=Educação e formação?
 Name=UN16B_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5234,7 +5161,7 @@ Value=8;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação teve dificuldade em participar: Atividades sociais fora da escola ou do trabalho|During last mensturation trouble participating: Social activities outside school or work
+Label=Atividades sociais fora da escola e do trabalho|During last mensturation trouble participating: Social activities outside school or work
 Name=UN16C
 Start=41
 Len=1
@@ -5242,7 +5169,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação teve dificuldade em participar: Atividades sociais fora da escola ou do trabalho
+Label=Atividades sociais fora da escola e do trabalho
 Name=UN16C_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5251,7 +5178,7 @@ Value=8;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação preocupou-se que alguém a visse a mudar os materiais menstruais em casa|During last mensturation worried someone seing changing menstural materials at home
+Label=Durante a sua última menstruação, teve medo que alguém a visse enquanto trocava os seus produtos de higiene menstrual em casa?|During last mensturation worried someone seing changing menstural materials at home
 Name=UN17
 Start=42
 Len=1
@@ -5259,16 +5186,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação preocupou-se que alguém a visse a mudar os materiais menstruais em casa
+Label=Durante a sua última menstruação, teve medo que alguém a visse enquanto trocava os seus produtos de higiene menstrual em casa?
 Name=UN17_VS1
-Value=1;SIM, PREOCUPOU-SE|YES, WORRIED
-Value=2;NÃO, NÃO SE PREOCUPOU|NO, DID NOT WORRY
-Value=7;NÃO TROCOU NENHUM MATERIAL MENSTRUAL EM CASA|DID NOT CHANGE ANY MENSTURAL MATERIALS AT HOME
+Value=1;SIM, MEDO|YES, WORRIED
+Value=2;NÃO, NÃO TENHO CERTEZA|NO, DID NOT WORRY
+Value=7;NÃO TROCOU OS PRODUTOS DE HIGIENE MENSTRUAL EM CASA|DID NOT CHANGE ANY MENSTURAL MATERIALS AT HOME
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON'T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação teve materiais menstruais suficientes|During last mensturation had enough mensural materials
+Label=Durante a sua última menstruação, teve produtos de higiene menstruais suficientes para os trocar com a frequência que desejasse ao longo de todo o período menstrual?|During last mensturation had enough mensural materials
 Name=UN18
 Start=43
 Len=1
@@ -5276,15 +5203,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação teve materiais menstruais suficientes
+Label=Durante a sua última menstruação, teve produtos de higiene menstruais suficientes para os trocar com a frequência que desejasse ao longo de todo o período menstrual?
 Name=UN18_VS1
-Value=1;SIM, SUFICIENTE|YES, ENOUGH
-Value=2;NÃO, INSUFICIENTE|NO, NOT ENOUGH
+Value=1;SIM, SUFICIENTES|YES, ENOUGH
+Value=2;NÃO, NÃO SUFICIENTE|NO, NOT ENOUGH
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON'T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Durante a última menstruação conseguiu reduzir a dor menstrual quando necessário|During last mensturation able to reduce mensturation-related pain when needed
+Label=Durante a sua última menstruação, conseguiu aliviar as dores menstruais quando precisava?|During last mensturation able to reduce mensturation-related pain when needed
 Name=UN19
 Start=44
 Len=1
@@ -5292,16 +5219,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Durante a última menstruação conseguiu reduzir a dor menstrual quando necessário
+Label=Durante a sua última menstruação, conseguiu aliviar as dores menstruais quando precisava?
 Name=UN19_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
-Value=3;NÃO FOI NECESSÁRIO|DIDN'T NEED TO
+Value=3;NÃO PRECISAVA|DIDN'T NEED TO
 Value=8;NÃO SABE / NÃO SE LEMBRA|DK / DON’T REMEMBER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sente-se à vontade para procurar ajuda de um profissional de saúde se tiver preocupações com a menstruação|Comfortable seeking help from health care provider if have concern about mensturation period
+Label=Se tivesse algum problema relacionado com o seu período, sentir-se-ia à vontade para pedir ajuda a um profissional de saúde, como uma enfermeira, um agente de saúde comunitário ou um médico?|Comfortable seeking help from health care provider if have concern about mensturation period
 Name=UN20
 Start=45
 Len=1
@@ -5309,15 +5236,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sente-se à vontade para procurar ajuda de um profissional de saúde se tiver preocupações com a menstruação
+Label=Se tivesse algum problema relacionado com o seu período, sentir-se-ia à vontade para pedir ajuda a um profissional de saúde, como uma enfermeira, um agente de saúde comunitário ou um médico?
 Name=UN20_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
-Value=8;NÃO SABE / NÃO TEM CERTEZA|DK / NOT SURE
+Value=8;NS / NÃO É SEGURO|DK / NOT SURE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sabia sobre a menstruação antes de ter a primeira|Knew about mensturation before had first one
+Label=Já sabias o que era a menstruação antes de teres o teu primeiro ciclo?|Knew about mensturation before had first one
 Name=UN21
 Start=46
 Len=1
@@ -5325,7 +5252,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sabia sobre a menstruação antes de ter a primeira
+Label=Já sabias o que era a menstruação antes de teres o teu primeiro ciclo?
 Name=UN21_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5340,7 +5267,7 @@ Required=No
 RecordLen=21
 
 [Item]
-Label=Alguma vez recebeu a vacina contra o HPV|Ever received HPV vaccine
+Label=Gostaria agora de fazer algumas perguntas sobre a vacina contra o papilomavírus humano ou HPV. Já recebeu a vacina contra o HPV, que consiste numa injeção no braço esquerdo para proteger contra o cancro do colo do utero?|Ever received HPV vaccine
 Name=HP2
 Start=16
 Len=1
@@ -5348,7 +5275,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez recebeu a vacina contra o HPV
+Label=Gostaria agora de fazer algumas perguntas sobre a vacina contra o papilomavírus humano ou HPV. Já recebeu a vacina contra o HPV, que consiste numa injeção no braço esquerdo para proteger contra o cancro do colo do utero?
 Name=HP2_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5356,7 +5283,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Confirmação da receção da vacina contra o HPV|Conforming the receipt of HPV vaccine
+Label=É habitualmente administrada na escola ou num centro de saúde a raparigas com idades entre os 9 e os 14 anos. Se foi vacinado contra o HPV, talvez tenha recebido um cartão de vacinação ou outro documento onde a informação está registada.|Conforming the receipt of HPV vaccine
 Name=HP3
 Start=17
 Len=1
@@ -5364,7 +5291,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Confirmação da receção da vacina contra o HPV
+Label=É habitualmente administrada na escola ou num centro de saúde a raparigas com idades entre os 9 e os 14 anos. Se foi vacinado contra o HPV, talvez tenha recebido um cartão de vacinação ou outro documento onde a informação está registada.
 Name=HP3_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5372,7 +5299,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez recebeu cartão de vacinação contra o HPV|Ever received HPV vaccination card
+Label=Já recebeu um cartão de vacinação contra o HPV?|Ever received HPV vaccination card
 Name=HP4
 Start=18
 Len=1
@@ -5380,7 +5307,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez recebeu cartão de vacinação contra o HPV
+Label=Já recebeu um cartão de vacinação contra o HPV?
 Name=HP4_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -5388,7 +5315,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de doses da vacina contra o HPV|Number of doses of HPV vaccine
+Label=Recebeu uma ou duas doses da vacina contra o HPV?|Number of doses of HPV vaccine
 Name=HP5
 Start=19
 Len=1
@@ -5396,7 +5323,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de doses da vacina contra o HPV
+Label=Recebeu uma ou duas doses da vacina contra o HPV?
 Name=HP5_VS1
 Value=1;UMA DOSE|ONE DOSE
 Value=2;DUAS DOSES|TWO DOSES
@@ -5404,7 +5331,7 @@ Value=8;NÃO SABE|DK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Local da vacinação mais recente contra o HPV|Place where the most recent HPV vaccination
+Label=Onde recebeu a sua última dose da vacina contra o HPV?|Place where the most recent HPV vaccination
 Name=HP6
 Start=20
 Len=2
@@ -5412,12 +5339,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Local da vacinação mais recente contra o HPV
+Label=Onde recebeu a sua última dose da vacina contra o HPV?
 Name=HP6_VS1
-Value=11;UNIDADE DE SAÚDE PÚBLICA|PUBLIC HEALTH FACILITY
+Value=11;CENTRO DE SAÚDE|PUBLIC HEALTH FACILITY
 Value=12;UNIDADE DE SAÚDE PRIVADA|PRIVATE HEALTH FACILITY
 Value=13;UNIDADE DE SAÚDE DE ONG|NGO HEALTH FACILITY
-Value=76;NÃO SABE SE PÚBLICO, PRIVADO OU ONG|DK PUBLIC, PRIVATE, OR NGO
+Value=14;POSTO DE SAÚDE
+Value=76;NÃO SABE|DK PUBLIC, PRIVATE, OR NGO
 Value=21;ESCOLA|SCHOOL
 Value=96;OUTRO|OTHER
 Value=98;NÃO SABE|DK
@@ -5431,7 +5359,7 @@ Required=No
 RecordLen=17
 
 [Item]
-Label=Sente-se segura a andar sozinha no bairro depois de escurecer|Feeling safe walking alone in neighbourhood after dark
+Label=Gostaria agora de avaliar a sua sensação de segurança em determinadas situações. Sente-se seguro quando anda sozinha pelo seu bairro depois de anoitecer?|Feeling safe walking alone in neighbourhood after dark
 Name=VT20
 Start=16
 Len=1
@@ -5439,17 +5367,17 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sente-se segura a andar sozinha no bairro depois de escurecer
+Label=Gostaria agora de avaliar a sua sensação de segurança em determinadas situações. Sente-se seguro quando anda sozinha pelo seu bairro depois de anoitecer?
 Name=VT20_VST
 Value=1;MUITO SEGURO|VERY SAFE
 Value=2;SEGURO|SAFE
 Value=3;INSEGURO|UNSAFE
 Value=4;MUITO INSEGURO|VERY UNSAFE
-Value=7;NUNCA ANDA SOZINHA DEPOIS DE ESCURECER|NEVER WALK ALONE AFTER DARK
+Value=7;NUNCA CAMINHA SOZINHA DEPOIS DE ANOITECER|NEVER WALK ALONE AFTER DARK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sente-se segura sozinha em casa depois de escurecer|Feeling safe at home alone after dark
+Label=Sente-se seguro quando está sozinha em casa depois de anoitecer?|Feeling safe at home alone after dark
 Name=VT21
 Start=17
 Len=1
@@ -5457,13 +5385,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sente-se segura sozinha em casa depois de escurecer
+Label=Sente-se seguro quando está sozinha em casa depois de anoitecer?
 Name=VT21_VST
 Value=1;MUITO SEGURO|VERY SAFE
 Value=2;SEGURO|SAFE
 Value=3;INSEGURO|UNSAFE
 Value=4;MUITO INSEGURO|VERY UNSAFE
-Value=7;NUNCA SOZINHA DEPOIS DE ESCURECER|NEVER ALONE AFTER DARK
+Value=7;NUNCA ESTA SOZINHA DEPOIS DE ANOITECER|NEVER ALONE AFTER DARK
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Record]
@@ -5474,7 +5402,7 @@ Required=No
 RecordLen=39
 
 [Item]
-Label=Atualmente casada ou a viver com um homem|Currently married or living with a man
+Label=Actuamente é casada ou vive com alguém como se fossem casados (união de facto)?|Currently married or living with a man
 Name=MA1
 Start=16
 Len=1
@@ -5482,15 +5410,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Atualmente casada ou a viver com um homem
+Label=Actuamente é casada ou vive com alguém como se fossem casados (união de facto)?
 Name=MA1_VST
-Value=1;SIM, ATUALMENTE CASADA|YES, CURRENTLY MARRIED
-Value=2;SIM, VIVE COM UM COMPANHEIRO|YES, LIVING WITH A PARTNER
-Value=3;NÃO, NÃO ESTÁ EM UNIÃO|NO, NOT IN UNION
+Value=1;SIM, ACTUALMENTE CASADA|YES, CURRENTLY MARRIED
+Value=2;UNIÃO DE FACTO|YES, LIVING WITH A PARTNER
+Value=3;NÃO, NÃO VIVE EM UNIÃO|NO, NOT IN UNION
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade do marido/parceiro|Age of husband/partner
+Label=Quantos anos tem o seu marido/parceiro?|Age of husband/partner
 Name=MA2
 Start=17
 Len=2
@@ -5498,14 +5426,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade do marido/parceiro
+Label=Quantos anos tem o seu marido/parceiro?
 Name=MA2_VST
 Value=10:90
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=O marido/parceiro tem outras esposas ou parceiras|Husband/partner has more wives or partners
+Label=Para além de si, o seu marido/parceiro tem outras mulheres ou vive com outras mulheres como se fossem casados (união de facto)?|Husband/partner has more wives or partners
 Name=MA3
 Start=19
 Len=1
@@ -5513,14 +5441,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=O marido/parceiro tem outras esposas ou parceiras
+Label=Para além de si, o seu marido/parceiro tem outras mulheres ou vive com outras mulheres como se fossem casados (união de facto)?
 Name=MA3_VST
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Número de outras esposas ou parceiras|Number of other wives or partners
+Label=Quantas outras mulheres ou parceiras ele tem?|Number of other wives or partners
 Name=MA4
 Start=20
 Len=2
@@ -5528,14 +5456,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Número de outras esposas ou parceiras
+Label=Quantas outras mulheres ou parceiras ele tem?
 Name=MA4_VST
 Value=1:19
 Value=98;NÃO SABE|DK
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Alguma vez foi casada ou viveu com um homem|Ever married or lived with a man
+Label=Já foi casada ou já viveu com alguém como se fossem casados (união de facto)?|Ever married or lived with a man
 Name=MA5
 Start=22
 Len=1
@@ -5543,15 +5471,15 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Alguma vez foi casada ou viveu com um homem
+Label=Já foi casada ou já viveu com alguém como se fossem casados (união de facto)?
 Name=MA5_VST
-Value=1;SIM, FOI CASADA|YES, FORMERLY MARRIED
-Value=2;SIM, VIVEU COM UM COMPANHEIRO|YES, FORMERLY LIVED WITH A PARTNER
+Value=1;SIM, JÁ FOI CASADA|YES, FORMERLY MARRIED
+Value=2;SIM, VIVE EM UNIÃO|YES, FORMERLY LIVED WITH A PARTNER
 Value=3;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Estado civil|Marital status
+Label=Qual é a sua situação matrimonial actual: é viúva, divorciada ou separada?|Marital status
 Name=MA6
 Start=23
 Len=1
@@ -5559,7 +5487,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Estado civil
+Label=Qual é a sua situação matrimonial actual: é viúva, divorciada ou separada?
 Name=MA6_VST
 Value=1;VIÚVA|WIDOWED
 Value=2;DIVORCIADA|DIVORCED
@@ -5567,7 +5495,7 @@ Value=3;SEPARADA|SEPARATED
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Casada ou viveu com um homem uma ou mais vezes|Married or lived with a man once or more than once
+Label=Já foi casada ou já viveu com alguém como se fossem casados uma ou mais de uma vez?|Married or lived with a man once or more than once
 Name=MA7
 Start=24
 Len=1
@@ -5575,9 +5503,9 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Casada ou viveu com um homem uma ou mais vezes
+Label=Já foi casada ou já viveu com alguém como se fossem casados uma ou mais de uma vez?
 Name=MA7_VST
-Value=1;APENAS UMA VEZ|ONLY ONCE
+Value=1;UMA VEZ|ONLY ONCE
 Value=2;MAIS DE UMA VEZ|MORE THAN ONCE
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -5633,7 +5561,7 @@ Value=9998;NÃO SABE|DK
 Value=9999;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Idade na primeira união|Age at first union
+Label=Quantos anos tinha quando começou a viver com o seu marido/parceiro?|Age at first union
 Name=MA11
 Start=31
 Len=2
@@ -5641,7 +5569,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Idade na primeira união
+Label=Quantos anos tinha quando começou a viver com o seu marido/parceiro?
 Name=MA11_VST
 Value=12:49
 Value=99;SEM RESPOSTA|NO RESPONSE
@@ -5699,9 +5627,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Idade na primeira relação sexual
 Name=SB1_VST
-Value=0;NUNCA TEVE RELAÇÕES SEXUAIS|NEVER HAD INTERCOURSE
-Value=8:49
-Value=95;PRIMEIRA VEZ QUANDO COMEÇOU A VIVER COM O PRIMEIRO MARIDO / COMPANHEIRO|FIRST TIME WHEN STARTED LIVING WITH FIRST HUSBAND / PARTNER
+Value=0 8:49;NUNCA TEVE RELAÇÕES SEXUAIS|NEVER HAD INTERCOURSE
+Value=95;PRIMEIRA VEZ QUANDO COMEÇOU A VIVER COM O SEU 1º MARIDO / PARCEIRO|FIRST TIME WHEN STARTED LIVING WITH FIRST HUSBAND / PARTNER
 Value=99;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -5753,7 +5680,7 @@ Required=No
 RecordLen=19
 
 [Item]
-Label=Quem toma as decisões sobre os seus cuidados de saúde|Who makes decisions for health care of you
+Label=Gostaria agora de fazer algumas perguntas sobre cuidados de saúde. Quem costuma tomar as decisões sobre cuidados de saúde que dizem respeito à senhora: a senhora, seu (marido/parceiro), a senhora e seu (marido/parceiro) em conjunto, ou outra pessoa?|Who makes decisions for health care of you
 Name=DM3
 Start=16
 Len=1
@@ -5761,16 +5688,16 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Quem toma as decisões sobre os seus cuidados de saúde
+Label=Gostaria agora de fazer algumas perguntas sobre cuidados de saúde. Quem costuma tomar as decisões sobre cuidados de saúde que dizem respeito à senhora: a senhora, seu (marido/parceiro), a senhora e seu (marido/parceiro) em conjunto, ou outra pessoa?
 Name=DM3_VS1
-Value=1;INQUIRIDA|RESPONDENT
-Value=2;MARIDO / COMPANHEIRO|HUSBAND / PARTNER
-Value=3;DECISÃO CONJUNTA|JOINT DECISION
+Value=1;ENTREVISTADA|RESPONDENT
+Value=2;MARIDO / PARCEIRO|HUSBAND / PARTNER
+Value=3;DECISÃO CONJUINTA|JOINT DECISION
 Value=6;OUTRO|OTHER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Quem decide por si quando procurar cuidados de saúde reprodutiva|Who makes decisions for you when to seek reproductive health care
+Label=Pode me dizer também quem toma a decisão sobre o momento em que a senhora pode buscar atendimento em saúde reprodutiva? Por exemplo, caso sinta dor ou uma sensação de queimação ao urinar?|Who makes decisions for you when to seek reproductive health care
 Name=DM4
 Start=17
 Len=1
@@ -5778,11 +5705,11 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Quem decide por si quando procurar cuidados de saúde reprodutiva
+Label=Pode me dizer também quem toma a decisão sobre o momento em que a senhora pode buscar atendimento em saúde reprodutiva? Por exemplo, caso sinta dor ou uma sensação de queimação ao urinar?
 Name=DM4_VS1
-Value=1;PRINCIPALMENTE A INQUIRIDA|MAINLY RESPONDENT
-Value=2;PRINCIPALMENTE O MARIDO / COMPANHEIRO|MAINLY HUSBAND / PARTNER
-Value=3;DECISÃO CONJUNTA DA INQUIRIDA E DO MARIDO / COMPANHEIRO|JOINT DECISION OF RESPONDENT AND HUSBAND / PARTNER
+Value=1;PRINCIPALMENTE A ENTREVISTADA|MAINLY RESPONDENT
+Value=2;PRINCIPALMENTE O MARIDO / PARCEIRO|MAINLY HUSBAND / PARTNER
+Value=3;DECISÃO CONJUNTA DA ENTREVISTADA E DO MARIDO / PARCEIRO|JOINT DECISION OF RESPONDENT AND HUSBAND / PARTNER
 Value=6;OUTRO|OTHER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -5803,7 +5730,7 @@ Value=8;NÃO TEM CERTEZA / DEPENDE|NOT SURE / DEPENDS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=De quem é a decisão de usar/não usar contraceção|Whose decision of using/not using contraception
+Label=A senhora diria que o uso de contracepção é, principalmente, uma decisão sua, uma decisão do seu (marido/parceiro), uma decisão tomada por ambos em conjunto, ou uma decisão de um profissional de saúde?|Whose decision of using/not using contraception
 Name=DM6
 Start=19
 Len=1
@@ -5811,12 +5738,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=De quem é a decisão de usar/não usar contraceção
+Label=A senhora diria que o uso de contracepção é, principalmente, uma decisão sua, uma decisão do seu (marido/parceiro), uma decisão tomada por ambos em conjunto, ou uma decisão de um profissional de saúde?
 Name=DM6_VS1
-Value=1;PRINCIPALMENTE A INQUIRIDA|MAINLY RESPONDENT
-Value=2;PRINCIPALMENTE O MARIDO / COMPANHEIRO|MAINLY HUSBAND / PARTNER
-Value=3;DECISÃO CONJUNTA DA INQUIRIDA E DO MARIDO / COMPANHEIRO|JOINT DECISION OF RESPONDENT AND HUSBAND / PARTNER
-Value=4;PROFISSIONAL DE SAÚDE|HEALTH CARE WORKER
+Value=1;PRINCIPALMENTE A ENTREVISTADA|MAINLY RESPONDENT
+Value=2;PRINCIPALEMENTE O MARIDO / PARCEIRO|MAINLY HUSBAND / PARTNER
+Value=3;DECISÃO CONJUINTA DA ENTREVISTADAE DO MARIDO / PARCEIRO|JOINT DECISION OF RESPONDENT AND HUSBAND / PARTNER
+Value=4;AGENTE DE SAUDE|HEALTH CARE WORKER
 Value=6;OUTRO|OTHER
 Value=9;SEM RESPOSTA|NO RESPONSE
 
@@ -5838,11 +5765,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Privacidade obtida
 Name=MH1_VS1
-Value=1;PRIVACIDADE OBTIDA|PRIVACY OBTAINED
-Value=2;PRIVACIDADE NÃO POSSÍVEL|PRIVACY NOT POSSIBLE
+Value=1;PRIVACIDADE GARANTIDA|PRIVACY OBTAINED
+Value=2;REAGENDAMENTO DA ENTREVISTA NÃO FOR POSSÍVEL OU A PRIVACIDADE NÃO PUDER SER OBTIDA MESMO APÓS O REAGENDAMENTO PRIVACIDADE NÃO GARANTIDA|PRIVACY NOT POSSIBLE
 
 [Item]
-Label=Introdução|Introduction
+Label=Para cada uma das situações que vou descrever, existem quatro respostas possíveis. Pode indicar que vivenciou esse problema: nunca, às vezes, frequentemente ou sempre.|Introduction
 Name=MH2
 Start=17
 Len=1
@@ -5850,12 +5777,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Introdução
+Label=Para cada uma das situações que vou descrever, existem quatro respostas possíveis. Pode indicar que vivenciou esse problema: nunca, às vezes, frequentemente ou sempre.
 Name=MH2_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Sentiu-se muito triste ou deprimida nas últimas duas semanas|Been feeling very sad or depressed during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu muito triste ou deprimido?|Been feeling very sad or depressed during the past two weeks
 Name=MH3
 Start=18
 Len=1
@@ -5863,7 +5790,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se muito triste ou deprimida nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu muito triste ou deprimido?
 Name=MH3_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5872,7 +5799,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se facilmente aborrecida ou irritada com pequenas coisas nas últimas duas semanas|Felt easily annoyyed or irritable at small things during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu facilmente irritado ou irritável por pequenas coisas?|Felt easily annoyyed or irritable at small things during the past two weeks
 Name=MH4
 Start=19
 Len=1
@@ -5880,7 +5807,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se facilmente aborrecida ou irritada com pequenas coisas nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu facilmente irritado ou irritável por pequenas coisas?
 Name=MH4_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5889,7 +5816,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Não gostou de fazer coisas de que costumava gostar nas últimas duas semanas|Not enjoyed doing things she eused to enjoy during the past two weeks
+Label=Nas últimas duas semanas, com que frequência deixou de sentir prazer em fazer coisas de que costumava gostar, tais como praticar desporto, cantar e dançar, passar tempo com amigos ou assistir vídeos?|Not enjoyed doing things she eused to enjoy during the past two weeks
 Name=MH5
 Start=20
 Len=1
@@ -5897,7 +5824,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Não gostou de fazer coisas de que costumava gostar nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência deixou de sentir prazer em fazer coisas de que costumava gostar, tais como praticar desporto, cantar e dançar, passar tempo com amigos ou assistir vídeos?
 Name=MH5_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5906,7 +5833,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se sem esperança em relação ao futuro nas últimas duas semanas|Felt hopeless about the future during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?|Felt hopeless about the future during the past two weeks
 Name=MH6
 Start=21
 Len=1
@@ -5914,7 +5841,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se sem esperança em relação ao futuro nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu sem esperança em relação ao futuro?
 Name=MH6_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5923,7 +5850,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se nervosa, ansiosa ou tensa nas últimas duas semanas|Felt nervous anxious or on edge during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu nervoso, ansioso ou tenso?|Felt nervous anxious or on edge during the past two weeks
 Name=MH7
 Start=22
 Len=1
@@ -5931,7 +5858,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se nervosa, ansiosa ou tensa nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu nervoso, ansioso ou tenso?
 Name=MH7_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5940,7 +5867,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se por não fazer as coisas bem ou fazê-las mal nas últimas duas semanas|Worried not doing the things right or doing poorly during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?|Worried not doing the things right or doing poorly during the past two weeks
 Name=MH8
 Start=23
 Len=1
@@ -5948,7 +5875,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se por não fazer as coisas bem ou fazê-las mal nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou por não conseguir fazer nada bem ou por estar a fazer as coisas mal?
 Name=MH8_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5957,7 +5884,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se com o que os outros pensam dela nas últimas duas semanas|Worried about what others think of her during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?|Worried about what others think of her during the past two weeks
 Name=MH9
 Start=24
 Len=1
@@ -5965,7 +5892,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se com o que os outros pensam dela nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou com o que os outros pensam de si?
 Name=MH9_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5974,7 +5901,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se que algo de mau acontecesse nas últimas duas semanas|Worried something bad will happen during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou com a possibilidade de acontecer algo de mal a si ou à sua família?|Worried something bad will happen during the past two weeks
 Name=MH10
 Start=25
 Len=1
@@ -5982,7 +5909,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se que algo de mau acontecesse nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou com a possibilidade de acontecer algo de mal a si ou à sua família?
 Name=MH10_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -5991,7 +5918,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Preocupou-se demasiado com diferentes coisas nas últimas duas semanas|Worried too much about different things during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se preocupou demasiado com diferentes coisas?|Worried too much about different things during the past two weeks
 Name=MH11
 Start=26
 Len=1
@@ -5999,7 +5926,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Preocupou-se demasiado com diferentes coisas nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se preocupou demasiado com diferentes coisas?
 Name=MH11_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6008,7 +5935,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se incapaz de parar ou controlar as preocupações nas últimas duas semanas|Felt unable to stop or control your worries during the past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?|Felt unable to stop or control your worries during the past two weeks
 Name=MH12
 Start=27
 Len=1
@@ -6016,7 +5943,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se incapaz de parar ou controlar as preocupações nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu incapaz de parar ou controlar as suas preocupações?
 Name=MH12_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6025,7 +5952,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Não quis comer ou comeu demasiado nas últimas duas semanas|Not wanted to eat food or eaten too much during past two weeks
+Label=Nas últimas duas semanas, com que frequência não teve vontade de comer, mesmo quando havia comida disponível, ou comeu demais?|Not wanted to eat food or eaten too much during past two weeks
 Name=MH15
 Start=28
 Len=1
@@ -6033,7 +5960,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Não quis comer ou comeu demasiado nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência não teve vontade de comer, mesmo quando havia comida disponível, ou comeu demais?
 Name=MH15_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6042,7 +5969,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve problemas de sono nas últimas duas semanas|Had sleeping issues during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve problemas para adormecer, problemas para dormir bem ou problemas para dormir demais?|Had sleeping issues during past two weeks
 Name=MH16
 Start=29
 Len=1
@@ -6050,7 +5977,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve problemas de sono nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve problemas para adormecer, problemas para dormir bem ou problemas para dormir demais?
 Name=MH16_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6059,7 +5986,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu que se cansava facilmente ou não tinha energia nas últimas duas semanas|Felt she got tired easily or did not have energy during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu que se cansava facilmente ou não tinha energia para realizar as atividades diárias?|Felt she got tired easily or did not have energy during past two weeks
 Name=MH17
 Start=30
 Len=1
@@ -6067,7 +5994,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu que se cansava facilmente ou não tinha energia nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu que se cansava facilmente ou não tinha energia para realizar as atividades diárias?
 Name=MH17_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6076,7 +6003,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dificuldade em concentrar-se nas últimas duas semanas|Had trouble on concentrating things during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dificuldade para se concentrar em tarefas como fazer o dever de casa, realizar tarefas domésticas ou outras atividades, como assistir a vídeos ou usar redes sociais, por exemplo, WhatsApp ou Instagram?|Had trouble on concentrating things during past two weeks
 Name=MH18
 Start=31
 Len=1
@@ -6084,7 +6011,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dificuldade em concentrar-se nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dificuldade para se concentrar em tarefas como fazer o dever de casa, realizar tarefas domésticas ou outras atividades, como assistir a vídeos ou usar redes sociais, por exemplo, WhatsApp ou Instagram?
 Name=MH18_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6093,7 +6020,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se sozinha nas últimas duas semanas|Felt lonely during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu sozinho(a)?|Felt lonely during past two weeks
 Name=MH19
 Start=32
 Len=1
@@ -6101,7 +6028,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se sozinha nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu sozinho(a)?
 Name=MH19_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6110,7 +6037,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu-se um fracasso nas últimas duas semanas|Felt like a failure during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que desiludiu a si próprio ou à sua família?|Felt like a failure during past two weeks
 Name=MH20
 Start=33
 Len=1
@@ -6118,7 +6045,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu-se um fracasso nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu um fracasso ou sentiu que desiludiu a si próprio ou à sua família?
 Name=MH20_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6127,7 +6054,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve pensamentos de que seria melhor estar morta ou de se magoar nas últimas duas semanas|Had thoughts rather be dead or hurting herself during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve pensamentos de que preferia estar morto ou pensamentos de se magoar a si próprio?|Had thoughts rather be dead or hurting herself during past two weeks
 Name=MH21
 Start=34
 Len=1
@@ -6135,7 +6062,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve pensamentos de que seria melhor estar morta ou de se magoar nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve pensamentos de que preferia estar morto ou pensamentos de se magoar a si próprio?
 Name=MH21_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6144,7 +6071,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outros disseram que se movia mais devagar do que o habitual nas últimas duas semanas|Others said she was moving more slowly than usual during past two weeks
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que se tem movido mais lentamente do que o habitual?|Others said she was moving more slowly than usual during past two weeks
 Name=MH22
 Start=35
 Len=1
@@ -6152,7 +6079,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outros disseram que se movia mais devagar do que o habitual nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que se tem movido mais lentamente do que o habitual?
 Name=MH22_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6161,7 +6088,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Outros disseram que estava inquieta nas últimas duas semanas|Others said she was restless during past two weeks
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que está inquieto ou que não consegue estar quieto?|Others said she was restless during past two weeks
 Name=MH23
 Start=36
 Len=1
@@ -6169,7 +6096,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Outros disseram que estava inquieta nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência é que outras pessoas disseram que está inquieto ou que não consegue estar quieto?
 Name=MH23_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6178,7 +6105,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu dificuldade em respirar nas últimas duas semanas|Felt that it was difficult to breath during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu dificuldade em respirar?|Felt that it was difficult to breath during past two weeks
 Name=MH24
 Start=37
 Len=1
@@ -6186,7 +6113,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu dificuldade em respirar nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu dificuldade em respirar?
 Name=MH24_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6195,7 +6122,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu tonturas ou desmaio nas últimas duas semanas|Felt dizzy or faint during past two weeks
+Label=Nas últimas duas semanas, com que frequência se sentiu tonto ou com sensação de desmaio?|Felt dizzy or faint during past two weeks
 Name=MH25
 Start=38
 Len=1
@@ -6203,7 +6130,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu tonturas ou desmaio nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se sentiu tonto ou com sensação de desmaio?
 Name=MH25_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6212,7 +6139,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Assustou-se de repente sem motivo nas últimas duas semanas|Gotten suddenly scared for no reason during past two weeks
+Label=Nas últimas duas semanas, com que frequência se assustou subitamente, sem qualquer motivo ou sem saber o que o assustou?|Gotten suddenly scared for no reason during past two weeks
 Name=MH27
 Start=39
 Len=1
@@ -6220,7 +6147,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Assustou-se de repente sem motivo nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência se assustou subitamente, sem qualquer motivo ou sem saber o que o assustou?
 Name=MH27_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6229,7 +6156,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dificuldade em relaxar ou sentir-se calma nas últimas duas semanas|Had difficulty relaxing or feeling calm during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo?|Had difficulty relaxing or feeling calm during past two weeks
 Name=MH28
 Start=40
 Len=1
@@ -6237,7 +6164,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dificuldade em relaxar ou sentir-se calma nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dificuldade em relaxar ou em sentir-se calmo?
 Name=MH28_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6246,7 +6173,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Sentiu o coração a bater com força ou demasiado rápido nas últimas duas semanas|Felt like her heart was pounding or beating too fast during past two weeks
+Label=Nas últimas duas semanas, com que frequência sentiu que o seu coração estava a bater com força ou demasiado depressa?|Felt like her heart was pounding or beating too fast during past two weeks
 Name=MH29
 Start=41
 Len=1
@@ -6254,7 +6181,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Sentiu o coração a bater com força ou demasiado rápido nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência sentiu que o seu coração estava a bater com força ou demasiado depressa?
 Name=MH29_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6263,7 +6190,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Teve dores de cabeça ou tensão muscular nas últimas duas semanas|Had headaches or muscle tension during past two weeks
+Label=Nas últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?|Had headaches or muscle tension during past two weeks
 Name=MH30
 Start=42
 Len=1
@@ -6271,7 +6198,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Teve dores de cabeça ou tensão muscular nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência teve dores de cabeça ou tensão muscular?
 Name=MH30_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6280,7 +6207,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As suas atividades diárias foram afetadas negativamente nas últimas duas semanas|Her daily activities negatively affected during past two weeks
+Label=Nas últimas duas semanas, com que frequência algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades diárias ou as suas relações em casa?|Her daily activities negatively affected during past two weeks
 Name=MH33
 Start=43
 Len=1
@@ -6288,7 +6215,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As suas atividades diárias foram afetadas negativamente nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades diárias ou as suas relações em casa?
 Name=MH33_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6297,7 +6224,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=As suas atividades escolares ou profissionais foram afetadas negativamente nas últimas duas semanas|Her school or work activities negatively affected during past two weeks
+Label=Nas últimas duas semanas, com que frequência é que algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?|Her school or work activities negatively affected during past two weeks
 Name=MH34
 Start=44
 Len=1
@@ -6305,7 +6232,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=As suas atividades escolares ou profissionais foram afetadas negativamente nas últimas duas semanas
+Label=Nas últimas duas semanas, com que frequência é que algum destes sentimentos e experiências afetou negativamente a sua capacidade de realizar as suas atividades na escola ou no trabalho?
 Name=MH34_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6332,7 +6259,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Falar com outra pessoa sobre estes sentimentos e experiências|Talking to someone else about these feelings and experiences
+Label=Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências. Diria que é: nunca, às vezes, frequentemente ou sempre?|Talking to someone else about these feelings and experiences
 Name=MH36
 Start=46
 Len=1
@@ -6340,7 +6267,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Falar com outra pessoa sobre estes sentimentos e experiências
+Label=Gostaria de saber com que frequência fala com outra pessoa sobre este tipo de sentimentos e experiências. Diria que é: nunca, às vezes, frequentemente ou sempre?
 Name=MH36_VS1
 Value=0;NUNCA|NEVER
 Value=1;ÀS VEZES|SOMETIMES
@@ -6349,7 +6276,7 @@ Value=3;SEMPRE|ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Falar com outra pessoa sobre estes sentimentos e experiências - para confirmar|Talking to someone else about these feelings and experiences - to confirm
+Label=Alguma vez falou sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?|Talking to someone else about these feelings and experiences - to confirm
 Name=MH36A
 Start=47
 Len=1
@@ -6357,12 +6284,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Falar com outra pessoa sobre estes sentimentos e experiências - para confirmar
+Label=Alguma vez falou sobre estes sentimentos com alguém, por exemplo, alguém da sua família, um amigo ou talvez um professor, um conselheiro ou um profissional de saúde?
 Name=MH36A_VS1
-Value=0;NÃO, NUNCA|NO, NEVER
-Value=1;SIM, ÀS VEZES|YES, SOMETIMES
-Value=2;SIM, FREQUENTEMENTE|YES, OFTEN
-Value=3;SIM, SEMPRE|YES, ALWAYS
+Value=0;NUNCA|NO, NEVER
+Value=1;AS VEZES|YES, SOMETIMES
+Value=2;FREQUENTEMENTE|YES, OFTEN
+Value=3;SEMPRE|YES, ALWAYS
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6381,7 +6308,7 @@ Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=No último mês falou com alguém sobre este tipo de problemas ou preocupações - para confirmar|In the past month talked someone about these kinds of problems or worries - to confrm
+Label=Gostaria apenas de confirmar: Durante o último mês, você se encontrou ou contatou alguém sobre esse tipo de problema ou preocupação, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?|In the past month talked someone about these kinds of problems or worries - to confrm
 Name=MH37A
 Start=49
 Len=1
@@ -6389,21 +6316,21 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=No último mês falou com alguém sobre este tipo de problemas ou preocupações - para confirmar
+Label=Gostaria apenas de confirmar: Durante o último mês, você se encontrou ou contatou alguém sobre esse tipo de problema ou preocupação, por exemplo, alguém da sua família, um amigo, um professor, um conselheiro ou um profissional de saúde?
 Name=MH37A_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pessoa com quem falou|Person taked to
+Label=Com quem é que falou? Insistir: "Mais alguém?"|Person taked to
 Name=MH38
 Start=50
 Len=12
 DataType=Alpha
 
 [ValueSet]
-Label=Pessoa com quem falou
+Label=Com quem é que falou? Insistir: "Mais alguém?"
 Name=MH38_VS1
 Value='A           ';CONSELHEIRO|COUNSELLOR
 Value='B           ';MÉDICO / ENFERMEIRO / AUXILIAR DE SAÚDE|DOCTOR / NURSE / HEALTH AID
@@ -6429,8 +6356,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Conselheiro
 Name=MH38A_VS1
-Value='A';CONSELHEIRO|COUNSELLOR
-Value=' '
+Value='A' ' ';CONSELHEIRO|COUNSELLOR
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6444,8 +6370,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Médico, enfermeiro, auxiliar de saúde
 Name=MH38B_VS1
-Value='B';MÉDICO / ENFERMEIRO / AUXILIAR DE SAÚDE|DOCTOR / NURSE / HEALTH AID
-Value=' '
+Value='B' ' ';MÉDICO / ENFERMEIRO / AUXILIAR DE SAÚDE|DOCTOR / NURSE / HEALTH AID
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6459,8 +6384,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro profissional qualificado
 Name=MH38C_VS1
-Value='C';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='C' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6474,8 +6398,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro profissional qualificado
 Name=MH38D_VS1
-Value='D';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='D' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6489,8 +6412,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro profissional qualificado
 Name=MH38E_VS1
-Value='E';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
-Value=' '
+Value='E' ' ';OUTRO PROFISSIONAL QUALIFICADO|OTHER QUALIFIED
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6504,8 +6426,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Pai/mãe
 Name=MH38F_VS1
-Value='F';PAI / MÃE|PARENT
-Value=' '
+Value='F' ' ';PAI / MÃE|PARENT
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6519,8 +6440,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro familiar (adulto)
 Name=MH38G_VS1
-Value='G';OUTRO FAMILIAR (ADULTO)|OTHER RELATIVE (ADULT)
-Value=' '
+Value='G' ' ';OUTRO FAMILIAR (ADULTO)|OTHER RELATIVE (ADULT)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6534,8 +6454,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro familiar (<18)
 Name=MH38H_VS1
-Value='H';OUTRO FAMILIAR (<18)|OTHER RELATIVE (<18)
-Value=' '
+Value='H' ' ';OUTRO FAMILIAR (<18)|OTHER RELATIVE (<18)
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6549,8 +6468,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Professor
 Name=MH38I_VS1
-Value='I';PROFESSOR|TEACHER
-Value=' '
+Value='I' ' ';PROFESSOR|TEACHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6564,8 +6482,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Amigo
 Name=MH38J_VS1
-Value='J';AMIGO|FRIEND
-Value=' '
+Value='J' ' ';AMIGO|FRIEND
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6579,8 +6496,7 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Outro
 Name=MH38X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 Value='?';SEM RESPOSTA|NO RESPONSE
 
 [Item]
@@ -6594,11 +6510,10 @@ DataType=Alpha
 [ValueSet]
 Label=Pessoa com quem falou: Sem resposta
 Name=MH38NR_VS1
-Value='?';SEM RESPOSTA|NO RESPONSE
-Value=' '
+Value='?' ' ';SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Privacidade obtida|Privacy obtanied
+Label=As perguntas que se seguem são extremamente sensíveis. Verifique, com atenção, se não se encontra mais ninguém por perto. Ninguém deve estar a uma distância que permita ouvir. Não prossiga enquanto a privacidade não estiver assegurada.|Privacy obtanied
 Name=MH40
 Start=62
 Len=1
@@ -6606,13 +6521,13 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Privacidade obtida
+Label=As perguntas que se seguem são extremamente sensíveis. Verifique, com atenção, se não se encontra mais ninguém por perto. Ninguém deve estar a uma distância que permita ouvir. Não prossiga enquanto a privacidade não estiver assegurada.
 Name=MH40_VS1
-Value=1;PRIVACIDADE OBTIDA|PRIVACY OBTAINED
-Value=2;PRIVACIDADE NÃO POSSÍVEL|PRIVACY NOT POSSIBLE
+Value=1;PRIVACIDADE GARANTIDA|PRIVACY OBTAINED
+Value=2;PRIVACIDADE NÃO GARANTIDA|PRIVACY NOT POSSIBLE
 
 [Item]
-Label=Tentou suicidar-se nos últimos 12 meses|Tried suicide in past 12 months
+Label=Nos últimos 12 meses, tentou magoar-se com a intenção ou o desejo de pôr fim à sua vida? Por exemplo, cortando-se de propósito, ingerindo veneno ou uma dose excessiva de medicamentos, ou tentando enforcar-se?|Tried suicide in past 12 months
 Name=MH42
 Start=63
 Len=1
@@ -6620,14 +6535,14 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Tentou suicidar-se nos últimos 12 meses
+Label=Nos últimos 12 meses, tentou magoar-se com a intenção ou o desejo de pôr fim à sua vida? Por exemplo, cortando-se de propósito, ingerindo veneno ou uma dose excessiva de medicamentos, ou tentando enforcar-se?
 Name=MH42_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
 Value=9;SEM RESPOSTA|NO RESPONSE
 
 [Item]
-Label=Pensou em suicídio nas últimas 2 semanas|Thought about suicide in the past 2 weeks
+Label=Nas últimas 2 semanas, pensou em fazer algo para pôr fim à sua vida? Por exemplo, cortar-se propositadamente, ingerir veneno ou uma dose excessiva de medicamentos, ou tentar enforcar-se?|Thought about suicide in the past 2 weeks
 Name=MH43
 Start=64
 Len=1
@@ -6635,7 +6550,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Pensou em suicídio nas últimas 2 semanas
+Label=Nas últimas 2 semanas, pensou em fazer algo para pôr fim à sua vida? Por exemplo, cortar-se propositadamente, ingerir veneno ou uma dose excessiva de medicamentos, ou tentar enforcar-se?
 Name=MH43_VS1
 Value=1;SIM|YES
 Value=2;NÃO|NO
@@ -6652,8 +6567,8 @@ ZeroFill=Yes
 [ValueSet]
 Label=Protocolo de encaminhamento de emergência para risco suicida elevado
 Name=MH45_VS1
-Value=1;SIM, PERMISSÃO PARA ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
-Value=2;SEM PERMISSÃO PARA ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
+Value=1;CONCORDA E AUTORIZA O ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
+Value=2;NÃO CONCORDAR OU NÃO AUTORIZAR O ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
 
 [Item]
 Label=Filtro MH46|MH46 filter
@@ -6682,11 +6597,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Protocolo de encaminhamento para risco baixo/moderado
 Name=MH48_VS1
-Value=1;SIM, PERMISSÃO PARA ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
-Value=2;SEM PERMISSÃO PARA ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
+Value=1;CONCORDA E AUTORIZA O ENCAMINHAMENTO|YES, PERMISSION FOR REFERRAL
+Value=2;NÃO CONCORDAR OU NÃO AUTORIZAR O ENCAMINHAMENTO|NO PERMISSION FOR REFERRAL
 
 [Item]
-Label=Texto do protocolo MH49AB|Protocol text MH49AB
+Label=Enquanto aguardas o contacto do conselheiro, seria importante falares sobre as tuas preocupações com um adulto em quem confies como um dos teus pais, um familiar ou um professor, para que essa pessoa te possa apoiar. Aconselho-te vivamente a fazê-lo.|Protocol text MH49AB
 Name=MH49AB
 Start=69
 Len=1
@@ -6694,7 +6609,7 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49AB
+Label=Enquanto aguardas o contacto do conselheiro, seria importante falares sobre as tuas preocupações com um adulto em quem confies como um dos teus pais, um familiar ou um professor, para que essa pessoa te possa apoiar. Aconselho-te vivamente a fazê-lo.
 Name=MH49AB_VS1
 Value=1;CONTINUAR|CONTINUE
 
@@ -6779,8 +6694,7 @@ DataType=Alpha
 [ValueSet]
 Label=Melhor e mais segura forma - Telefone
 Name=MH49AB6A_VS1
-Value='A';TELEFONE|PHONE
-Value=' '
+Value='A' ' ';TELEFONE|PHONE
 
 [Item]
 Label=Melhor e mais segura forma - Presencialmente|Best and Safest Way - In Person
@@ -6793,8 +6707,7 @@ DataType=Alpha
 [ValueSet]
 Label=Melhor e mais segura forma - Presencialmente
 Name=MH49AB6B_VS1
-Value='B';PRESENCIALMENTE|IN PERSON
-Value=' '
+Value='B' ' ';PRESENCIALMENTE|IN PERSON
 
 [Item]
 Label=Melhor e mais segura forma - Outra|Best and Safest Way - Other
@@ -6807,8 +6720,7 @@ DataType=Alpha
 [ValueSet]
 Label=Melhor e mais segura forma - Outra
 Name=MH49AB6X_VS1
-Value='X';OUTRO|OTHER
-Value=' '
+Value='X' ' ';OUTRO|OTHER
 
 [Item]
 Label=Encaminhamento - Telefone|Referral Phone
@@ -6875,7 +6787,7 @@ Len=40
 DataType=Alpha
 
 [Item]
-Label=Texto do protocolo MH49C|Protocol text MH49C
+Label=De qualquer forma, seria importante conversar sobre as suas preocupações com um adulto em quem confie como um dos seus pais, um familiar ou um professor, para que essa pessoa o possa apoiar. Aconselho-o vivamente a fazê-lo.|Protocol text MH49C
 Name=MH49C
 Start=454
 Len=1
@@ -6883,12 +6795,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49C
+Label=De qualquer forma, seria importante conversar sobre as suas preocupações com um adulto em quem confie como um dos seus pais, um familiar ou um professor, para que essa pessoa o possa apoiar. Aconselho-o vivamente a fazê-lo.
 Name=MH49C_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Texto do protocolo MH49D|Protocol text MH49D
+Label=Obrigado pelo seu tempo e colaboração. Seguem-se algumas informações sobre serviços de aconselhamento na sua área, aos quais poderá recorrer gratuitamente, caso necessite de os contactar. Desejo-lhe o melhor.|Protocol text MH49D
 Name=MH49D
 Start=455
 Len=1
@@ -6896,12 +6808,12 @@ DataType=Numeric
 ZeroFill=Yes
 
 [ValueSet]
-Label=Texto do protocolo MH49D
+Label=Obrigado pelo seu tempo e colaboração. Seguem-se algumas informações sobre serviços de aconselhamento na sua área, aos quais poderá recorrer gratuitamente, caso necessite de os contactar. Desejo-lhe o melhor.
 Name=MH49D_VS1
 Value=1;CONTINUAR|CONTINUE
 
 [Item]
-Label=Observações do entrevistador|Interviewer's Observations
+Label=Observações do entrevistador sobre a aplicação do módulo de Saúde Mental (p. ex., eventuais reações emocionais do inquirido que tenham tornado difícil ou impossível responder a alguma das perguntas, etc.).|Interviewer's Observations
 Name=MH51
 Start=456
 Len=50

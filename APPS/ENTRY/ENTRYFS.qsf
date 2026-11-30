@@ -1,4 +1,4 @@
----
+﻿---
 fileType: Question Text
 version: CSPro 7.7
 languages:
@@ -46,7 +46,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FS9. </span><span class="Itxt">Verifique os questionários concluídos neste agregado: o(a) senhor(a) ou outro membro da sua equipa já entrevistou este inquirido para outro questionário?</span></p>
+            <p><span class="Inum">FS9. </span><span class="Itxt">Verifique os questionários preenchidos neste agregado: Você ou outro membro de sua equipa já entrevistou este inquirido em outro questionário?</span></p>
   - name: MICS7FS.FS10
     conditions:
       - logic: FS9=1
@@ -73,7 +73,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CB0B. </span><span class="Qtxt">Qual é a sua relação com <span class="REF">~~FS3A~~</span>?</span></p>
+            <p><span class="Qnum">CB0B. </span><span class="Qtxt">Qual é a sua relação de parentesco com <span class="REF">~~FS3A~~</span>?</span></p>
   - name: MICS7FS.CB2D
     conditions:
       - logic: chsex=1
@@ -195,18 +195,18 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL3. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~,</span>&nbsp;cerca de quantas horas <span class="REF">~~FS3A~~</span> dedicou a (esta atividade/estas atividades), no total?</span></p>
+            <p><span class="Qnum">CL3. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, aproximadamente quantas horas no total <span class="REF">~~FS3A~~</span> trabalhou nessa(s) atividade(s)?</span></p>
             <p><span class="Itxt">Se for menos de uma hora, registe '00'.</span></p>
   - name: MICS7FS.CL4
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL4. </span><span class="Qtxt">(A atividade exige/Estas atividades exigem) carregar cargas pesadas?</span></p>
+            <p><span class="Qnum">CL4. </span><span class="Qtxt">Essa(s) atividade(s) exige(m) o transporte de cargas pesadas?</span></p>
   - name: MICS7FS.CL5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL5. </span><span class="Qtxt">(A atividade exige/Estas atividades exigem) trabalhar com ferramentas perigosas, como facas e semelhantes, ou operar maquinaria pesada?</span></p>
+            <p><span class="Qnum">CL5. </span><span class="Qtxt">Essa(s) atividade(s) requer(em) o manuseio de ferramentas perigosas, como facas e outras ferramentas semelhantes, ou a operação de máquinas pesadas?</span></p>
   - name: MICS7FS.CL6A
     conditions:
       - logic: chsex=1
@@ -283,71 +283,71 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL7. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> foi buscar água para uso do agregado?</span></p>
+            <p><span class="Qnum">CL7. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> apanhou água para a casa?</span></p>
   - name: MICS7FS.CL8
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL8. </span><span class="Qtxt">No total, quantas horas <span class="REF">~~FS3A~~</span> passou a ir buscar água para uso do agregado, desde&nbsp;<span class="REF">~~daystring~~</span>?</span></p>
+            <p><span class="Qnum">CL8. </span><span class="Qtxt">No total, desde <span class="REF">~~FS3A~~</span>, quantas horas o/a <span class="REF">~~daystring~~</span> gastou para apanhar água para a casa?</span></p>
             <p><span class="Itxt">Se for menos de uma hora, registe '00'.</span></p>
   - name: MICS7FS.CL9
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL9. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> apanhou lenha para uso do agregado?</span></p>
+            <p><span class="Qnum">CL9. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> apanhou lenha para a casa?</span></p>
   - name: MICS7FS.CL10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL10. </span><span class="Qtxt">No total, quantas horas <span class="REF">~~FS3A~~</span> passou a apanhar lenha para uso do agregado, desde&nbsp;<span class="REF">~~daystring~~</span>?</span></p>
+            <p><span class="Qnum">CL10. </span><span class="Qtxt">No total, desde <span class="REF">~~FS3A~~</span>, quantas horas o/a <span class="REF">~~daystring~~</span> apanhou lenha para a casa?</span></p>
             <p><span class="Itxt">Se for menos de uma hora, registe '00'.</span></p>
   - name: MICS7FS.CL11A
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[A] </span><span class="Qtxt">Compras para o agregado?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[A] Fez compras para o agregado?</span></p>
   - name: MICS7FS.CL11B
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[B] </span><span class="Qtxt">Cozinhar?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[B] Cozinhou?</span></p>
   - name: MICS7FS.CL11C
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[C] </span><span class="Qtxt">Lavar a loiça ou limpar a casa?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[C] Lavou louça ou limpou a casa?</span></p>
   - name: MICS7FS.CL11D
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[D] </span><span class="Qtxt">Lavar a roupa?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[D] Lavou roupas?</span></p>
   - name: MICS7FS.CL11E
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[E] </span><span class="Qtxt">Cuidar de crianças?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[E] Cuidou de crianças?</span></p>
   - name: MICS7FS.CL11F
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[F] </span><span class="Qtxt">Cuidar de alguém idoso ou doente?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[F] Cuidou de idosos ou doentes?</span></p>
   - name: MICS7FS.CL11X
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, <span class="REF">~~FS3A~~</span> fez alguma das seguintes tarefas para este agregado?</span></p>
-            <p><span class="Qnum">[X] </span><span class="Qtxt">Outras tarefas domésticas?</span></p>
+            <p><span class="Qnum">CL11. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, o/a <span class="REF">~~FS3A~~</span> realizou uma das seguintes a s tarefas para o agregado?</span></p>
+            <p><span class="Qtxt">[X] Outras tarefas domésticas?</span></p>
   - name: MICS7FS.CL13
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">CL13. </span><span class="Qtxt">Desde&nbsp;<span class="REF">~~daystring~~</span>, cerca de quantas horas <span class="REF">~~FS3A~~</span> dedicou a (esta atividade/estas atividades), no total?</span></p>
+            <p><span class="Qnum">CL13. </span><span class="Qtxt">Desde <span class="REF">~~daystring~~</span>, aproximadamente quantas horas no total o/a <span class="REF">~~FS3A~~</span> trabalhou nesta(s) atividade(s)?</span></p>
             <p><span class="Itxt">Se for menos de uma hora, registe '00'</span></p>
   - name: MICS7FS.FCD2A
     conditions:
@@ -369,8 +369,8 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCD2. </span><span class="Qtxt">Por favor diga-me se <u>o(a) senhor(a) ou qualquer outro adulto do seu agregado</u> usou este método com <span class="REF">~~FS3A~~</span> <u>no último mês</u>.</span></p>
-            <p><span class="Qnum">[B] </span><span class="Qtxt">Explicou porque é que o comportamento de <span class="REF">~~FS3A~~</span> estava errado?</span></p>
+            <p><span class="Qnum">FCD2. </span><span class="Qtxt">Agora gostaria de falar sobre outra coisa. Os adultos usam certos métodos para ensinar as crianças a se comportarem bem ou para resolver problemas de comportamento. Vou ler uma lista de métodos que são utilizados. Por favor, diga-me, se o/a senhor/a ou algum outro membro do seu agregado utilizou um desses métodos com o/a <span class="REF">~~FS3A~~</span> durante o mês passado.</span></p>
+            <p><span class="Qtxt">[B] Explicou para o/a <span class="REF">~~FS3A~~</span> porquê que o seu comportamento não é aceitável.</span></p>
   - name: MICS7FS.FCD2C
     conditions:
       - logic: chsex=1
@@ -483,28 +483,28 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FCD4. </span><span class="Itxt">Verifique FS4: Este inquirido já respondeu à pergunta seguinte (UCD5) em relação a outra criança?</span></p>
+            <p><span class="Inum">FCD4. </span><span class="Itxt">Verifique FS4: Este entrevistado já respondeu a seguinte pergunta (UCD5 ou FCD5) para outra criança?</span></p>
   - name: MICS7FS.FCD5
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCD5. </span><span class="Qtxt">Acha que, para criar ou educar uma criança corretamente, é necessário castigá-la fisicamente?</span></p>
+            <p><span class="Qnum">FCD5. </span><span class="Qtxt">Acredita que, para educar ou educar devidamente uma criança, é necessário que ela seja castigada fisicamente?</span></p>
   - name: MICS7FS.FCF1
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF1. </span><span class="Qtxt">Gostaria de lhe fazer algumas perguntas sobre dificuldades que <span class="REF">~~FS3A~~</span> possa ter.</span></p>
+            <p><span class="Qnum">FCF1. </span><span class="Qtxt">Gostaria de fazer algumas perguntas sobre as dificuldades que <span class="REF">~~FS3A~~</span> pode enfrentar.</span></p>
             <p><span class="Qtxt"> <span class="REF">~~FS3A~~</span> usa óculos <span class="QtxtC">ou lentes de contacto</span>?</span></p>
   - name: MICS7FS.FCF2
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF2. </span><span class="Qtxt"> <span class="REF">~~FS3A~~</span> usa aparelho auditivo?</span></p>
+            <p><span class="Qnum">FCF2. </span><span class="Qtxt">O/A <span class="REF">~~FS3A~~</span> usa aparelho auditivo?</span></p>
   - name: MICS7FS.FCF3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF3. </span><span class="Qtxt"> <span class="REF">~~FS3A~~</span> usa algum equipamento ou recebe assistência para andar?</span></p>
+            <p><span class="Qnum">FCF3. </span><span class="Qtxt">O/A <span class="REF">~~FS3A~~</span> usa algum equipamento ou recebe assistêscia para andar?</span></p>
   - name: MICS7FS.FCF6
     conditions:
       - logic: FCF1<>1 and chsex=1
@@ -597,13 +597,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF14. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~FS3A~~</span> tem dificuldade em andar 100<span class="QtxtC"> metros</span> em terreno plano?</span></p>
+            <p><span class="Qnum">FCF14. </span><span class="Qtxt">Comparando com uma criança da mesma idade, o/a <span class="REF">~~FS3A~~</span> tem dificuldade em andar uma distância de 100 metros em terreno plano?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Isso seria aproximadamente o comprimento de <span class="QtxtC">1 campo de futebol</span>.</span></p>
   - name: MICS7FS.FCF15
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF15. </span><span class="Qtxt">Em comparação com crianças da mesma idade, <span class="REF">~~FS3A~~</span> tem dificuldade em andar 500<span class="QtxtC"> metros</span> em terreno plano?</span></p>
+            <p><span class="Qnum">FCF15. </span><span class="Qtxt">Comparando com uma criança da mesma idade, <span class="REF">~~FS3A~~</span> tem dificuldade em andar uma distância de 500 metros em terreno plano?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Isso seria aproximadamente o comprimento de <span class="QtxtC">5 campos de futebol</span>.</span></p>
   - name: MICS7FS.FCF16
     conditions:
@@ -679,35 +679,35 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF24. </span><span class="Qtxt"> <span class="REF">~~FS3A~~</span> tem dificuldade em fazer amigos?</span></p>
+            <p><span class="Qnum">FCF24. </span><span class="Qtxt">O <span class="REF">~~FS3A~~</span> tem dificuldade em fazer amigos?</span></p>
   - name: MICS7FS.FCF25
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF25. </span><span class="Qtxt">As próximas perguntas têm diferentes opções de resposta. Vou lê-las depois de cada pergunta.</span></p>
+            <p><span class="Qnum">FCF25. </span><span class="Qtxt">As seguintes perguntas têm diferentes opções de resposta. Vou lê-las após cada pergunta. Gostaria de saber com que frequência <span class="REF">~~FS3A~~</span> parece muito ansioso, nervoso ou preocupado. Diria: todos os dias, uma vez semanaspor semana, uma vez por mês, algumas vezes por ano ou nunca?</span></p>
             <p><span class="Qtxt">Gostaria de saber com que frequência <span class="REF">~~FS3A~~</span> parece muito ansioso(a), nervoso(a) ou preocupado(a).</span></p>
             <p><span class="Qtxt">Diria: diariamente, semanalmente, mensalmente, algumas vezes por ano ou nunca?</span></p>
   - name: MICS7FS.FCF26
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FCF26. </span><span class="Qtxt">Gostaria também de saber com que frequência <span class="REF">~~FS3A~~</span> parece muito triste ou deprimido(a).</span></p>
+            <p><span class="Qnum">FCF26. </span><span class="Qtxt">Também gostaria de saber se <span class="REF">~~FS3A~~</span> parece frequentemente muito triste ou deprimido(a). Diria: Isso acontece todos os dias, uma vez por semana, uma vez por mês, algumas vezes por ano ou nunca?</span></p>
             <p><span class="Qtxt">Diria: diariamente, semanalmente, mensalmente, algumas vezes por ano ou nunca?</span></p>
   - name: MICS7FS.FTU3
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Itxt"><span class="Inum">FTU2. </span>Comece por perguntar ao inquirido a que horas a criança acordou no dia anterior à entrevista e a que horas foi dormir. Depois peça-lhe que enumere as atividades que a criança fez durante o dia, por ordem cronológica. Para cada atividade, registe o código adequado em FTU7, pergunte FTU8-FTU10 e, se aplicável, faça as perguntas de seguimento. Depois de registar toda a informação relativa a uma atividade, voltará a FTU7 para perguntar o que a criança fez a seguir. Quando o inquirido disser que a criança foi dormir à noite, não registe mais nada. Por fim, para garantir que tudo o que a criança fez ontem foi registado, FTU18 irá pedir-lhe que leia todas as atividades registadas e pergunte se falta alguma coisa. Se sim, introduza o código, a hora e/ou a duração de cada atividade que não tenha sido mencionada ou registada antes.</span></p><p><span class="Qnum">FTU3.</span> Vou agora perguntar-lhe o que&nbsp;<span style="font-style: italic;">~~FS3A~~</span>&nbsp;fez ontem, entre acordar de manhã e ir para a cama à noite para dormir. Pode incluir tudo o que&nbsp;<span style="font-style: italic;">~~FS3A~~&nbsp;</span>fez. Isto pode incluir tarefas ativas, como estudar e comer, ou atividades passivas, como descansar ou pensar.</p><div><br></div><p></p>
+            <p><span class="Itxt"><span class="Inum">FTU2. </span>Comece por perguntar ao inquirido a que horas a criança acordou no dia anterior à entrevista e a que horas foi dormir. Depois peça-lhe que enumere as atividades que a criança fez durante o dia, por ordem cronológica. Para cada atividade, registe o código adequado em FTU7, pergunte FTU8-FTU10 e, se aplicável, faça as perguntas de seguimento. Depois de registar toda a informação relativa a uma atividade, voltará a FTU7 para perguntar o que a criança fez a seguir. Quando o inquirido disser que a criança foi dormir à noite, não registe mais nada. Por fim, para garantir que tudo o que a criança fez ontem foi registado, FTU18 irá pedir-lhe que leia todas as atividades registadas e pergunte se falta alguma coisa. Se sim, introduza o código, a hora e/ou a duração de cada atividade que não tenha sido mencionada ou registada antes.</span></p><p><span class="Qnum">FTU3.</span><span class="Qtxt">Vou agora fazer-lhe algumas perguntas sobre o que ~~FS3A~~ fez ontem, desde o momento em que acordou de manhã até ao momento em que se deitou à noite. Pode indicar tudo o que ~~FS3A~~ fez. Isso pode incluir tarefas de natureza ativa, como estudar ou comer, ou atividades passivas, como relaxar ou refletir.</span></p><div><br></div><p></p>
   - name: MICS7FS.FTU4
     conditions:
       - questionText:
           ENG: |
-            <b>FTU4.</b>&nbsp;A que horas acordou ~~FS3A~~ ontem?<br><span class="Itxt">registe como HH.MM</span><p></p>
+            <p><span class="Qnum">FTU4. </span><span class="Qtxt">A que horas ~~FS3A~~ acordou ontem?</span><span class="Itxt">registe como HH.MM</span></p>
   - name: MICS7FS.FTU5
     conditions:
       - questionText:
           ENG: |
-            <span class="Qnum">FTU5.&nbsp;</span>A que horas&nbsp;<span style="font-style: italic;">~~FS3A~~&nbsp;</span>foi dormir ontem à noite?<br><span style="color: rgb(0, 0, 255); font-style: italic;">registe como HH.MM</span><p></p>
+            <p><span class="Qnum">FTU5.&nbsp;</span><span class="Qtxt">A que horas ~~FS3A~~ foi dormir ontem à noite?</span></p>
   - name: MICS7FS.FTU7
     conditions:
       - logic: FTU6 = 1
@@ -767,7 +767,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><b>FTU18.&nbsp;</b>Só para ter a certeza de que percebi bem, vou agora repetir todas as atividades que&nbsp;<span style="font-style: italic;">~~FS3A~~&nbsp;</span>mencionou, por ordem cronológica. Gostaria que pensasse se há alguma atividade que&nbsp;<span style="font-style: italic;">~~FS3A~~&nbsp;</span>fez ontem, entre acordar de manhã e ir para a cama à noite para dormir, de que se tenha esquecido.</p><p><span class="Itxt">Leia em voz alta a lista de atividades referidas e pergunte:&nbsp;</span>&nbsp;&nbsp;<br></p><p><span style="font-style: italic;">~~FS3A~~&nbsp;</span>fez mais alguma coisa que ainda não tenhamos registado?</p><p></p>
+            <p><span class="Qnum">FTU18. </span><span class="Qtxt">Só para ter a certeza de que compreendi bem, vou repetir todas as atividades que enumerou, por ordem cronológica. Gostaria que refletisse: há alguma atividade que ~~FS3A~~ tenha feito ontem, entre acordar de manhã e a hora de ir para a cama à noite para dormir, que não tenha mencionado? Leia em voz alta a lista de atividades registadas e pergunte: O(a) ~~FS3A~~ fez mais alguma coisa que ainda não tenha mencionado?</span></p><p><span class="Itxt">Leia em voz alta a lista de atividades referidas e pergunte:&nbsp;</span>&nbsp;&nbsp;<br></p><p><span style="font-style: italic;">~~FS3A~~&nbsp;</span>fez mais alguma coisa que ainda não tenhamos registado?</p><p></p>
   - name: MICS7FS.PR3
     conditions:
       - logic: chsex=1
@@ -788,17 +788,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR5. </span><span class="Qtxt"> <span class="REF">~~FS3A~~</span> costuma ter trabalhos de casa?</span></p>
+            <p><span class="Qnum">PR5. </span><span class="Qtxt">O(a) <span class="REF">~~FS3A~~</span> tem trabalhos/deveres de casa para fazer?</span></p>
   - name: MICS7FS.PR6
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR6. </span><span class="Qtxt">Alguém ajuda <span class="REF">~~FS3A~~</span> com os trabalhos de casa?</span></p>
+            <p><span class="Qnum">PR6. </span><span class="Qtxt">Alguém ajuda <span class="REF">~~FS3A~~</span> a fazer deveres da escola?</span></p>
   - name: MICS7FS.PR7
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR7. </span><span class="Qtxt">Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado recebeu um <span class="QtxtC">boletim de avaliação do aluno</span> de <span class="REF">~~FS3A~~</span>?</span></p>
+            <p><span class="Qnum">PR7. </span><span class="Qtxt">Nos últimos 12 meses, recebeu, ou outro adulto do seu agregado familiar recebeu, um relatório escolar relativo a <span class="REF">~~FS3A~~</span>?</span></p>
   - name: MICS7FS.PR8
     conditions:
       - logic: chsex=1
@@ -813,17 +813,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR9. </span><span class="Qtxt">A escola de <span class="REF">~~FS3A~~</span> tem um órgão de gestão escolar em que os pais possam participar, como <span class="QtxtC">associação de pais e professores</span> ou <span class="QtxtC">conselho de gestão da escola</span>?</span></p>
+            <p><span class="Qnum">PR9. </span><span class="Qtxt">A escola de <span class="REF">~~FS3A~~</span> dispõe de um órgão de direção no qual os pais possam participar, como, por exemplo, uma associação de pais de alunos ou um comité de gestão da escola?</span></p>
   - name: MICS7FS.PR10
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR10. </span><span class="Qtxt">Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado participou numa reunião convocada por este órgão de gestão escolar?</span></p>
+            <p><span class="Qnum">PR10. </span><span class="Qtxt">Nos últimos 12 meses, o(a) senhor(a) ou outro adulto do seu agregado familiar participou numa reunião convocada pelo conselho de administração desta escola?</span></p>
   - name: MICS7FS.PR11
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">PR11. </span><span class="Qtxt">A escola de <span class="REF">~~FS3A~~</span> publica relatórios de avaliação da escola?</span></p>
+            <p><span class="Qnum">PR11. </span><span class="Qtxt">A escola de <span class="REF">~~FS3A~~</span> publica relatórios de desempenho escolar?</span></p>
             <p><span class="Itxt">Investigue: </span><span class="Qtxt">Um relatório de avaliação da escola dá informação sobre o desempenho da escola, por exemplo, sobre as finanças da escola, os resultados dos alunos, as qualificações dos professores e outras informações</span></p>
   - name: MICS7FS.FL1
     conditions:
@@ -881,7 +881,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL7. </span><span class="Qtxt">Que língua falas a maior parte do tempo em casa?</span></p>
+            <p><span class="Qnum">FL7. </span><span class="Qtxt">Qual língua falas com mais frequência em casa?</span></p>
             <p><span class="Itxt">Investigue, se necessário, e leia as línguas listadas.</span></p>
   - name: MICS7FS.FL9
     conditions:
@@ -913,7 +913,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL10C. </span><span class="Qtxt">Tenho pequenas histórias em <span class="QtxtC">Inglês, Francês e Espanhol</span>. As histórias são quase iguais. Queres tentar ler uma delas?</span></p>
+            <p><span class="Qnum">FL10C. </span><span class="Qtxt">Tenho pequenas histórias em português. Queres experimentar ler uma delas?</span></p>
   - name: MICS7FS.FL13
     conditions:
       - logic: ST1LANG=11
@@ -941,7 +941,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FL14. </span><span class="Itxt">A criança leu corretamente todas as palavras do exercício de prática?</span></p>
+            <p><span class="Inum">FL14. </span><span class="Itxt">A criança leu todas as palavras da frase da prática correctamente?</span></p>
   - name: MICS7FS.FL15
     conditions:
       - logic: ST1LANG=11
@@ -1120,7 +1120,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL21D. </span><span class="Qtxt">Tenho outra história em <span class="Itxt">(enumere as línguas ainda não tentadas)</span>. Queres tentar ler <span class="QtxtC">essa/uma delas</span>?</span></p>
+            <p><span class="Qnum">FL21D. </span><span class="Qtxt">Tenho outra história em (listar as línguas ainda não experimentadas). Gostaria de tentar ler/ler uma delas? A criança não deve escolher a mesma língua que já tentou.</span><span class="Itxt">(enumere as línguas ainda não tentadas)</span></p>
             <p><span class="Qtxt">A criança não pode escolher a mesma língua já tentada</span></p>
   - name: MICS7FS.FL21G
     conditions:
@@ -1146,7 +1146,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FL21H. </span><span class="Itxt">A criança leu corretamente todas as palavras do exercício de prática?</span></span></p>
+            <p><span class="Inum">FL21H. </span><span class="Itxt">A criança leu corretamente cada palavra do exercício?</span></p>
   - name: MICS7FS.FL21I
     conditions:
       - logic: ST2LANG=11
@@ -1448,7 +1448,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL26. </span><span class="Itxt">Vá para a primeira folha de prática de reconhecimento de padrões e diga: </span><span class="Qtxt">Aqui estão alguns números. 1, 2, __, e 4.</span></p>
+            <p><span class="Qnum">FL26. </span><span class="Qtxt">Passar para a primeira folha de exercícios para o reconhecimento de formas. Diga: Aqui estão alguns números. 1, 2, __ e 4.</span><span class="Itxt">Vá para a primeira folha de prática de reconhecimento de padrões e diga: </span></p>
             <p><span class="Itxt">Aponte para cada número e para o espaço em branco e diga: </span><span class="Qtxt">Que número vai aqui?</span></p>
   - name: MICS7FS.FL26A
     conditions:
@@ -1464,13 +1464,13 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL26C. </span><span class="Qtxt">Aqui estão mais alguns números. 5, 10, 15 e __.</span></p>
+            <p><span class="Qnum">FL26C. </span><span class="Qtxt">Aqui estão outros números. 5, 10, 15 e __.</span></p>
             <p><span class="Itxt">Aponte para cada número e para o espaço em branco e diga: </span><span class="Qtxt">Que número vai aqui?</span></p>
   - name: MICS7FS.FL26D
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FL26D. </span><span class="Qtxt">Está certo, 20.</span></p>
+            <p><span class="Qnum">FL26D. </span><span class="Qtxt">Está correto, 20.</span></p>
   - name: MICS7FS.FL26E
     conditions:
       - questionText:
@@ -1538,17 +1538,17 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FS14. </span><span class="Itxt">Língua materna do Inquirido.</span></p>
+            <p><span class="Inum">FS14. </span><span class="Itxt">Língua materna do(a) respondente.</span></p>
   - name: MICS7FS.FS15
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FS15. </span><span class="Itxt">Foi usado um tradutor em alguma parte deste questionário?</span></p>
+            <p><span class="Qnum">FS15. </span><span class="Qtxt">Foi utilizado um tradutor em alguma parte deste questionário?</span><span class="Itxt">Foi usado um tradutor em alguma parte deste questionário?</span></p>
   - name: MICS7FS.FS15C
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FS15C. </span><span class="Itxt">Este inquirido já foi entrevistado com algum questionário individual?</span></p>
+            <p><span class="Inum">FS15C. </span><span class="Itxt">Este inquirido já foi questionado através de um questionário individual?</span></p>
   - name: MICS7FS.FS15EF
     conditions:
       - questionText:
@@ -1577,12 +1577,12 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FS15I. </span><span class="Qtxt">Pode partilhar o número do seu agregado, mas, por favor, não partilhe números de telefone pessoais que pertençam a outros membros do seu agregado ou a pessoas de fora do seu agregado. Por favor, diga-me para que número devo ligar.</span></p>
+            <p><span class="Qnum">FS15I. </span><span class="Qtxt">Pode fornecer o número de telefone da sua residência, mas não forneça nenhum número de telefone pessoal pertencente a outros membros da sua residência ou a pessoas externas à sua residência. Indique-me o número de telefone para o qual devo ligar.</span></p>
   - name: MICS7FS.FS15J
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Inum">FS15J. </span><span class="Itxt">Peça e registe o número de telefone.</span></p>
+            <p><span class="Inum">FS15J. </span><span class="Itxt">Solicitar e registar o número de telefone.</span></p>
   - name: MICS7FS.FS15K
     conditions:
       - questionText:
@@ -1593,7 +1593,7 @@ questions:
     conditions:
       - questionText:
           ENG: |
-            <p><span class="Qnum">FS15L. </span><span class="Qtxt">Lembre-se: pode partilhar o número do seu agregado, mas, por favor, não partilhe números de telefone pessoais que pertençam a outros membros do seu agregado ou a pessoas de fora do seu agregado. Tem outro número de telefone, pessoal ou partilhado, através do qual possa ser contactado(a)?</span></p>
+            <p><span class="Qnum">FS15L. </span><span class="Qtxt">Lembre-se de que pode partilhar o número de telefone da sua residência, mas não deve divulgar números de telefone pessoais pertencentes a outros membros da sua residência ou a pessoas externas à sua residência. Tem outro número de telefone pessoal ou partilhado onde possa ser contactado?</span></p>
   - name: MICS7FS.FS17
     conditions:
       - questionText:
