@@ -7375,11 +7375,11 @@ ZeroFill=Yes
 [ValueSet]
 Label=Peso da criança (quilogramas)
 Name=AN8_VST
-Value=0:360
-Value=990;CRIANÇA NÃO ESTÁ PRESENTE|CHILD NOT PRESENT AFTER REVISITS
-Value=990;CRIANÇA RECUSA|CHILD REFUSED
-Value=990;RESPONDENTE RECUSA|RESPONDENT REFUSED
-Value=990;OUTRO|OTHER
+Value=0,0:36,0
+Value=99,0;CRIANÇA NÃO ESTÁ PRESENTE|CHILD NOT PRESENT AFTER REVISITS
+Value=99,0;CRIANÇA RECUSA|CHILD REFUSED
+Value=99,0;RESPONDENTE RECUSA|RESPONDENT REFUSED
+Value=99,0;OUTRO|OTHER
 
 [Item]
 Label=A criança foi despida ao mínimo?|Child undressed to the minimum
@@ -7408,10 +7408,10 @@ ZeroFill=Yes
 [ValueSet]
 Label=Comprimento ou altura da criança (centímetros)
 Name=AN11_VST
-Value=360:1400
-Value=9990;CRIANÇA RECUSA|CHILD REFUSED
-Value=9990;RESPONDENTE RECUSA|RESPONDENT REFUSED
-Value=9990;OUTRO|OTHER
+Value=36,0:140,0
+Value=999,0;CRIANÇA RECUSA|CHILD REFUSED
+Value=999,0;RESPONDENTE RECUSA|RESPONDENT REFUSED
+Value=999,0;OUTRO|OTHER
 
 [Item]
 Label=Como a criança foi medida? Deitada ou em pé?|Child measured lying or standing
